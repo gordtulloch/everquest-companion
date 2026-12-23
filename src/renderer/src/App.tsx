@@ -34,6 +34,7 @@ import GearView from './features/gear/GearView'
 // that would defer it.
 import WishlistView from './features/wishlist/WishlistView'
 import BossView from './features/bosses/BossView'
+import EpicsView from './features/epics/EpicsView'
 import MobsView from './features/mobs/MobsView'
 import MapsView from './features/maps/MapsView'
 import CombatView from './features/combat/CombatView'
@@ -254,6 +255,7 @@ function ViewContent({
           onFocusConsumed={routing.clearQuestFocus}
         />
       )}
+      {view === 'epics' && <EpicsView key={viewKey} onOpenMob={routing.openMob} onOpenLoot={routing.openLoot} />}
       {view === 'overview' && (
         <OverviewView
           key={viewKey}

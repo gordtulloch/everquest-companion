@@ -108,16 +108,15 @@ export type Era = ZoneEra | 'luclin'
 export const ERA_ORDER: readonly Era[] = ['classic', 'kunark', 'velious', 'luclin']
 
 /**
- * What EQ Legends currently ships. TODAY IT IS CLASSIC — level 50, Fear/Hate/Sky, no Kunark
- * landmass (docs/plans/exaltation-planner.md R6).
+ * What EQ Legends currently ships: Kunark.
  *
- * WHEN KUNARK LAUNCHES, FLIP THIS ONE LINE. Everything downstream — the out-of-era chips, the
+ * WHEN AN EXPANSION LAUNCHES, FLIP THIS ONE LINE. Everything downstream — the out-of-era chips, the
  * farm rollup's filtering, the browser's default hide — is derived from the comparison against
  * this constant, so there is exactly one edit and no second opinion to forget. The tests pin the
  * ordering semantics against `eraVerdictAt` rather than against today's value, so flipping it
  * does not require rewriting them.
  */
-export const CURRENT_ERA: Era = 'classic'
+export const CURRENT_ERA: Era = 'kunark'
 
 /**
  * The ONE display spelling of each era. Lives beside the ordering rather than in whichever UI file
@@ -421,6 +420,15 @@ export function namesEra(tag: string): boolean {
  */
 export function eraBadge(tag: string): EraBadge {
   return PAGE_ERA[registerKey(tag)] ?? 'out'
+}
+
+/**
+ * Does this token name an expansion the server has opened? The wiki's badges lag a launch, so
+ * every reader of a wiki `out` answer asks this first. A token naming no expansion is a no.
+ */
+export function tagIsOpen(tag: string | undefined, era: Era = CURRENT_ERA): boolean {
+  const named = tag === undefined ? null : eraFromTag(tag)
+  return named !== null && eraRank(named) <= eraRank(era)
 }
 
 /**

@@ -29,50 +29,23 @@ const rows = index.rows
 const byKey = new Map(rows.map((r) => [r.key, r]))
 
 test('a derived out-of-era row is hidden by the filter and its chip names the edge', () => {
-  const bp = byKey.get('dwarven breastplate (enchanted imbued)')
-  assert.ok(bp, 'the owner example left the gear index')
-  assert.equal(bp.eraTag, undefined, 'its own page states no era — that is what makes it layer 3')
-  assert.deepEqual(bp.eraDerived, {
-    basis: 'component',
-    verdict: 'out-of-era',
-    target: 'Small Breastplate Mold',
-    detail: 'Epics'
-  })
-
-  const chip = eraChip(bp)
+  const row = rows.find((r) => r.eraDerived?.basis === 'component' && r.eraDerived.target === 'Imbued Emerald')
+  assert.ok(row, 'no row derives from the Velious gem any more')
+  const chip = eraChip(row)
   assert.ok(chip, 'a derived out-of-era row must carry a chip')
   assert.equal(chip.unknown, false, 'it is no longer an era? row')
-  assert.equal(chip.label, 'out of era', 'the derivation names no expansion, so neither may the chip')
-  assert.match(chip.tooltip, /Small Breastplate Mold/, 'the tooltip must name the edge that decided')
-  assert.match(chip.tooltip, /out of era \(Epics\)/, 'and say what made that target out of era')
-  assert.equal(eraHides(bp, true), true, 'the default era filter must hide it')
-  assert.equal(eraHides(bp, false), false, 'and it must still be there with the filter off')
-
-  // THE QUEST EDGE says something different, because it is a different kind of claim: our zone
-  // table applied to the quest's start zone, never "the wiki badged it".
-  const smb = byKey.get('scaled mystic breastplate')
-  assert.ok(smb, 'the second owner example left the gear index')
-  assert.equal(smb.eraDerived?.basis, 'quest')
-  assert.match(eraChip(smb)?.tooltip ?? '', /Scaled Mystic Armor Quests, a quest that starts in East Cabilis/)
+  assert.match(chip.tooltip, /Imbued Emerald/, 'the tooltip must name the edge that decided')
+  assert.equal(eraHides(row, true), true, 'the default era filter must hide it')
+  assert.equal(eraHides(row, false), false, 'and it must still be there with the filter off')
 })
 
-test('SILVER FULL BREASTPLATE: the set page the item corpus could not hold now decides it', () => {
-  // THE ROW JOS-333 PINNED AS A NAMED REFUSAL, and the reason this ticket exists. Its only
-  // out-of-era reference is a link to an armour-SET page, which is not an `{{Itempage}}` and so is
-  // nowhere in the item corpus; `scripts/scrape-page-era.ts` asked the wiki's own `eqlmetadata`
-  // about it and committed the answer, so the row has a REASON now instead of a shrug. It was
-  // already hidden (the era? escalation of 73ad7ec9 hides uncertainty too), and the difference is
-  // the whole point: it is hidden for a stated reason the player can go and check.
+test('SILVER FULL BREASTPLATE: its set page opened with Kunark, so it is shown', () => {
   const sfb = byKey.get('silver full breastplate')
   assert.ok(sfb, 'the third owner example left the gear index')
-  assert.equal(sfb.eraTag, undefined, 'its own page still states no era')
   assert.equal(sfb.eraDerived?.basis, 'page')
-  assert.equal(sfb.eraDerived?.target, 'Cultural Tradeskills: Human')
-  const chip = eraChip(sfb)
-  assert.equal(chip?.unknown, false, 'it is no longer an era? row')
-  assert.match(chip?.tooltip ?? '', /Cultural Tradeskills: Human/, 'the tooltip must name the page that decided')
-  assert.equal(eraHides(sfb, true), true, 'and the era filter still hides it')
-  assert.equal(eraHides(sfb, false), false, 'the filter OFF still shows it, chip and all')
+  assert.equal(sfb.eraDerived?.verdict, 'in-era')
+  assert.equal(eraChip(sfb), null)
+  assert.equal(eraHides(sfb, true), false)
 })
 
 test("LIFE'S GUARD: the dropper edge overrules the zone, and the chip names the mob", () => {
@@ -100,7 +73,7 @@ test("LIFE'S GUARD: the dropper edge overrules the zone, and the chip names the 
 
 test('layer 3 is counted in the build census, and only its ONE definitive edge overrules a row', () => {
   // Re-measured 2026-08-13 after JOS-341: 2,532 rows carry a derivation (was 361). FLOORS.
-  assert.ok(index.stats.eraDerivedRows >= 2000, `only ${String(index.stats.eraDerivedRows)} derived rows`)
+  assert.ok(index.stats.eraDerivedRows >= 1700, `only ${String(index.stats.eraDerivedRows)} derived rows`)
   assert.equal(index.stats.eraDerivedRows, rows.filter((r) => r.eraDerived !== undefined).length)
 
   // THE PROPERTY, restated for the two directions layer 3 now has. A row that already had an era
@@ -119,7 +92,7 @@ test('layer 3 is counted in the build census, and only its ONE definitive edge o
     }
     assert.notEqual(eraChip(row)?.unknown, true, `${row.name} derived an edge and still reads era?`)
   }
-  assert.ok(definitive >= 1500, `only ${String(definitive)} definitive edges reached the rows`)
+  assert.ok(definitive >= 1100, `only ${String(definitive)} definitive edges reached the rows`)
 
   // AND THE IN-ERA DIRECTION IS REAL AND SMALL: 40 rows are shown BECAUSE a page the wiki files as
   // classic content vouches for them. Each one carries no chip at all, which is what in-era means.

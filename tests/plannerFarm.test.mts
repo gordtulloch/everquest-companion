@@ -79,14 +79,14 @@ function needsOf(picks: readonly { effect: string; donorKey: string }[]): FarmNe
   return picks.map((p) => needOf(p.donorKey, p.effect))
 }
 
-test('ANCHOR — the committed catalog puts Batfang Headband in three zones, two of them out of era', () => {
+test('ANCHOR — the committed catalog puts Batfang Headband in three zones, one of them out of era', () => {
   const [need] = needsOf([{ effect: 'Bat Fang', donorKey: HEADBAND }])
   assert.ok(need, 'the plan produced no need')
   assert.deepEqual([...need.zones].sort(), [DN, TD, WPK].sort())
   assert.equal(farmZone(DN).era, 'velious')
   assert.equal(farmZone(DN).outOfEra, true)
   assert.equal(farmZone(TD).era, 'kunark')
-  assert.equal(farmZone(TD).outOfEra, true)
+  assert.equal(farmZone(TD).outOfEra, false)
   assert.equal(farmZone(WPK).era, 'classic')
   assert.equal(farmZone(WPK).outOfEra, false)
 })
@@ -96,21 +96,19 @@ test('THE TRUST BUG — with the era filter on, the headband is filed under the 
   const groups = groupNeeds(needs, { eraOnly: true })
 
   assert.equal(groups.length, 1)
-  assert.equal(groups[0].title, WPK, `filed under ${groups[0].title}, which is not in era`)
+  assert.equal(groups[0].title, TD, `filed under ${groups[0].title}, which is not in era`)
   assert.equal(groups[0].kind, 'zone')
 
-  // …and the out-of-era zones survive, in the tail, each naming its own expansion.
+  // …and the other zones survive in the tail, the unreachable one naming its expansion.
   const also = groups[0].rows[0].also
   assert.deepEqual(
     also.map((z) => z.name).sort(),
-    [DN, TD].sort()
+    [DN, WPK].sort()
   )
-  assert.ok(
-    also.every((z) => z.outOfEra),
-    'an out-of-era "also" zone must say which expansion it is'
+  assert.deepEqual(
+    also.filter((z) => z.outOfEra).map((z) => z.eraLabel),
+    ['Velious']
   )
-  // The chip's word comes from ERA_LABEL, never spelled here twice.
-  assert.deepEqual(also.map((z) => z.eraLabel).sort(), ['Kunark', 'Velious'])
 })
 
 test('with the era filter OFF the rollup keeps its old answer — the filter is what makes the rule apply', () => {
@@ -122,7 +120,7 @@ test('with the era filter OFF the rollup keeps its old answer — the filter is 
 })
 
 test('the era rule never beats the weights INSIDE the reachable set — most-needed still wins', () => {
-  // Two needs. The headband can be farmed in WPK (classic) or DN/TD (later expansions); the
+  // Two needs. The headband can be farmed in WPK or TD (open) or DN (not yet); the
   // second donor is a Western Plains of Karana drop only. WPK therefore feeds both and must win
   // on weight, exactly as it does on era.
   const needs = needsOf([

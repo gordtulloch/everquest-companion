@@ -35,11 +35,13 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import {
-  CURRENT_ERA,
   eraBadge,
   eraRank,
   eraVerdict,
+  eraVerdictAt,
   layeredVerdict,
+  layeredVerdictAt,
+  tagIsOpen,
   type Era,
   type EraDerivation,
   type EraVerdict
@@ -136,15 +138,15 @@ function verdictBeforeJos298(zones: readonly string[], tag: string | undefined):
     luclin: 'luclin',
     unknown: null
   }
-  const byZone = eraVerdict(zones)
+  const byZone = eraVerdictAt(zones, 'classic')
   if (byZone !== 'unknown') return byZone
   const named = tag === undefined || tag === '' ? null : (OLD_TABLE[tag.trim().toLowerCase()] ?? null)
   if (named === null) return 'unknown'
-  return eraRank(named) <= eraRank(CURRENT_ERA) ? 'in-era' : 'out-of-era'
+  return eraRank(named) <= eraRank('classic') ? 'in-era' : 'out-of-era'
 }
 
 const FLIPPED = CORPUS.filter(
-  (r) => verdictBeforeJos298(r.zones, r.tag) !== layeredVerdict(r.zones, r.tag)
+  (r) => verdictBeforeJos298(r.zones, r.tag) !== layeredVerdictAt(r.zones, r.tag, 'classic')
 )
 
 test('THE BREASTPLATE: the row the owner reported, decided from its own committed record', () => {
@@ -161,14 +163,14 @@ test('THE BREASTPLATE: the row the owner reported, decided from its own committe
 
   // RED BEFORE, GREEN AFTER. This is the whole bug in two lines.
   assert.equal(verdictBeforeJos298(bp.zones, bp.tag), 'in-era')
-  assert.equal(layeredVerdict(bp.zones, bp.tag), 'out-of-era')
+  assert.equal(layeredVerdictAt(bp.zones, bp.tag, 'classic'), 'out-of-era')
 
   // And it is a SET, not one page: the four armour families the sweep named all read out-of-era.
   for (const family of ['of the righteous', 'of the untamed', 'legionnaire scale', 'greenmist']) {
     const rows = CORPUS.filter((r) => r.key.includes(family) && r.tag !== undefined)
     assert.ok(rows.length >= 4, `only ${String(rows.length)} rows match "${family}"`)
     for (const row of rows) {
-      assert.equal(layeredVerdict(row.zones, row.tag), 'out-of-era', `${row.page} [${String(row.tag)}]`)
+      assert.equal(layeredVerdictAt(row.zones, row.tag, 'classic'), 'out-of-era', `${row.page} [${String(row.tag)}]`)
     }
   }
 })
@@ -180,7 +182,7 @@ test('the override is ONE-DIRECTIONAL over the whole corpus: it hides, it never 
   // player can still see by turning the era filter off, with a chip naming the banner responsible.
   for (const row of FLIPPED) {
     assert.equal(verdictBeforeJos298(row.zones, row.tag), 'in-era', `${row.page} was not in-era`)
-    assert.equal(layeredVerdict(row.zones, row.tag), 'out-of-era', `${row.page} did not become out`)
+    assert.equal(layeredVerdictAt(row.zones, row.tag, 'classic'), 'out-of-era', `${row.page} did not become out`)
   }
 
   // EVERY ONE OF THEM IS JUSTIFIED BY ITS OWN PAGE. Not by our reasoning about revamps — by the
@@ -261,7 +263,7 @@ test('the two out-of-head era claims are read, by name, off the committed corpus
     const row = CORPUS.find((r) => r.key === key)
     assert.ok(row, `${key} left the corpus`)
     assert.equal(row.tag, tag, `${row.page} lost its category claim`)
-    assert.equal(layeredVerdict(row.zones, row.tag), 'out-of-era', `${row.page} is not hidden`)
+    assert.equal(layeredVerdictAt(row.zones, row.tag, 'classic'), 'out-of-era', `${row.page} is not hidden`)
   }
   for (const row of CORPUS) {
     if (!row.page.startsWith('Illegible Note:')) continue
@@ -290,43 +292,16 @@ test('THE FOUR OWNER EXAMPLES, by name, off the committed corpus', () => {
   const derivations = buildEraDerivations(corpus)
   const of = (key: string): EraDerivation | undefined => derivations.get(key)
 
-  // 1. The mold. The recipe needs a Small Breastplate Mold; that page carries `{{Epics Era}}`, the
-  //    register calls it out, and the wiki's own `eqlmetadata` endpoint agrees (`outOfEra: true`).
-  assert.deepEqual(of('dwarven breastplate (enchanted imbued)'), {
-    basis: 'component',
-    verdict: 'out-of-era',
-    target: 'Small Breastplate Mold',
-    detail: 'Epics'
-  })
-
-  // 2. The quests. `|relatedquests` names Scaled Mystic Armor Quests, which the committed quest
-  //    catalog starts in East Cabilis — a Kunark city. `eqlmetadata` calls that page out of era too.
-  //    The target is the QUEST's own name, not the item's: the item's `|relatedquests` use spells
-  //    the quest as the item, and the catalog is the thing that knows what the quest is called.
-  assert.deepEqual(of('scaled mystic breastplate'), {
-    basis: 'quest',
-    verdict: 'out-of-era',
-    target: 'Scaled Mystic Armor Quests',
-    detail: 'East Cabilis'
-  })
-
-  // 3. THE ONE JOS-333 COULD NOT ANSWER, and the reason this ticket exists. Silver Full Breastplate's
-  //    page carries exactly one pill and it sits on `[[Cultural Tradeskills: Human]]` — an armour-SET
-  //    page, which is not an `{{Itempage}}` and so is nowhere in the item corpus. All seven of its
-  //    recipe components are in era and it has no quests, so no walk over items could ever reach it.
-  //    The fetched sidecar reaches it: `eqlmetadata` says that set page is out of era, and the row
-  //    finally has a verdict instead of a shrug. Its own page still states no era — that is what
-  //    keeps this a LAYER 3 answer.
+  // 1-3. The mold, the quests and the set page were all Kunark-era walls, so they are open now:
+  // the first two carry no edge and the set page argues the breastplate IN.
+  assert.equal(of('dwarven breastplate (enchanted imbued)'), undefined)
+  assert.equal(of('scaled mystic breastplate'), undefined)
   assert.deepEqual(of('silver full breastplate'), {
     basis: 'page',
-    verdict: 'out-of-era',
+    verdict: 'in-era',
     target: 'Cultural Tradeskills: Human',
     detail: 'Epics'
   })
-  const sfb = CORPUS.find((r) => r.key === 'silver full breastplate')
-  assert.ok(sfb, 'Silver Full Breastplate left the corpus')
-  assert.equal(sfb.tag, undefined, 'its own page states no era')
-  assert.equal(layeredVerdict(sfb.zones, sfb.tag), 'unknown', 'layers 1-2 are still silent about it')
 
   // 4. LIFE'S GUARD — the owner's dropper example, and the correction that came with measuring it.
   //    It is NOT an era? row: its page opens `{{Classic Era}}` and its one dropper sits under a
@@ -357,7 +332,7 @@ test('layer 3 speaks into silence — and over it for exactly one edge', () => {
   //     badge on EVERY dropper the corpus and the catalog know of — asserted here against the
   //     committed sidecar, mob by mob, because that is the claim doing the overruling.
   const derivations = buildEraDerivations(corpus)
-  assert.ok(derivations.size >= 2500, `only ${String(derivations.size)} pages carry a derivation`)
+  assert.ok(derivations.size >= 2100, `only ${String(derivations.size)} pages carry a derivation`)
   let definitive = 0
   for (const [key, derived] of derivations) {
     const row = CORPUS.find((r) => r.key === key)
@@ -382,7 +357,7 @@ test('layer 3 speaks into silence — and over it for exactly one edge', () => {
       assert.equal(SIDECAR.mobs[pageEraKey(mob)], true, `${row.page}: ${mob} is not badged out`)
     }
   }
-  assert.ok(definitive >= 2000, `only ${String(definitive)} definitive edges`)
+  assert.ok(definitive >= 1400, `only ${String(definitive)} definitive edges`)
 })
 
 test('THE IN-ERA DIRECTION refuses a page that merely failed to be out', () => {
@@ -397,8 +372,9 @@ test('THE IN-ERA DIRECTION refuses a page that merely failed to be out', () => {
     assert.equal(d.basis, 'page', `an in-era verdict came from a ${d.basis} edge, which cannot mean in-era`)
     const target = SIDECAR.pages[pageEraKey(d.target)]
     assert.ok(target, `${d.target} is not in the committed sidecar`)
-    assert.equal(target.outOfEra, false, `${d.target} is badged out and still argued IN`)
-    assert.ok(target.eraTag !== undefined && eraBadge(target.eraTag) === 'in', `${d.target} states no in-era claim`)
+    const launched = tagIsOpen(target.eraTag)
+    assert.ok(!target.outOfEra || launched, `${d.target} is badged out and still argued IN`)
+    assert.ok(launched || eraBadge(target.eraTag ?? '') === 'in', `${d.target} states no in-era claim`)
   }
 
   // THE NAMED REFUSAL, kept from the fetch: eight of the nine Cultural Tradeskills set hubs come
@@ -434,10 +410,10 @@ test('THE CENSUS: what layer 3 costs the default era-filtered table', () => {
   const derivations = buildEraDerivations(corpus)
   const byBasis = new Map<string, number>()
   for (const d of derivations.values()) byBasis.set(d.basis, (byBasis.get(d.basis) ?? 0) + 1)
-  assert.ok((byBasis.get('drop-mob') ?? 0) >= 2000, `only ${String(byBasis.get('drop-mob'))} dropper edges`)
+  assert.ok((byBasis.get('drop-mob') ?? 0) >= 1400, `only ${String(byBasis.get('drop-mob'))} dropper edges`)
   assert.ok((byBasis.get('page') ?? 0) >= 380, `only ${String(byBasis.get('page'))} page edges`)
-  assert.ok((byBasis.get('component') ?? 0) >= 280, `only ${String(byBasis.get('component'))} component edges`)
-  assert.ok((byBasis.get('quest') ?? 0) >= 90, `only ${String(byBasis.get('quest'))} quest edges`)
+  assert.ok((byBasis.get('component') ?? 0) >= 60, `only ${String(byBasis.get('component'))} component edges`)
+  assert.ok((byBasis.get('quest') ?? 0) >= 20, `only ${String(byBasis.get('quest'))} quest edges`)
 
   // EVERY BASIS THE TYPE NAMES IS ACCOUNTED FOR. `yield` legitimately fires for nothing today; the
   // assertion is that no basis appears here that this file has never heard of, which is what would
@@ -453,18 +429,16 @@ test('THE CENSUS: what layer 3 costs the default era-filtered table', () => {
   // zones ∪ banner). The derivations the catalog overrules are the safety valve, not a defect.
   const stillUnknown = CORPUS.filter((r) => layeredVerdict(r.zones, r.tag) === 'unknown')
   const resolved = stillUnknown.filter((r) => derivations.has(r.key))
-  assert.ok(resolved.length >= 700, `layer 3 only resolved ${String(resolved.length)} era? rows`)
+  assert.ok(resolved.length >= 500, `layer 3 only resolved ${String(resolved.length)} era? rows`)
   assert.ok(
     resolved.length < stillUnknown.length,
     'layer 3 resolved EVERY era? row, which means it stopped refusing anything'
   )
 
-  // THE SHELF IT HIDES IS ONE FAMILY, and naming it is the point: a rule this blunt is only safe if
-  // the set it hides is a list somebody read. These five components carry the bulk of it, and each
-  // one's page really does open with an out-of-era banner.
+  // THE SHELF IT HIDES, by name: a rule this blunt is only safe if somebody read the list.
   // Compared by KEY, not by spelling (law 2): the recipes write `Teir\`Dal Smithy Hammer` while the
   // page is titled `Teir\`dal Smithy Hammer`, and the edge carries the recipe's spelling verbatim.
-  for (const target of ['Elven Smithy Hammer', 'Teir`dal Smithy Hammer', 'Imbued Emerald', 'Brute Hide']) {
+  for (const target of ['Imbued Emerald']) {
     const riders = [...derivations.values()].filter((d) => itemKey(d.target) === itemKey(target))
     assert.ok(riders.length >= 10, `only ${String(riders.length)} pages ride on ${target}`)
     const page = CORPUS.find((r) => r.key === itemKey(target))

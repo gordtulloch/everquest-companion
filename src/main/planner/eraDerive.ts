@@ -209,8 +209,10 @@ import { itemBaseName } from '../../shared/itemStats'
 import {
   CURRENT_ERA,
   eraBadge,
+  eraBadgeOverrides,
   eraRank,
   layeredVerdict,
+  tagIsOpen,
   zoneEra,
   type Era,
   type EraDerivation,
@@ -249,6 +251,8 @@ export interface EraDeriveCatalogs {
   catalogZones: ReadonlyMap<string, readonly string[]>
   /** itemKey → every mob the catalog says drops it, by name (JOS-341's dropper edge) */
   catalogDroppers: ReadonlyMap<string, readonly string[]>
+  /** `pageEraKey(mob name)` for mobs whose wiki `out` badge predates their expansion's launch */
+  launchedMobs: ReadonlySet<string>
   /** the committed verdicts for the pages and mobs the item corpus cannot hold (`pageEraDb.ts`) */
   pageEra: PageEraFile
 }
@@ -323,6 +327,18 @@ export function buildCatalogDroppers(catalog: MobData): Map<string, string[]> {
   return m
 }
 
+/**
+ * Mobs standing in a zone of a launched expansion. The dropper table holds only a yes/no, so the
+ * zone is the one evidence that a badge means "not launched yet" and not "revamp".
+ */
+export function buildLaunchedMobs(catalog: MobData): Set<string> {
+  const launched = (zone: string): boolean => {
+    const era = zoneEra(zone)
+    return era !== null && era !== 'classic' && !unopened(era)
+  }
+  return new Set(catalog.mobs.filter((m) => m.zones?.some(launched)).map((m) => pageEraKey(m.name)))
+}
+
 /** The catalogs as they SHIP. Built once per process, lazily — a session that never opens the Gear
  *  tab pays for neither (the `zones.ts` / mobSearch posture). */
 let COMMITTED: EraDeriveCatalogs | null = null
@@ -332,6 +348,7 @@ export function committedCatalogs(): EraDeriveCatalogs {
     questByName: buildQuestIndex(questsJson),
     catalogZones: buildCatalogZones(mobsJson),
     catalogDroppers: buildCatalogDroppers(mobsJson),
+    launchedMobs: buildLaunchedMobs(mobsJson),
     pageEra: pageEraJson as PageEraFile
   }
   return COMMITTED
@@ -346,7 +363,7 @@ function pageZones(entry: ItemDbEntry): string[] {
 
 /** Would the wiki draw the pill on a link to this page? The register, and nothing else. */
 function badgedOut(entry: ItemDbEntry | undefined): entry is ItemDbEntry & { eraTag: string } {
-  return entry?.eraTag !== undefined && entry.eraTag !== '' && eraBadge(entry.eraTag) === 'out'
+  return eraBadgeOverrides(entry?.eraTag, CURRENT_ERA)
 }
 
 /** Is this expansion one the server has not opened? `null` (nothing resolved) is never a yes. */
@@ -453,9 +470,9 @@ function pageEdges(entry: ItemDbEntry, catalogs: EraDeriveCatalogs): EraDerivati
   for (const title of catalogs.pageEra.refs[itemKey(entry.page)] ?? []) {
     const target = catalogs.pageEra.pages[pageEraKey(title)]
     if (target === undefined) continue
-    if (target.outOfEra) {
+    if (target.outOfEra && !tagIsOpen(target.eraTag)) {
       edges.push({ basis: 'page', verdict: 'out-of-era', target: title, detail: target.eraTag ?? 'out of era' })
-    } else if (target.eraTag !== undefined && eraBadge(target.eraTag) === 'in') {
+    } else if (target.eraTag !== undefined && (eraBadge(target.eraTag) === 'in' || tagIsOpen(target.eraTag))) {
       edges.push({ basis: 'page', verdict: 'in-era', target: title, detail: target.eraTag })
     }
   }
@@ -505,7 +522,9 @@ function dropMobEdge(entry: ItemDbEntry, catalogs: EraDeriveCatalogs): EraDeriva
   if (names.length === 0) return null
   // `?? false` and not `=== true`: a mob ABSENT from the table was never asked about, and law 1
   // makes that silence rather than a `false` the edge could read past.
-  if (!names.every((n) => catalogs.pageEra.mobs[pageEraKey(n)] ?? false)) return null
+  const badged = (n: string): boolean =>
+    (catalogs.pageEra.mobs[pageEraKey(n)] ?? false) && !catalogs.launchedMobs.has(pageEraKey(n))
+  if (!names.every(badged)) return null
   return { basis: 'drop-mob', verdict: 'out-of-era', definitive: true, target: names[0], detail: nameList(names) }
 }
 

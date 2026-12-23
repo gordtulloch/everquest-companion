@@ -18,7 +18,7 @@ import type { Timeslice } from '@shared/timeslice'
 import { isAcquisition } from '@shared/lootDisposition'
 import { formatDate } from '../../lib/formatDate'
 import { EQ_ITEM_COLORS } from '../../lib/ItemWindow'
-import { ObservedItemWindow } from '../../lib/ObservedItemWindow'
+import { SimulatedItemWindow } from './SimulatedItemWindow'
 import { ItemDbSources, ObservedChip } from './ItemDbSources'
 import { ItemZoneTable } from './ItemZoneTable'
 import { KnowledgeSection } from './KnowledgeSection'
@@ -204,7 +204,8 @@ function ItemWindowColumn({
 }): JSX.Element {
   return (
     <Box sx={{ width: { xs: '100%', md: 340 }, flexShrink: 0 }}>
-      <ObservedItemWindow
+      <SimulatedItemWindow
+        key={item}
         name={item}
         stats={knowledge.data?.stats}
         rawStats={stats ?? knowledge.data?.statsBlock}

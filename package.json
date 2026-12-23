@@ -25,6 +25,8 @@
     "fetch:packs": "tsx scripts/fetch-packs.mts",
     "gen:icon": "tsx scripts/gen-icon.mts",
     "gen:spell-lines": "tsx scripts/gen-spell-lines.ts",
+    "gen:spell-era-tags": "tsx scripts/gen-spell-era-tags.ts",
+    "gen:epics": "tsx scripts/gen-epics.ts",
     "gen:data-weight": "node --expose-gc --import tsx scripts/gen-data-weight.mts",
     "gen:protocol": "tsx scripts/gen-protocol.mts",
     "gen:telemetry-doc": "tsx scripts/gen-telemetry-doc.mts",

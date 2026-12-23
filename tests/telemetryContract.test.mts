@@ -331,7 +331,12 @@ test('the view list is the SAME set the app can render', () => {
   const known = knownViews(src)
   assert.ok(known !== null && known.length > 5, 'failed to read KNOWN_VIEWS out of appViews.ts')
   const drills = declared.filter((v) => !known.includes(v) && !unreleased.includes(v))
-  const reportable = declared.filter((v) => !unreleased.includes(v) && !drills.includes(v))
+  // Tabs held out of the schema until the ingest validator learns them (the deploy argument above):
+  // `dwellView` fails closed, so they report nothing. Server first, then delete the entry here.
+  const notYetDeployed = ['epics']
+  const reportable = declared.filter(
+    (v) => !unreleased.includes(v) && !drills.includes(v) && !notYetDeployed.includes(v)
+  )
   assert.deepEqual(reportable.sort(), [...TELEMETRY_VIEWS].sort())
 
   // The mirror of the UNRELEASED rule below: a drill must not ALSO be in the schema. If one is
