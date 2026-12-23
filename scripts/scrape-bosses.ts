@@ -7,7 +7,7 @@
  *
  * `match` holds the exact in-log "slain" names used to detect kills.
  */
-import { mkdirSync, writeFileSync } from 'fs'
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'fs'
 import { dirname, resolve } from 'path'
 import { fileURLToPath } from 'url'
 import type { BossData, RaidTarget } from '../src/shared/types'
@@ -15,6 +15,7 @@ import type { BossData, RaidTarget } from '../src/shared/types'
 const EQL = 'https://eqlwiki.com'
 const P99 = 'https://wiki.project1999.com'
 const UA = 'Mozilla/5.0 everquest-companion/0.2 (personal raid tracker)'
+const REQUEST_DELAY_MS = 1000
 const sleep = (ms: number): Promise<void> => new Promise((r) => setTimeout(r, ms))
 
 interface Curated {
@@ -30,8 +31,8 @@ interface Curated {
   zone?: string
 }
 
-// Classic-only (no Kunark/Velious). Ordered as the EQL progression:
-// Nagafen -> Vox -> Yael -> Plane of Fear -> Plane of Hate -> Plane of Sky.
+// No Velious. Ordered as the EQL progression:
+// Nagafen -> Vox -> Yael -> Plane of Fear -> Plane of Hate -> Plane of Sky -> Kunark -> Veeshan's Peak.
 const TARGETS: Curated[] = [
   // Open-world raid targets (early progression). Naggy/Vox are dragons, Yael a
   // lich — grouped as the pre-plane open-world bosses.
@@ -89,7 +90,27 @@ const TARGETS: Curated[] = [
   // (lowercase mid-sentence, capitalized on the slain-by line) — bossStatus's
   // matchKey strips a single leading article, so 'hand of veeshan' matches both.
   { name: 'Overseer of Air', category: 'Plane of Sky', match: ['Overseer of Air'], zone: 'Plane of Sky — Efreeti Cycle (Island 4)' },
-  { name: 'The Hand of Veeshan', category: 'Plane of Sky', page: 'The Hand of Veeshan', match: ['The Hand of Veeshan', 'the Hand of Veeshan'], zone: 'Plane of Sky — Efreeti Cycle (Island 8)' }
+  { name: 'The Hand of Veeshan', category: 'Plane of Sky', page: 'The Hand of Veeshan', match: ['The Hand of Veeshan', 'the Hand of Veeshan'], zone: 'Plane of Sky — Efreeti Cycle (Island 8)' },
+
+  // Ruins of Kunark. The log may print Di`zok with a backtick or an apostrophe, so both match.
+  { name: 'Overking Bathezid', category: 'Kunark', match: ['Overking Bathezid'], zone: 'Chardok' },
+  { name: 'Queen Velazul Di`zok', category: 'Kunark', match: ['Queen Velazul Di`zok', "Queen Velazul Di'zok"], zone: 'Chardok' },
+  { name: 'Prince Selrach Di`zok', category: 'Kunark', page: "Prince Selrach Di'zok", match: ['Prince Selrach Di`zok', "Prince Selrach Di'zok"], zone: 'Chardok' },
+  { name: 'Gorenaire', category: 'Kunark', match: ['Gorenaire'], zone: 'Dreadlands' },
+  { name: 'Severilous', category: 'Kunark', match: ['Severilous'], zone: 'Emerald Jungle' },
+  // One card: a kill record carries no zone, so his Veeshan's Peak encounter counts here too.
+  { name: 'Venril Sathir', category: 'Kunark', match: ['Venril Sathir'], zone: "Karnor's Castle / Veeshan's Peak" },
+  { name: 'Lady-Regent Drusella', category: 'Kunark', match: ['Lady-Regent Drusella'], zone: "Karnor's Castle" },
+  { name: 'Trakanon', category: 'Kunark', match: ['Trakanon'], zone: 'Old Sebilis' },
+  { name: 'Talendor', category: 'Kunark', match: ['Talendor'], zone: 'Skyfire Mountains' },
+  { name: 'Faydedar', category: 'Kunark', match: ['Faydedar'], zone: 'Timorous Deep' },
+
+  { name: 'Commander Grimsnarl', category: "Veeshan's Peak", match: ['Commander Grimsnarl'], zone: "Veeshan's Peak" },
+  { name: 'Drolvarg Scoundrel', category: "Veeshan's Peak", match: ['Drolvarg Scoundrel'], zone: "Veeshan's Peak" },
+  { name: "Venril's Left Hand", category: "Veeshan's Peak", match: ["Venril's Left Hand", 'Venril`s Left Hand'], zone: "Veeshan's Peak" },
+  { name: 'Hoshkar', category: "Veeshan's Peak", match: ['Hoshkar'], zone: "Veeshan's Peak" },
+  { name: 'Nexona', category: "Veeshan's Peak", match: ['Nexona'], zone: "Veeshan's Peak" },
+  { name: 'Phara Dar', category: "Veeshan's Peak", match: ['Phara Dar'], zone: "Veeshan's Peak" }
 ]
 
 async function pageHtml(apiBase: string, page: string): Promise<string | undefined> {
@@ -125,9 +146,10 @@ async function p99Image(page: string): Promise<string | undefined> {
 async function eqlImage(page: string): Promise<string | undefined> {
   const html = await pageHtml(EQL, page)
   if (!html) return undefined
-  const pick = imgSrcs(html).find((s) => !/Item_\d+/i.test(s))
+  const pick = imgSrcs(html).find((s) => !/Item_\d+|WarningIcon|RaidVoidling/i.test(s))
   if (!pick) return undefined
-  return pick.startsWith('http') ? pick : EQL + pick
+  const sized = pick.replace(/\/900px-/, '/300px-')
+  return sized.startsWith('http') ? sized : EQL + sized
 }
 
 /** Multi-source image resolution: manual override → P99 portrait → eqlwiki. */
@@ -135,25 +157,31 @@ async function fetchImage(t: Curated): Promise<string | undefined> {
   if (t.image) return t.image
   const p99 = await p99Image(t.p99 ?? t.name)
   if (p99) return p99
-  await sleep(80)
+  await sleep(REQUEST_DELAY_MS)
   return eqlImage(t.page ?? t.name)
 }
 
 async function main(): Promise<void> {
+  const here = dirname(fileURLToPath(import.meta.url))
+  const outDir = resolve(here, '../src/renderer/src/data/eqlegends')
+  const outPath = resolve(outDir, 'bosses.json')
+  // A portrait already committed is a cache hit: no request, and no drift on re-run.
+  const previous = existsSync(outPath) ? (JSON.parse(readFileSync(outPath, 'utf8')) as BossData) : undefined
+  const known = new Map(previous?.targets.map((t) => [t.name, t.image]))
   const targets: RaidTarget[] = []
   let withImg = 0
   for (const t of TARGETS) {
-    const image = await fetchImage(t)
+    let image = t.image ?? known.get(t.name)
+    if (!image) {
+      image = await fetchImage(t)
+      await sleep(REQUEST_DELAY_MS)
+    }
     if (image) withImg++
     targets.push({ name: t.name, category: t.category, match: t.match, zone: t.zone, image })
     console.log(`  ${image ? '🖼 ' : '·  '}${t.name}`)
-    await sleep(120)
   }
   const data: BossData = { scrapedAt: new Date().toISOString(), targets }
-  const here = dirname(fileURLToPath(import.meta.url))
-  const outDir = resolve(here, '../src/renderer/src/data/eqlegends')
   mkdirSync(outDir, { recursive: true })
-  const outPath = resolve(outDir, 'bosses.json')
   writeFileSync(outPath, JSON.stringify(data, null, 2))
   console.log(`\nWrote ${targets.length} targets (${withImg} with images) → ${outPath}`)
 }

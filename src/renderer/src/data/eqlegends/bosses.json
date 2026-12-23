@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-08-02T06:37:16.108Z",
+  "scrapedAt": "2026-12-23T16:06:55.564Z",
   "targets": [
     {
       "name": "Lord Nagafen",
@@ -126,7 +126,8 @@
       "match": [
         "Master of Spite"
       ],
-      "zone": "Plane of Hate"
+      "zone": "Plane of Hate",
+      "image": "https://eqlwiki.com/images/3/3b/Npc_master_of_spite.png"
     },
     {
       "name": "Mistress of Scorn",
@@ -289,6 +290,145 @@
       ],
       "zone": "Plane of Sky — Efreeti Cycle (Island 8)",
       "image": "https://wiki.project1999.com/images/thumb/Npc_the_hand_of_veeshan.png/200px-Npc_the_hand_of_veeshan.png"
+    },
+    {
+      "name": "Overking Bathezid",
+      "category": "Kunark",
+      "match": [
+        "Overking Bathezid"
+      ],
+      "zone": "Chardok",
+      "image": "https://eqlwiki.com/images/thumb/0/0b/Npc_overking_bathezid.png/300px-Npc_overking_bathezid.png"
+    },
+    {
+      "name": "Queen Velazul Di`zok",
+      "category": "Kunark",
+      "match": [
+        "Queen Velazul Di`zok",
+        "Queen Velazul Di'zok"
+      ],
+      "zone": "Chardok"
+    },
+    {
+      "name": "Prince Selrach Di`zok",
+      "category": "Kunark",
+      "match": [
+        "Prince Selrach Di`zok",
+        "Prince Selrach Di'zok"
+      ],
+      "zone": "Chardok"
+    },
+    {
+      "name": "Gorenaire",
+      "category": "Kunark",
+      "match": [
+        "Gorenaire"
+      ],
+      "zone": "Dreadlands",
+      "image": "https://eqlwiki.com/images/thumb/5/5b/Npc_gorenaire.png/300px-Npc_gorenaire.png"
+    },
+    {
+      "name": "Severilous",
+      "category": "Kunark",
+      "match": [
+        "Severilous"
+      ],
+      "zone": "Emerald Jungle",
+      "image": "https://eqlwiki.com/images/thumb/9/98/Npc_severilous.png/300px-Npc_severilous.png"
+    },
+    {
+      "name": "Venril Sathir",
+      "category": "Kunark",
+      "match": [
+        "Venril Sathir"
+      ],
+      "zone": "Karnor's Castle / Veeshan's Peak",
+      "image": "https://eqlwiki.com/images/thumb/4/45/Npc_venril_sathir.png/300px-Npc_venril_sathir.png"
+    },
+    {
+      "name": "Lady-Regent Drusella",
+      "category": "Kunark",
+      "match": [
+        "Lady-Regent Drusella"
+      ],
+      "zone": "Karnor's Castle"
+    },
+    {
+      "name": "Trakanon",
+      "category": "Kunark",
+      "match": [
+        "Trakanon"
+      ],
+      "zone": "Old Sebilis",
+      "image": "https://eqlwiki.com/images/thumb/d/de/Npc_trakanon.jpg/300px-Npc_trakanon.jpg"
+    },
+    {
+      "name": "Talendor",
+      "category": "Kunark",
+      "match": [
+        "Talendor"
+      ],
+      "zone": "Skyfire Mountains",
+      "image": "https://eqlwiki.com/images/thumb/3/37/Npc_talendor.png/300px-Npc_talendor.png"
+    },
+    {
+      "name": "Faydedar",
+      "category": "Kunark",
+      "match": [
+        "Faydedar"
+      ],
+      "zone": "Timorous Deep",
+      "image": "https://eqlwiki.com/images/thumb/1/18/Npc_faydedar.jpg/300px-Npc_faydedar.jpg"
+    },
+    {
+      "name": "Commander Grimsnarl",
+      "category": "Veeshan's Peak",
+      "match": [
+        "Commander Grimsnarl"
+      ],
+      "zone": "Veeshan's Peak",
+      "image": "https://eqlwiki.com/images/f/f1/Npc_commander_grimsnarl.png"
+    },
+    {
+      "name": "Drolvarg Scoundrel",
+      "category": "Veeshan's Peak",
+      "match": [
+        "Drolvarg Scoundrel"
+      ],
+      "zone": "Veeshan's Peak"
+    },
+    {
+      "name": "Venril's Left Hand",
+      "category": "Veeshan's Peak",
+      "match": [
+        "Venril's Left Hand",
+        "Venril`s Left Hand"
+      ],
+      "zone": "Veeshan's Peak"
+    },
+    {
+      "name": "Hoshkar",
+      "category": "Veeshan's Peak",
+      "match": [
+        "Hoshkar"
+      ],
+      "zone": "Veeshan's Peak"
+    },
+    {
+      "name": "Nexona",
+      "category": "Veeshan's Peak",
+      "match": [
+        "Nexona"
+      ],
+      "zone": "Veeshan's Peak"
+    },
+    {
+      "name": "Phara Dar",
+      "category": "Veeshan's Peak",
+      "match": [
+        "Phara Dar"
+      ],
+      "zone": "Veeshan's Peak"
     }
   ]
 }

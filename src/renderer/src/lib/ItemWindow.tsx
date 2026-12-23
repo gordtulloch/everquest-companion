@@ -200,6 +200,8 @@ export interface ItemWindowProps {
    * stays blank: unknown is not tier 0 (law 1).
    */
   observedTier?: number
+  /** a tier the player is trying on: the meter follows it, over the name's and the observed one */
+  simulatedTier?: number
 }
 
 /** The window shell: the game's frame, or nothing at all on a compact hover surface. */
@@ -417,6 +419,17 @@ function ExtrasBlock({
 }
 
 /**
+ * Which tier the meter draws. A simulated one wins. Otherwise the displayed NAME wins when it
+ * states a level: that is this exact instance's tier. Our observed tier is the fallback for a base
+ * name, and only that one is chipped as yours.
+ */
+function shownTier(name: string, observed?: number, simulated?: number): { tier?: number; tierIsObserved: boolean } {
+  if (simulated !== undefined) return { tier: simulated, tierIsObserved: false }
+  const nameTier = itemTierFromName(name)
+  return { tier: nameTier ?? observed, tierIsObserved: nameTier === undefined && observed !== undefined }
+}
+
+/**
  * Draw an item the way the game's item description window does. Renders nothing but the
  * name when there's no stat data at all (an honest "we only know the name").
  */
@@ -427,15 +440,11 @@ export function ItemWindow({
   iconId,
   flavor,
   compact,
-  observedTier
+  observedTier,
+  simulatedTier
 }: ItemWindowProps): JSX.Element {
   const block = useMemo(() => stats ?? (rawStats ? parseStatsBlock(rawStats) : undefined), [stats, rawStats])
-  // The displayed NAME wins when it states a level: that is this exact instance's tier, and
-  // it is what the game itself would print. Our observed tier is the fallback for a base
-  // name — it answers "what have I got this item to?" where the wiki has nothing to say.
-  const nameTier = itemTierFromName(name)
-  const tier = nameTier ?? observedTier
-  const tierIsObserved = nameTier === undefined && observedTier !== undefined
+  const { tier, tierIsObserved } = shownTier(name, observedTier, simulatedTier)
 
   // Cast/cooldown belong to the click effect, not the attribute grid (Boots of the Long
   // Road prints them right under its `Click Effect:` line).

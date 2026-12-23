@@ -50,6 +50,7 @@ import type { MobTarget } from '../mobs/mobTarget'
 import { tierStyle, type TierStyle } from '../../lib/tierChip'
 import { formatDate, formatDateTime } from '../../lib/formatDate'
 import { cachedImageUrl } from '../../lib/imageUrl'
+import { LOCAL_PORTRAITS } from './localPortraits'
 import { useComboIntervals } from '../profiles/ClassComboData'
 import { ProvenanceChip, SlotChips } from '../profiles/ClassComboChips'
 import { spanText, spansText } from '../profiles/ClassComboLabels'
@@ -65,7 +66,8 @@ function BossImage({
   dim?: boolean
 }): JSX.Element {
   const [failed, setFailed] = useState(false)
-  if (target.image && !failed) {
+  const src = target.image ? cachedImageUrl(target.image) : LOCAL_PORTRAITS[target.name]
+  if (src && !failed) {
     return (
       <Box
         component="img"
@@ -74,7 +76,7 @@ function BossImage({
         // so it is served from the app's permanent cache instead. A URL the main process
         // refuses, or a portrait that 404s, falls through to the initials tile below via
         // onError, exactly as before.
-        src={cachedImageUrl(target.image)}
+        src={src}
         alt={target.name}
         onError={() => setFailed(true)}
         sx={{

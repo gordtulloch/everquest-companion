@@ -39,7 +39,7 @@ import {
 } from '../src/main/planner/effectIndex'
 import { effectOneLiner } from '../src/shared/planner/effectText'
 import { EQUIP_SLOTS, SOCKET_TYPES } from '../src/shared/planner/types'
-import { eraFromTag, layeredVerdict, zoneEra } from '../src/shared/planner/era'
+import { eraFromTag, layeredVerdict, layeredVerdictAt, zoneEra } from '../src/shared/planner/era'
 import { isClassAbbr } from '../src/shared/classCombo'
 import {
   ITEMS_RESEARCH,
@@ -305,10 +305,11 @@ test('THE EPIC PIN: a dropperless epic reward is out-of-era on a classic server 
     assert.equal(row.quest, true, `${key} must still read as a quest reward`)
     assert.equal(row.eraTag, 'Epics', `${key} must still carry the epic banner`)
     assert.equal(row.wikiSources, undefined, `${key} states no drop source — the pin needs that`)
-    assert.equal(layeredVerdict([], row.eraTag), 'out-of-era', key)
+    assert.equal(layeredVerdictAt([], row.eraTag, 'classic'), 'out-of-era', key)
+    assert.equal(layeredVerdict([], row.eraTag), 'in-era', `${key} opened with Kunark`)
   }
   // The tag is the whole family's evidence, not two lucky pages: every epic-bannered donor that
-  // names no zone anywhere reads out-of-era today.
+  // names no zone anywhere follows Kunark.
   const epics = donors.filter((d) => /^epic/i.test(d.eraTag ?? ''))
   assert.ok(epics.length >= 20, `only ${epics.length} epic-bannered donors`)
   assert.equal(eraFromTag('Epics'), 'kunark')

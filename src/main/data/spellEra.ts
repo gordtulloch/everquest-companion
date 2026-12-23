@@ -37,7 +37,12 @@
 import { pageEraKey } from '../pageEraDb'
 import type { PageEraFile } from '../pageEraDb'
 import type { SpellEntry } from '../../shared/types'
+import { tagIsOpen } from '../../shared/planner/era'
 import pageEraJson from './pageEra.json'
+import spellEraTagsJson from './spellEraTags.json'
+
+/** `pageEraKey(spell name)` → the page's era banner token. */
+const BANNERS: Readonly<Record<string, string | undefined>> = spellEraTagsJson
 
 /** What one era join did, for the boot line and the audit test that pins its census. */
 export interface SpellEraReport {
@@ -77,7 +82,8 @@ export function applySpellEra(
       report.silent += 1
       return s
     }
-    if (!verdict) return s
+    // The wiki's badge lags a launch: a banner naming an opened expansion beats it.
+    if (!verdict || tagIsOpen(BANNERS[pageEraKey(s.name)])) return s
     report.marked += 1
     return s.outOfEra === undefined ? { ...s, outOfEra: true } : s
   })

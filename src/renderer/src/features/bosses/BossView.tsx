@@ -29,7 +29,14 @@ import type { MobTarget } from '../mobs/mobTarget'
 import Confetti from '../../lib/Confetti'
 
 // EQL raid progression order.
-const CATEGORY_ORDER = ['Open World', 'Plane of Fear', 'Plane of Hate', 'Plane of Sky']
+const CATEGORY_ORDER = [
+  'Open World',
+  'Plane of Fear',
+  'Plane of Hate',
+  'Plane of Sky',
+  'Kunark',
+  "Veeshan's Peak"
+]
 
 const DENSITY_KEY = 'eq.bossDensity'
 type Density = 'compact' | 'comfortable'

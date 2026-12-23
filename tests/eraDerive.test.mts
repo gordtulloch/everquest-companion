@@ -28,6 +28,7 @@ import {
   buildCatalogDroppers,
   buildCatalogZones,
   buildEraDerivations,
+  buildLaunchedMobs,
   buildQuestIndex,
   deriveEra,
   eraEdges,
@@ -55,7 +56,7 @@ const QUESTS: QuestData = {
   scrapedAt: '2026-01-01T00:00:00.000Z',
   source: 'test',
   quests: [
-    { name: 'Scaled Mystic Breastplate', page: 'Scaled Mystic Armor Quests', startZone: 'East Cabilis' },
+    { name: 'Scaled Mystic Breastplate', page: 'Scaled Mystic Armor Quests', startZone: 'Kael Drakkel' },
     { name: 'A Classic Errand', page: 'A Classic Errand', startZone: 'Plane of Hate' },
     { name: 'A Quest With No Zone', page: 'A Quest With No Zone' }
   ]
@@ -63,13 +64,13 @@ const QUESTS: QuestData = {
 
 const NO_MOBS: MobData = { scrapedAt: '2026-01-01T00:00:00.000Z', source: 'test', mobs: [] }
 
-/** Two droppers, so the zone edge has something real to fold: one Kunark-only, one that also drops
+/** Two droppers, so the zone edge has something real to fold: one Velious-only, one that also drops
  *  in a zone this server ships. */
 const MOBS: MobData = {
   scrapedAt: '2026-01-01T00:00:00.000Z',
   source: 'test',
   mobs: [
-    { page: 'a brute', name: 'a brute', zones: ['Warsliks Woods', 'Dreadlands'], drops: ['Brute Hide'] },
+    { page: 'a brute', name: 'a brute', zones: ['The Great Divide', 'Kael Drakkel'], drops: ['Brute Hide'] },
     { page: 'a bat', name: 'a bat', zones: ['Plane of Hate'], drops: ['Common Hide'] },
     { page: 'a tiger', name: 'a tiger', zones: ['Lake of Ill Omen'], drops: ['Common Hide'] }
   ]
@@ -84,6 +85,7 @@ function catalogs(mobs: MobData = MOBS, pageEra: PageEraFile = NO_PAGES): EraDer
     questByName: buildQuestIndex(QUESTS),
     catalogZones: buildCatalogZones(mobs),
     catalogDroppers: buildCatalogDroppers(mobs),
+    launchedMobs: buildLaunchedMobs(mobs),
     pageEra
   }
 }
@@ -94,18 +96,18 @@ const bought = (name: string): ItemCraftIngredient => ({ name, qty: 1, sources: 
 // ---- edge 1: the wiki's own badge on a component ----------------------------------------------
 
 test('a recipe component the wiki badges out of era marks the product out, bought or not', () => {
-  // THE OWNER'S EXAMPLE, in miniature. The mold is BOUGHT, and it is still the wall: `{{Epics Era}}`
+  // THE OWNER'S EXAMPLE, in miniature. The mold is BOUGHT, and it is still the wall: `{{Velious Era}}`
   // is a claim about the content, not about the shopkeeper, and it is what the wiki draws the pill
   // on. So the badge edge takes no notice of `sources` — which is the opposite of edge 4 below, and
   // the asymmetry is the whole design.
-  const mold = item('Small Breastplate Mold', { eraTag: 'Epics' })
+  const mold = item('Small Breastplate Mold', { eraTag: 'Velious' })
   const product = item('Dwarven Plate Breastplate', { craftedBy: recipe([bought('Small Breastplate Mold')]) })
   const derived = deriveEra(product, corpusOf(mold, product), catalogs())
   assert.deepEqual(derived, {
     basis: 'component',
     verdict: 'out-of-era',
     target: 'Small Breastplate Mold',
-    detail: 'Epics'
+    detail: 'Velious'
   })
 })
 
@@ -125,7 +127,7 @@ test('ONE out-of-era component is enough, even beside components that are fine',
   const product = item('A Breastplate', {
     craftedBy: recipe([bought('Ordinary Mold'), bought('Small Breastplate Mold')])
   })
-  const corpus = corpusOf(item('Ordinary Mold', { eraTag: 'Classic' }), item('Small Breastplate Mold', { eraTag: 'Epics' }), product)
+  const corpus = corpusOf(item('Ordinary Mold', { eraTag: 'Classic' }), item('Small Breastplate Mold', { eraTag: 'Velious' }), product)
   assert.equal(deriveEra(product, corpus, catalogs())?.basis, 'component')
 })
 
@@ -158,7 +160,7 @@ test('a related quest that starts in an unopened expansion marks the item out', 
     basis: 'quest',
     verdict: 'out-of-era',
     target: 'Scaled Mystic Breastplate',
-    detail: 'East Cabilis'
+    detail: 'Kael Drakkel'
   })
 })
 
@@ -191,7 +193,7 @@ test('a DROPPED-only component whose every zone is a later expansion marks the i
     basis: 'component-zone',
     verdict: 'out-of-era',
     target: 'Brute Hide',
-    detail: 'Warsliks Woods, Dreadlands'
+    detail: 'The Great Divide, Kael Drakkel'
   })
 })
 
@@ -234,7 +236,7 @@ const SIDECAR: PageEraFile = {
     'cultural tradeskills: human': {
       title: 'Cultural Tradeskills: Human',
       outOfEra: true,
-      eraTag: 'Epics',
+      eraTag: 'Velious',
       by: 'eqlmetadata'
     },
     // a set page the wiki files as classic content — a CLAIM, and the in-era direction
@@ -261,7 +263,7 @@ test('a |notes link target the wiki badges out marks the item out, naming the pa
     basis: 'page',
     verdict: 'out-of-era',
     target: 'Cultural Tradeskills: Human',
-    detail: 'Epics'
+    detail: 'Velious'
   })
 })
 
@@ -363,7 +365,7 @@ test('the strongest edge is reported, and it is the wiki badge over our zone rea
     craftedBy: recipe([dropped('Brute Hide'), bought('Small Breastplate Mold')]),
     questUses: [{ quest: 'Scaled Mystic Breastplate', page: 'Scaled Mystic Armor Quests', source: 'wiki' }]
   })
-  const corpus = corpusOf(item('Brute Hide'), item('Small Breastplate Mold', { eraTag: 'Epics' }), product)
+  const corpus = corpusOf(item('Brute Hide'), item('Small Breastplate Mold', { eraTag: 'Velious' }), product)
   const edges = eraEdges(product, corpus, catalogs()).map((e) => e.basis).sort()
   assert.deepEqual(edges, ['component', 'component-zone', 'quest'])
   assert.equal(deriveEra(product, corpus, catalogs())?.basis, 'component')
@@ -380,7 +382,7 @@ test('`recipes` (what this item is FOR) is never walked, and neither is a second
   // ONE HOP. `Middle` is crafted from a badged mold, so `Middle` itself derives out — but `Outer`,
   // which is crafted from `Middle`, does not inherit that. `Middle` states no era of its OWN, and a
   // rule whose answer depends on how far you chose to walk cannot be checked against a screenshot.
-  const mold = item('Small Breastplate Mold', { eraTag: 'Epics' })
+  const mold = item('Small Breastplate Mold', { eraTag: 'Velious' })
   const middle = item('Middle', { craftedBy: recipe([bought('Small Breastplate Mold')]) })
   const outer = item('Outer', { craftedBy: recipe([bought('Middle')]) })
   const corpus = corpusOf(mold, middle, outer)
@@ -391,7 +393,7 @@ test('`recipes` (what this item is FOR) is never walked, and neither is a second
 // ---- the file-level build ------------------------------------------------------------------------
 
 test('the build skips any page whose OWN page or drop zones already answered', () => {
-  const mold = item('Small Breastplate Mold', { eraTag: 'Epics' })
+  const mold = item('Small Breastplate Mold', { eraTag: 'Velious' })
   const file: ItemDbFile = {
     scrapedAt: '2026-01-01T00:00:00.000Z',
     source: 'test',
@@ -415,7 +417,7 @@ test('the build skips any page whose OWN page or drop zones already answered', (
 })
 
 test('the build walks PAGES, so an |itemname alias key cannot produce a second answer', () => {
-  const mold = item('Small Breastplate Mold', { eraTag: 'Epics' })
+  const mold = item('Small Breastplate Mold', { eraTag: 'Velious' })
   const plate = item('Silent Plate', { name: 'Silent Plate (in game)', craftedBy: recipe([bought('Small Breastplate Mold')]) })
   const file: ItemDbFile = {
     scrapedAt: '2026-01-01T00:00:00.000Z',
@@ -430,4 +432,28 @@ test('the build walks PAGES, so an |itemname alias key cannot produce a second a
   }
   const built = buildEraDerivations(file, catalogs())
   assert.deepEqual([...built.keys()], ['silent plate'], 'the alias key produced its own entry')
+})
+
+// ---- a launched expansion outranks the wiki's lagging badge ---------------------------------------
+
+test('a badge naming a launched expansion states nothing against the item', () => {
+  const mold = item('A Kunark Mold', { eraTag: 'Kunark' })
+  const product = item('A Breastplate', { craftedBy: recipe([bought('A Kunark Mold')]) })
+  assert.equal(deriveEra(product, corpusOf(mold, product), catalogs()), null)
+})
+
+test('a badged dropper standing in a launched zone does not hide its loot; a revamp mob does', () => {
+  const sidecar: PageEraFile = { ...NO_PAGES, mobs: { 'a sarnak': true, 'agent of innoruuk': true } }
+  const mobs: MobData = {
+    scrapedAt: '2026-01-01T00:00:00.000Z',
+    source: 'test',
+    mobs: [
+      { page: 'a sarnak', name: 'a sarnak', zones: ['Lake of Ill Omen'] },
+      { page: 'Agent of Innoruuk', name: 'Agent of Innoruuk', zones: ['Plane of Hate'] }
+    ]
+  }
+  const kunark = item('Sarnak Loot', { dropsFrom: [{ mob: 'a sarnak' }] })
+  assert.equal(deriveEra(kunark, corpusOf(kunark), catalogs(mobs, sidecar)), null)
+  const revamp = item('Revamp Loot', { dropsFrom: [{ mob: 'Agent of Innoruuk' }] })
+  assert.equal(deriveEra(revamp, corpusOf(revamp), catalogs(mobs, sidecar))?.basis, 'drop-mob')
 })

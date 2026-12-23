@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-08-22T19:38:15.939Z",
+  "generatedAt": "2026-12-23T16:09:15.259Z",
   "note": "Images shipped with the app so it never fetches art at runtime. Every file states the exact upstream URL it came from. Regenerate with `npm run fetch:images`.",
   "sources": [
     "https://eqlwiki.com/",
     "https://wiki.project1999.com/"
   ],
   "totals": {
-    "files": 786,
-    "bytes": 3944672
+    "files": 798,
+    "bytes": 5335361
   },
   "images": [
     {
@@ -1642,6 +1642,20 @@
       "sha256": "29957a816c7e25e3358751cd5976913514c9c7546b7ee5b64d376e4218f04bb2"
     },
     {
+      "file": "item-1918.png",
+      "url": "https://eqlwiki.com/index.php?title=Special:Redirect/file/Item_1918.png",
+      "kind": "item",
+      "bytes": 569,
+      "sha256": "8645c99a86bbda7d7a692950cb812cf92c74a9f74e5cfbd468849cd49538a7dc"
+    },
+    {
+      "file": "item-1920.png",
+      "url": "https://eqlwiki.com/index.php?title=Special:Redirect/file/Item_1920.png",
+      "kind": "item",
+      "bytes": 521,
+      "sha256": "9ae681e0a14a3b1506e37ad75209eea8c811749ee66035337da4f802545eeb9a"
+    },
+    {
       "file": "item-2015.png",
       "url": "https://eqlwiki.com/index.php?title=Special:Redirect/file/Item_2015.png",
       "kind": "item",
@@ -1668,6 +1682,13 @@
       "kind": "item",
       "bytes": 1258,
       "sha256": "0ee1c8eb40ed8d9367bef601e29bfacaafa3e70c92cf6ccaa5a6ed65a14a2b26"
+    },
+    {
+      "file": "item-2850.png",
+      "url": "https://eqlwiki.com/index.php?title=Special:Redirect/file/Item_2850.png",
+      "kind": "item",
+      "bytes": 729,
+      "sha256": "423a556cf0bcb47b817a21e5c11f2a80f9b141be5acc2ec55361f28291e0a408"
     },
     {
       "file": "item-2864.png",
@@ -5310,6 +5331,20 @@
       "sha256": "93c40dcf5306c01ccfe7da4572896cc53a0b4a1333f3b95a073f63537d970cd8"
     },
     {
+      "file": "url-0da79a299db5cbdf7b402132.png",
+      "url": "https://eqlwiki.com/images/thumb/5/5b/Npc_gorenaire.png/300px-Npc_gorenaire.png",
+      "kind": "boss",
+      "bytes": 122401,
+      "sha256": "37cbdbbf78ef7ba2ef981890bf8bec8eb78d1a243fdf6353b838b3721716a4b4"
+    },
+    {
+      "file": "url-0eaf2582185e558f3ab7749b.png",
+      "url": "https://eqlwiki.com/images/thumb/0/0b/Npc_overking_bathezid.png/300px-Npc_overking_bathezid.png",
+      "kind": "boss",
+      "bytes": 148348,
+      "sha256": "e9f978d1e1e2e1750bd8e1d52b6e874cecb893d2a0ebe966db6d038b83465b69"
+    },
+    {
       "file": "url-1edc2fede2e4285994f810f9.png",
       "url": "https://wiki.project1999.com/images/thumb/Npc_lady_vox.png/200px-Npc_lady_vox.png",
       "kind": "boss",
@@ -5373,6 +5408,27 @@
       "sha256": "85e010fc88ea482d7343a3c27447c241abe4141cd61aabde1354a897242fe0a3"
     },
     {
+      "file": "url-5439c725691cb9fa7b7978a6.jpg",
+      "url": "https://eqlwiki.com/images/thumb/d/de/Npc_trakanon.jpg/300px-Npc_trakanon.jpg",
+      "kind": "boss",
+      "bytes": 11115,
+      "sha256": "714c2d6f27a7e0fa2da76a7fdbb13a36f63da828740408e2b8e6c433003530a6"
+    },
+    {
+      "file": "url-64ab04f0e959334c86c8c205.png",
+      "url": "https://eqlwiki.com/images/thumb/3/37/Npc_talendor.png/300px-Npc_talendor.png",
+      "kind": "boss",
+      "bytes": 103468,
+      "sha256": "bf2164cc50cea6febc4ab32175d06fe1d1d2aa2fc9f7c1f7afec4657d4198e45"
+    },
+    {
+      "file": "url-66593bb220c018b237b1557c.png",
+      "url": "https://eqlwiki.com/images/thumb/9/98/Npc_severilous.png/300px-Npc_severilous.png",
+      "kind": "boss",
+      "bytes": 116400,
+      "sha256": "bb81aa94a112b6a89c89d18a1150977143f83078bc68fbf28462bc752b4f9c31"
+    },
+    {
       "file": "url-6f6b95ef1be10fa44cecb0d2.png",
       "url": "https://wiki.project1999.com/images/thumb/Npc_eye_of_veeshan.png/200px-Npc_eye_of_veeshan.png",
       "kind": "boss",
@@ -5429,6 +5485,13 @@
       "sha256": "3676703325e6506a4f10f9abc04a2f4be92ba8e28c8542704238241652da2b3f"
     },
     {
+      "file": "url-a03ede1bb5fbe63b413f18e7.png",
+      "url": "https://eqlwiki.com/images/3/3b/Npc_master_of_spite.png",
+      "kind": "boss",
+      "bytes": 449966,
+      "sha256": "58ccfc5a4d070167c8ca6177491533549a2e6e70c0c74b6479043806298797a7"
+    },
+    {
       "file": "url-a83e48bcf90618e0bd4fe903.png",
       "url": "https://wiki.project1999.com/images/Npc_protector_of_sky.png",
       "kind": "boss",
@@ -5471,6 +5534,20 @@
       "sha256": "879a152afcceb17bcf883e710d6f21a60fc39a7d54d6b339c464021cc19e6687"
     },
     {
+      "file": "url-cb2e3c046de1bd6151b07c73.png",
+      "url": "https://eqlwiki.com/images/f/f1/Npc_commander_grimsnarl.png",
+      "kind": "boss",
+      "bytes": 234901,
+      "sha256": "c91c3ce7146096f68ba3497324b6bbdf22e58ba0d7064458c3d9af65a12339d0"
+    },
+    {
+      "file": "url-cca4c3596c17b8d45dc6fc03.png",
+      "url": "https://eqlwiki.com/images/thumb/4/45/Npc_venril_sathir.png/300px-Npc_venril_sathir.png",
+      "kind": "boss",
+      "bytes": 191660,
+      "sha256": "144a8fe4d02b5cba376d236fa9bd8b9678af62e37087ee0dbe5076b3e2703814"
+    },
+    {
       "file": "url-cfec173ecbe872060ff7909b.png",
       "url": "https://wiki.project1999.com/images/thumb/Npc_dread.png/200px-Npc_dread.png",
       "kind": "boss",
@@ -5504,6 +5581,13 @@
       "kind": "boss",
       "bytes": 49957,
       "sha256": "5bcd7b2fbb9ef5e97631db157f819c92a1d67af79e3996f35d0ad4b3dbfc13c8"
+    },
+    {
+      "file": "url-e1288ad582929d71e86b5060.jpg",
+      "url": "https://eqlwiki.com/images/thumb/1/18/Npc_faydedar.jpg/300px-Npc_faydedar.jpg",
+      "kind": "boss",
+      "bytes": 10611,
+      "sha256": "16cc92d85ab52c1d722030fb9bf0db4df1b37429da464334cd06fe26e37f4e89"
     },
     {
       "file": "url-eec7eb83c5f4f97a3fc97d7f.png",

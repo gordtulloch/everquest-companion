@@ -36,9 +36,18 @@ function fractionMax(full: number): number {
 export interface UpgradeSliderProps {
   state: ItemUpgradeState
   onChange: (next: ItemUpgradeState) => void
+  /** let the row wrap, for a column too narrow to hold it on one line */
+  wrap?: boolean
+  /** the label's hover text */
+  title?: string
 }
 
-export default function UpgradeSlider({ state, onChange }: UpgradeSliderProps): JSX.Element {
+export default function UpgradeSlider({
+  state,
+  onChange,
+  wrap,
+  title = 'What the table is showing: every stat scaled to this upgrade state, the way the item window reads it.'
+}: UpgradeSliderProps): JSX.Element {
   const max = fractionMax(state.full)
   const base = state.full === ITEM_UPGRADE_BASE.full && state.fraction === ITEM_UPGRADE_BASE.fraction
   return (
@@ -46,7 +55,8 @@ export default function UpgradeSlider({ state, onChange }: UpgradeSliderProps): 
       direction="row"
       spacing={1.5}
       alignItems="center"
-      sx={{ flexWrap: 'nowrap', minWidth: 0 }}
+      useFlexGap
+      sx={{ flexWrap: wrap ? 'wrap' : 'nowrap', minWidth: 0 }}
       data-testid="gear-upgrade"
     >
       <Typography variant="caption" color="text.secondary" sx={{ flexShrink: 0 }}>
@@ -77,7 +87,7 @@ export default function UpgradeSlider({ state, onChange }: UpgradeSliderProps): 
         data-testid="gear-upgrade-label"
         color={base ? 'text.secondary' : 'primary.main'}
         sx={{ flexShrink: 0, fontVariantNumeric: 'tabular-nums', minWidth: 132 }}
-        title="What the table is showing: every stat scaled to this upgrade state, the way the item window reads it."
+        title={title}
       >
         Tier {state.full}
         {max > 0 && ` · ${String(state.fraction)}/${String(max + 1)}`} · {percentLabel(state)}

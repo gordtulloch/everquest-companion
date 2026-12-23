@@ -1,0 +1,6733 @@
+{
+ "scrapedAt": "2026-08-22T19:51:37.602Z",
+ "source": "eqlwiki.com: the class epic quest pages",
+ "quests": [
+  {
+   "className": "Bard",
+   "page": "Bard Epic Quest",
+   "giver": "Baldric Slezaf",
+   "startZone": "Dreadlands",
+   "rewards": [
+    "Singing Short Sword"
+   ],
+   "rewardIcons": {
+    "Singing Short Sword": 882
+   },
+   "sections": [
+    {
+     "title": "Maestro's Symphony Page 24 Top",
+     "steps": [
+      {
+       "text": "Talk to Konia Swiftfoot in Western Karana (guard tower #4), receive a Torch of Misty",
+       "depth": 0,
+       "items": [
+        "Torch of Misty"
+       ],
+       "mobs": [
+        "Konia Swiftfoot"
+       ]
+      },
+      {
+       "text": "Give the torch to Fajio Knejo in Misty Thicket, receive Torch of Ro",
+       "depth": 0,
+       "items": [
+        "Torch of Ro"
+       ],
+       "mobs": [
+        "Fajio Knejo"
+       ]
+      },
+      {
+       "text": "Give the torch to Andad Filla in South Ro, receive Torch of Rathe",
+       "depth": 0,
+       "items": [
+        "Torch of Rathe"
+       ],
+       "mobs": [
+        "Andad Filla"
+       ]
+      },
+      {
+       "text": "Give the torch to Misty Tekchita in Lake Rathetear, receive ring Proof of Speed",
+       "depth": 0,
+       "items": [
+        "Proof of Speed"
+       ],
+       "mobs": [
+        "Misty Tekcihta"
+       ]
+      },
+      {
+       "text": "Give the ring to Konia Swiftfoot in W Karana, receive Maestro's Symphony Page 24 Top",
+       "depth": 0,
+       "items": [
+        "Maestro's Symphony Page 24 Top"
+       ],
+       "mobs": [
+        "Konia Swiftfoot"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Maestro's Symphony Page 24 Bottom",
+     "steps": [
+      {
+       "text": "Ask Baenar Swiftsong in South Karana, “what doll,” receive Solusek Mining Company Invoice",
+       "depth": 0,
+       "items": [
+        "Solusek Mining Company Invoice"
+       ],
+       "mobs": [
+        "Baenar Swiftsong"
+       ]
+      },
+      {
+       "text": "Take the invoice to Marfen Binkdirple in Solusek's Eye, receive Mechanical Doll",
+       "depth": 0,
+       "items": [
+        "Mechanical Doll"
+       ],
+       "mobs": [
+        "Marfen Binkdirple"
+       ]
+      },
+      {
+       "text": "Give the doll to Serra in Unrest, receive Note for Baenar previously Ripped Qeynos Bards Guild Flyer ? I didn't get this 2nd one on turn in 2/6/25",
+       "depth": 0,
+       "items": [
+        "Note for Baenar",
+        "Ripped Qeynos Bards Guild Flyer"
+       ],
+       "mobs": [
+        "Serra"
+       ]
+      },
+      {
+       "text": "Give the note to Baenar Swiftsong in South Karana, receive a Note to Maligar",
+       "depth": 0,
+       "items": [
+        "Note to Maligar"
+       ],
+       "mobs": [
+        "Baenar Swiftsong"
+       ]
+      },
+      {
+       "text": "Give the note to Maligar in Western Plains of Karana",
+       "depth": 0,
+       "items": [],
+       "mobs": [
+        "Maligar"
+       ]
+      },
+      {
+       "text": "Kill [45]Maligar's Enraged Doppleganger, loot his head",
+       "depth": 0,
+       "items": [],
+       "mobs": [
+        "Maligar's Enraged Doppleganger"
+       ]
+      },
+      {
+       "text": "Give Maligar's Head to Baenar Swiftsong, receive Mahlin's Mystical Bongos.",
+       "depth": 0,
+       "items": [
+        "Maligar's Head",
+        "Mahlin's Mystical Bongos"
+       ],
+       "mobs": [
+        "Baenar Swiftsong"
+       ]
+      },
+      {
+       "text": "Give Mahlin's Mystical Bongos to Konia Swiftfoot in Western Karana (guard tower #4), receive Maestro's Symphony Page 24 Bottom",
+       "depth": 0,
+       "items": [
+        "Mahlin's Mystical Bongos",
+        "Maestro's Symphony Page 24 Bottom"
+       ],
+       "mobs": [
+        "Konia Swiftfoot"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Maestro's Symphony Page 25",
+     "steps": [
+      {
+       "text": "Kill [36]Blackwing in Rathe Mountains, loot Onyx Drake Gut",
+       "depth": 0,
+       "items": [
+        "Onyx Drake Gut"
+       ],
+       "mobs": [
+        "Blackwing"
+       ]
+      },
+      {
+       "text": "Kill [51]Nezekezena or [47]Phurzikon in Burning Woods, loot Red Wurm Gut",
+       "depth": 0,
+       "items": [
+        "Red Wurm Gut"
+       ],
+       "mobs": [
+        "Nezekezena",
+        "Phurzikon"
+       ]
+      },
+      {
+       "text": "Kill [51]Eldrig the Old in Skyfire Mountains, loot Chromodrac Gut",
+       "depth": 0,
+       "items": [
+        "Chromodrac Gut"
+       ],
+       "mobs": [
+        "Eldrig the Old"
+       ]
+      },
+      {
+       "text": "Give all the guts to Kelkim Menkia in South Karana, receive Maestro's Symphony Page 25",
+       "depth": 0,
+       "items": [
+        "Maestro's Symphony Page 25"
+       ],
+       "mobs": [
+        "Kelkim Menkia"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Mystical Lute Head",
+     "steps": [
+      {
+       "text": "(OPTIONAL) Kill [45]Quag Maelstrom in Ocean of Tears, loot Alluring Horn.",
+       "depth": 0,
+       "items": [
+        "Alluring Horn"
+       ],
+       "mobs": [
+        "Quag Maelstrom"
+       ]
+      },
+      {
+       "text": "(OPTIONAL) Give Alluring Horn to Vedico Windwhisper in Butcherblock Mountains, receive a Note to Forpar Fizfla.",
+       "depth": 0,
+       "items": [
+        "Alluring Horn",
+        "Note to Forpar Fizfla"
+       ],
+       "mobs": [
+        "Vedico Windwhisper"
+       ]
+      },
+      {
+       "text": "(OPTIONAL) Give Note to Forpar Fizfla to Forpar Fizfla in Steamfont Mountains.",
+       "depth": 0,
+       "items": [
+        "Note to Forpar Fizfla"
+       ],
+       "mobs": [
+        "Forpar Fizfla"
+       ]
+      },
+      {
+       "text": "Kill [53]Phinigel Autropos in Kedge Keep, loot Kedge Backbone",
+       "depth": 0,
+       "items": [
+        "Kedge Backbone"
+       ],
+       "mobs": [
+        "Phinigel Autropos"
+       ]
+      },
+      {
+       "text": "Kill an [48]Amygdalan warrior in Plane of Fear, loot Amygdalan Tendril",
+       "depth": 0,
+       "items": [
+        "Amygdalan Tendril"
+       ],
+       "mobs": [
+        "Amygdalan warrior"
+       ]
+      },
+      {
+       "text": "Kill [52]Drolvarg Warlord in Karnor's Castle, loot Petrified Werewolf Skull",
+       "depth": 0,
+       "items": [
+        "Petrified Werewolf Skull"
+       ],
+       "mobs": [
+        "a Drolvarg warlord"
+       ]
+      },
+      {
+       "text": "Say \"What Components\" to Forpar Fizfla in Steamfont Mountains, Receive Forpar's Note to Himself.",
+       "depth": 0,
+       "items": [
+        "Forpar's Note to Himself"
+       ],
+       "mobs": [
+        "Forpar Fizfla"
+       ]
+      },
+      {
+       "text": "Give Forpar's Note to Himself, Kedge Backbone, Amygdalan Tendril, Petrified Werewolf Skull to Forpar and receive Mystical Lute Head",
+       "depth": 0,
+       "items": [
+        "Forpar's Note to Himself",
+        "Kedge Backbone",
+        "Amygdalan Tendril",
+        "Petrified Werewolf Skull",
+        "Mystical Lute Head"
+       ],
+       "mobs": [
+        "Forpar Fizfla"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Mystical Lute Body",
+     "steps": [
+      {
+       "text": "Kill a red dragon (Lord Nagafen, Zordakalicus Ragefire, Talendor) or Nortlav the Scalekeeper and loot Red Dragon Scales",
+       "depth": 0,
+       "items": [
+        "Red Dragon Scales"
+       ],
+       "mobs": [
+        "Lord Nagafen",
+        "Zordakalicus Ragefire",
+        "Talendor",
+        "Nortlav the Scalekeeper"
+       ]
+      },
+      {
+       "text": "Kill a white dragon (Lady Vox, Gorenaire), loot White Dragon Scales",
+       "depth": 0,
+       "items": [
+        "White Dragon Scales"
+       ],
+       "mobs": [
+        "Lady Vox",
+        "Gorenaire"
+       ]
+      },
+      {
+       "text": "Give 1 metal bits (smithed), Red Dragon Scales and White Dragon Scales to Forpar, receive Mystical Lute Body",
+       "depth": 0,
+       "items": [
+        "metal bits",
+        "Red Dragon Scales",
+        "White Dragon Scales",
+        "Mystical Lute Body"
+       ],
+       "mobs": [
+        "Forpar Fizfla"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Undead Dragongut Strings",
+     "steps": [
+      {
+       "text": "Give An Undead Bard your Mystical Lute Body. Kill An Undead Bard, upon death he spawns Trakanon (triggered), kill Trakanon (triggered) and loot Undead Dragongut Strings.",
+       "depth": 0,
+       "items": [
+        "Mystical Lute Body",
+        "Undead Dragongut Strings"
+       ],
+       "mobs": [
+        "An Undead Bard",
+        "Trakanon"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Mystical Lute",
+     "steps": [
+      {
+       "text": "Give Mystical Lute Head, Mystical Lute Body and Undead Dragongut Strings to Forpar, receive the Mystical Lute",
+       "depth": 0,
+       "items": [
+        "Mystical Lute Head",
+        "Mystical Lute Body",
+        "Undead Dragongut Strings",
+        "Mystical Lute"
+       ],
+       "mobs": [
+        "Forpar Fizfla"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Singing Short Sword!",
+     "steps": [
+      {
+       "text": "Give Maestro's Symphony Page 24 top, Maestro's Symphony Page 24 bottom, Maestro's Symphony Page 25 and Mystical Lute to Baldric Slezaf, receive Singing Short Sword",
+       "depth": 0,
+       "items": [
+        "Maestro's Symphony Page 24 top",
+        "Maestro's Symphony Page 24 bottom",
+        "Maestro's Symphony Page 25",
+        "Mystical Lute",
+        "Singing Short Sword"
+       ],
+       "mobs": [
+        "Baldric Slezaf"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "className": "Cleric",
+   "page": "Cleric Epic Quest",
+   "giver": "Shmendrik Lavawalker",
+   "startZone": "Lake Rathetear",
+   "rewards": [
+    "Water Sprinkler of Nem Ankh"
+   ],
+   "rewardIcons": {
+    "Water Sprinkler of Nem Ankh": 741
+   },
+   "sections": [
+    {
+     "title": "Orb of Frozen Water",
+     "steps": [
+      {
+       "text": "Loot Lord Bergurgle's Crown from Lord Bergurgle in Lake Rathetear",
+       "depth": 0,
+       "items": [
+        "Lord Bergurgle's Crown"
+       ],
+       "mobs": [
+        "Lord Bergurgle"
+       ]
+      },
+      {
+       "text": "Give Lord Bergurgle's Crown to Shmendrik Lavawalker in Lake Rathetear to spawn Natasha Whitewater nearby - receive Oil of Fennin Ro (Natasha Whitewater will despawn 5 minutes after spawning in Lake Rathetear unless engaged in combat and after turning in the Damaged Goblin Crown.)",
+       "depth": 1,
+       "items": [
+        "Lord Bergurgle's Crown",
+        "Oil of Fennin Ro"
+       ],
+       "mobs": [
+        "Shmendrik Lavawalker",
+        "Natasha Whitewater"
+       ]
+      },
+      {
+       "text": "Kill Shmendrik Lavawalker to spawn A Spirit of Flame",
+       "depth": 0,
+       "items": [],
+       "mobs": [
+        "Shmendrik Lavawalker",
+        "a spirit of flame"
+       ]
+      },
+      {
+       "text": "Loot Damaged Goblin Crown from A Spirit of Flame (Do not let Natasha Whitewater get the last hit or the corpse will disappear)",
+       "depth": 1,
+       "items": [
+        "Damaged Goblin Crown"
+       ],
+       "mobs": [
+        "a spirit of flame"
+       ]
+      },
+      {
+       "text": "Give Damaged Goblin Crown to Natasha Whitewater -- receive Ornate Sea Shell (Natasha Whitewater will despawn 5 minutes after spawning in Lake Rathetear unless engaged in combat and after turning in the Damaged Goblin Crown.)",
+       "depth": 1,
+       "items": [
+        "Damaged Goblin Crown",
+        "Ornate Sea Shell"
+       ],
+       "mobs": [
+        "Natasha Whitewater"
+       ]
+      },
+      {
+       "text": "Give Ornate Sea Shell to Omat Vastsea in Timorous Deep -- receive Coral Statue of Tarew",
+       "depth": 1,
+       "items": [
+        "Ornate Sea Shell",
+        "Coral Statue of Tarew"
+       ],
+       "mobs": [
+        "Omat Vastsea"
+       ]
+      },
+      {
+       "text": "Give the Coral Statue of Tarew to a Seeker in The Temple of Solusek Ro causing them to become A Plasmatic Priest",
+       "depth": 1,
+       "items": [
+        "Coral Statue of Tarew"
+       ],
+       "mobs": [
+        "a seeker",
+        "a plasmatic priest"
+       ]
+      },
+      {
+       "text": "Kill A Plasmatic Priest in The Temple of Solusek Ro and loot Blood Soaked Plasmatic Priest Robe",
+       "depth": 1,
+       "items": [
+        "Blood Soaked Plasmatic Priest Robe"
+       ],
+       "mobs": [
+        "a plasmatic priest"
+       ]
+      },
+      {
+       "text": "Give the Blood Soaked Plasmatic Priest Robe to Omat Vastsea - receive Orb of Frozen Water (This spawns Natasha inside the hut, It is suggested you wait to turn in until you have Lord Gimblox's Signet Ring)",
+       "depth": 1,
+       "items": [
+        "Blood Soaked Plasmatic Priest Robe",
+        "Orb of Frozen Water",
+        "Lord Gimblox's Signet Ring"
+       ],
+       "mobs": [
+        "Omat Vastsea"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Orb of Clear Water",
+     "steps": [
+      {
+       "text": "Loot Lord Gimblox's Signet Ring from Lord Gimblox in Solusek's Eye",
+       "depth": 0,
+       "items": [
+        "Lord Gimblox's Signet Ring"
+       ],
+       "mobs": [
+        "Lord Gimblox"
+       ]
+      },
+      {
+       "text": "Give Lord Gimblox's Signet Ring to Natasha Whitewater in Timorous Deep - receive Ornate Sea Shell(v2) (This despawns Natasha)",
+       "depth": 1,
+       "items": [
+        "Lord Gimblox's Signet Ring",
+        "Ornate Sea Shell"
+       ],
+       "mobs": [
+        "Natasha Whitewater"
+       ]
+      },
+      {
+       "text": "Give Ornate Sea Shell(v2) to Naxot Deepwater in Burning Woods - receive Message to Natasha (This spawns Ixiblat Fer)",
+       "depth": 1,
+       "items": [
+        "Ornate Sea Shell",
+        "Message to Natasha"
+       ],
+       "mobs": [
+        "Naxot Deepwater"
+       ]
+      },
+      {
+       "text": "Loot Sceptre of Ixiblat Fer from Ixiblat Fer in Burning Woods",
+       "depth": 2,
+       "items": [
+        "Sceptre of Ixiblat Fer"
+       ],
+       "mobs": [
+        "Ixiblat Fer"
+       ]
+      },
+      {
+       "text": "Loot Singed Scroll from Overking Bathezid in Chardok",
+       "depth": 0,
+       "items": [],
+       "mobs": [
+        "Overking Bathezid"
+       ]
+      },
+      {
+       "text": "Give Sceptre of Ixiblat Fer and Singed Scroll to Omat Vastsea - - receive Orb of Clear Water (This spawns Natasha inside the hut)",
+       "depth": 1,
+       "items": [
+        "Sceptre of Ixiblat Fer",
+        "Orb of Clear Water"
+       ],
+       "mobs": [
+        "Omat Vastsea"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Orb of Vapor (Classic)",
+     "steps": [
+      {
+       "text": "Give Message to Natasha (Received when spawning Ixiblat Fer) to Natasha Whitewater in Timorous Deep - receive Shimmering Pearl* (This does not despawn Natasha)",
+       "depth": 0,
+       "items": [
+        "Message to Natasha",
+        "Shimmering Pearl*"
+       ],
+       "mobs": [
+        "Natasha Whitewater"
+       ]
+      },
+      {
+       "text": "Give Shimmering Pearl to Zordak Ragefire in Nagafen's Lair -- causes him to repop as Zordakalicus Ragefire and attack you - kill and loot Heart of Zordak Ragefire",
+       "depth": 1,
+       "items": [
+        "Shimmering Pearl*",
+        "Heart of Zordak Ragefire"
+       ],
+       "mobs": [
+        "Zordak Ragefire",
+        "Zordakalicus Ragefire"
+       ]
+      },
+      {
+       "text": "Give Heart of Zordak Ragefire to Omat Vastsea - receive Orb of Vapor (Do NOT do this until ready to turn all orbs into Jhassad, as this step spawns Jhassad for the final turn in)",
+       "depth": 1,
+       "items": [
+        "Heart of Zordak Ragefire"
+       ],
+       "mobs": [
+        "Omat Vastsea"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Water Sprinkler of Nem Ankh",
+     "steps": [
+      {
+       "text": "Give all three orbs (Frozen Water / Clear Water / Vapor) to Jhassad Oceanson in Timorous Deep -- receive Orb of Triumvirate (This spawns the Avatar of Water in the lake)",
+       "depth": 0,
+       "items": [],
+       "mobs": [
+        "Jhassad Oceanson",
+        "Avatar of Water"
+       ]
+      },
+      {
+       "text": "Give Orb of Triumvirate to Avatar of Water - receive Water Sprinkler of Nem Ankh",
+       "depth": 1,
+       "items": [
+        "Water Sprinkler of Nem Ankh"
+       ],
+       "mobs": [
+        "Avatar of Water"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "className": "Druid",
+   "page": "Druid Epic Quest",
+   "startZone": "Burning Woods",
+   "rewards": [
+    "Elaborate Scimitar",
+    "Nature Walkers Scimitar"
+   ],
+   "rewardIcons": {
+    "Elaborate Scimitar": 1169,
+    "Nature Walkers Scimitar": 1169
+   },
+   "sections": [
+    {
+     "title": "Steps",
+     "steps": [
+      {
+       "text": "Acquire a Shiny Tin Bowl ( Warning : You must be ready to face Dark Elfs, by starting East Karana part, Nuien trigger Teloa, who trigger Dark Elfs )",
+       "depth": 0,
+       "items": [
+        "Shiny Tin Bowl"
+       ],
+       "mobs": []
+      },
+      {
+       "text": "Speak with Telin Darkforest in Burning Wood and say \"I will take action\" to receive a Worn note.",
+       "depth": 1,
+       "items": [
+        "Worn note"
+       ],
+       "mobs": [
+        "Telin Darkforest"
+       ]
+      },
+      {
+       "text": "Spawn Faelin Bloodbriar in Greater Faydark and give her the Worn Note to receive Faelin`s Ring.",
+       "depth": 1,
+       "items": [
+        "Faelin`s Ring"
+       ],
+       "mobs": [
+        "Faelin Bloodbriar"
+       ]
+      },
+      {
+       "text": "Give Giz X`Tin in Kithicor Forest Faelin`s Ring to receive a Dark Metal Coin.",
+       "depth": 1,
+       "items": [
+        "Dark Metal Coin"
+       ],
+       "mobs": [
+        "Giz X`Tin"
+       ]
+      },
+      {
+       "text": "Give Telin Darkforest in Burning Wood the Dark Metal Coin to receive Worn Dark Metal Coin.",
+       "depth": 1,
+       "items": [
+        "Worn Dark Metal Coin"
+       ],
+       "mobs": [
+        "Telin Darkforest"
+       ]
+      },
+      {
+       "text": "Give Althele in East Karana the Worn Dark Metal Coin to receive Braided Grass Amulet.",
+       "depth": 1,
+       "items": [
+        "Braided Grass Amulet"
+       ],
+       "mobs": [
+        "Althele"
+       ]
+      },
+      {
+       "text": "Give Sionae (-2300, -930 in East Karana) the Braided Grass Amulet. (Amulet is returned)",
+       "depth": 1,
+       "items": [],
+       "mobs": [
+        "Sionae"
+       ]
+      },
+      {
+       "text": "Give Nuien (-3650, 300 in East Karana) the Braided Grass Amulet. (Amulet is returned)",
+       "depth": 1,
+       "items": [],
+       "mobs": [
+        "Nuien"
+       ]
+      },
+      {
+       "text": "CAUTION, THIS STEP SPAWNS AN ENEMY YOU MUST INTERCEPT: Give Teloa (-3800, -2860 in East Karana) the Braided Grass Amulet, spawning the Dark Elf Corruptor and two Dark Elf Reaver at (-700, -1450) Note: They run really fast when spawned, almost SoW fast",
+       "depth": 1,
+       "items": [],
+       "mobs": [
+        "Teloa",
+        "Dark Elf Corruptor",
+        "Dark Elf Reaver"
+       ]
+      },
+      {
+       "text": "Kill the Dark Elf Corruptor, loot Fleshbound Tome.",
+       "depth": 1,
+       "items": [
+        "Fleshbound Tome"
+       ],
+       "mobs": [
+        "Dark Elf Corruptor"
+       ]
+      },
+      {
+       "text": "Give Althele in East Karana the Fleshbound Tome to receive Earth Stained Note.",
+       "depth": 1,
+       "items": [
+        "Earth Stained Note"
+       ],
+       "mobs": [
+        "Althele"
+       ]
+      },
+      {
+       "text": "Give Ella Foodcrafter in Misty Thicket the Earth Stained Note to receive a Shiny Tin Bowl.",
+       "depth": 1,
+       "items": [
+        "Shiny Tin Bowl"
+       ],
+       "mobs": [
+        "Ella Foodcrafter"
+       ]
+      },
+      {
+       "text": "Forage the Hardened Mixture",
+       "depth": 0,
+       "items": [
+        "Hardened Mixture"
+       ],
+       "mobs": []
+      },
+      {
+       "text": "Forage the following four items:",
+       "depth": 1,
+       "items": [],
+       "mobs": []
+      },
+      {
+       "text": "Chilled Tundra Root from Everfrost.",
+       "depth": 2,
+       "items": [
+        "Chilled Tundra Root"
+       ],
+       "mobs": []
+      },
+      {
+       "text": "Ripened Heartfruit from Greater Faydark.",
+       "depth": 2,
+       "items": [
+        "Ripened Heartfruit"
+       ],
+       "mobs": []
+      },
+      {
+       "text": "Speckled Molded Mushroom from Innothule Swamp.",
+       "depth": 2,
+       "items": [
+        "Speckled Molded Mushroom"
+       ],
+       "mobs": []
+      },
+      {
+       "text": "Sweetened Mudroot from Misty Thicket.",
+       "depth": 2,
+       "items": [
+        "Sweetened Mudroot"
+       ],
+       "mobs": []
+      },
+      {
+       "text": "Combine all four items in the Shiny Tin Bowl to make a Hardened Mixture.",
+       "depth": 1,
+       "items": [
+        "Shiny Tin Bowl",
+        "Hardened Mixture"
+       ],
+       "mobs": []
+      },
+      {
+       "text": "Make a Runecrested Bowl",
+       "depth": 0,
+       "items": [
+        "Runecrested Bowl"
+       ],
+       "mobs": []
+      },
+      {
+       "text": "Acquire an Ancient Pattern",
+       "depth": 1,
+       "items": [
+        "Ancient Pattern"
+       ],
+       "mobs": []
+      },
+      {
+       "text": "Speak with Alrik Farsight in Timorous Deep and say \"I will take the artifact\" to receive a Crushed Pot.",
+       "depth": 2,
+       "items": [
+        "Crushed Pot"
+       ],
+       "mobs": [
+        "Alrik Farsight"
+       ]
+      },
+      {
+       "text": "Give Farios Elianos in Felwithe South the Crushed Pot to receive a Grocery List.",
+       "depth": 2,
+       "items": [
+        "Grocery List"
+       ],
+       "mobs": [
+        "Farios Elianos"
+       ]
+      },
+      {
+       "text": "Give Merchant Nora in Northern Felwithe the Grocery List to receive a Bag of Provisions.",
+       "depth": 2,
+       "items": [
+        "Bag of Provisions"
+       ],
+       "mobs": [
+        "Merchant Nora"
+       ]
+      },
+      {
+       "text": "Give Farios Elianos the Bag of Provisions to receive a Receipt.",
+       "depth": 2,
+       "items": [
+        "Receipt"
+       ],
+       "mobs": [
+        "Farios Elianos"
+       ]
+      },
+      {
+       "text": "Give Alrik Farsight in Timorous Deep the Receipt to receive an Ancient Pattern.",
+       "depth": 2,
+       "items": [
+        "Ancient Pattern"
+       ],
+       "mobs": [
+        "Alrik Farsight"
+       ]
+      },
+      {
+       "text": "Acquire some Platinum Speckled Powder",
+       "depth": 1,
+       "items": [
+        "Platinum Speckled Powder"
+       ],
+       "mobs": []
+      },
+      {
+       "text": "Forage a Rose of Firiona from Firiona Vie.",
+       "depth": 2,
+       "items": [
+        "Rose of Firiona"
+       ],
+       "mobs": []
+      },
+      {
+       "text": "Hail Merdan Fleetfoot in Surefall Glade, ask him \"Who is Niera?\", then hand him the Rose of Firiona to receive a Wood Painting.",
+       "depth": 2,
+       "items": [
+        "Wood Painting"
+       ],
+       "mobs": [
+        "Merdan Fleetfoot"
+       ]
+      },
+      {
+       "text": "Give a human skeleton in Frontier Mountains (behind the giant fort) the Wood Painting to receive a Silver Chained Locket.",
+       "depth": 2,
+       "items": [
+        "Silver Chained Locket"
+       ],
+       "mobs": [
+        "a human skeleton"
+       ]
+      },
+      {
+       "text": "Give Niera Farbreeze in Surefall Glade the Silver Chained Locket to receive Platinum Speckled Powder.",
+       "depth": 2,
+       "items": [
+        "Platinum Speckled Powder"
+       ],
+       "mobs": [
+        "Niera Farbreeze"
+       ]
+      },
+      {
+       "text": "Acquire some Enchanted Clay",
+       "depth": 1,
+       "items": [
+        "Enchanted Clay"
+       ],
+       "mobs": []
+      },
+      {
+       "text": "Kill a black reaver in City of Mist, loot a Jade Reaver.",
+       "depth": 2,
+       "items": [
+        "Jade Reaver"
+       ],
+       "mobs": [
+        "a black reaver"
+       ]
+      },
+      {
+       "text": "Give Kinlo Strongarm in North Kaladim the Jade Reaver to receive Enchanted Clay.",
+       "depth": 2,
+       "items": [
+        "Enchanted Clay"
+       ],
+       "mobs": [
+        "Kinlo Strongarm"
+       ]
+      },
+      {
+       "text": "Combine the Ancient Pattern, Platinum Speckled Powder, and Enchanted Clay in a Pottery Wheel to create a Runecrested Bowl.",
+       "depth": 1,
+       "items": [
+        "Ancient Pattern",
+        "Platinum Speckled Powder",
+        "Enchanted Clay",
+        "Runecrested Bowl"
+       ],
+       "mobs": []
+      },
+      {
+       "text": "Trade Stones for an Elaborate Scimitar",
+       "depth": 0,
+       "items": [
+        "Elaborate Scimitar"
+       ],
+       "mobs": []
+      },
+      {
+       "text": "Give the Hardened Mixture and Runecrested Bowl to Ella Foodcrafter in Misty Thicket to receive a Softly Glowing Stone.",
+       "depth": 1,
+       "items": [
+        "Hardened Mixture",
+        "Runecrested Bowl",
+        "Softly Glowing Stone"
+       ],
+       "mobs": [
+        "Ella Foodcrafter"
+       ]
+      },
+      {
+       "text": "Create a Summoned: Firefly Globe (level 1 Druid spell, NO RENT, only castable at night: 7p - 4a).",
+       "depth": 1,
+       "items": [
+        "Summoned: Firefly Globe"
+       ],
+       "mobs": []
+      },
+      {
+       "text": "Purchase Scroll of Resurrection (level 49 Cleric spell).",
+       "depth": 1,
+       "items": [],
+       "mobs": []
+      },
+      {
+       "text": "Give Venril Sathir Remains in Karnor's Castle the Summoned: Firefly Globe to spawn Spirit of Venril Sathir.",
+       "depth": 1,
+       "items": [],
+       "mobs": [
+        "Venril Sathir's remains",
+        "Spirit of Venril Sathir"
+       ]
+      },
+      {
+       "text": "Give Spirit of Venril Sathir in Karnor's Castle the Spell: Resurrection to spawn Venril Sathir.",
+       "depth": 1,
+       "items": [],
+       "mobs": [
+        "Spirit of Venril Sathir",
+        "Venril Sathir"
+       ]
+      },
+      {
+       "text": "Slay Venril Sathir in Karnor's Castle and loot a Pulsing Green Stone.",
+       "depth": 1,
+       "items": [
+        "Pulsing Green Stone"
+       ],
+       "mobs": [
+        "Venril Sathir"
+       ]
+      },
+      {
+       "text": "Give Foloal Stormforest in Firiona Vie the Pulsing Green Stone and Softly Glowing Stone to receive a Warmly Glowing Stone.",
+       "depth": 1,
+       "items": [
+        "Warmly Glowing Stone"
+       ],
+       "mobs": [
+        "Foloal Stormforest"
+       ]
+      },
+      {
+       "text": "Give Ella Foodcrafter in Misty Thicket the Warmly Glowing Stone to receive an Elaborate Scimitar.",
+       "depth": 1,
+       "items": [
+        "Elaborate Scimitar"
+       ],
+       "mobs": [
+        "Ella Foodcrafter"
+       ]
+      },
+      {
+       "text": "Cleanse Spirits",
+       "depth": 0,
+       "items": [],
+       "mobs": []
+      },
+      {
+       "text": "Cleanse the Spirits of Antonica",
+       "depth": 1,
+       "items": [],
+       "mobs": []
+      },
+      {
+       "text": "Kill corrupted wooly mammoth (level 30) in Everfrost Peaks, loot a Chunk of Tundra.",
+       "depth": 2,
+       "items": [
+        "Chunk of Tundra"
+       ],
+       "mobs": [
+        "corrupted wooly mammoth"
+       ]
+      },
+      {
+       "text": "Kill corrupted shaman (level 40) in Lake Rathetear, loot Clean Lakewater.",
+       "depth": 2,
+       "items": [
+        "Clean Lakewater"
+       ],
+       "mobs": [
+        "corrupted shaman"
+       ]
+      },
+      {
+       "text": "Kill corrupted hill giant (level 40) in Rathe Mountains, loot an Ancient Rock.",
+       "depth": 2,
+       "items": [
+        "Ancient Rock"
+       ],
+       "mobs": [
+        "corrupted hill giant"
+       ]
+      },
+      {
+       "text": "Give Withered treant in Northern Karana the Chunk of Tundra, Clean Lakewater and Ancient Rock to receive a Warm Pulsing Treant Heart.",
+       "depth": 2,
+       "items": [
+        "Chunk of Tundra",
+        "Clean Lakewater",
+        "Ancient Rock",
+        "Warm Pulsing Treant Heart"
+       ],
+       "mobs": [
+        "withered treant"
+       ]
+      },
+      {
+       "text": "Give Yeka Ias in Southern Karana the Warm Pulsing Treant Heart to receive Cleansed Spirit of Antonica.",
+       "depth": 2,
+       "items": [
+        "Cleansed Spirit of Antonica"
+       ],
+       "mobs": [
+        "Yeka Ias"
+       ]
+      },
+      {
+       "text": "Cleanse the Spirits of Faydwer",
+       "depth": 1,
+       "items": [],
+       "mobs": []
+      },
+      {
+       "text": "Kill Corrupted Seahorse (level 53) in Kedge Keep, loot Kedge Cave Crystals.",
+       "depth": 2,
+       "items": [
+        "Kedge Cave Crystals"
+       ],
+       "mobs": [
+        "corrupted seahorse"
+       ]
+      },
+      {
+       "text": "Kill Corrupted seafury cyclops (level 52) in Ocean of Tears, loot Ocean of Tears Seavines.",
+       "depth": 2,
+       "items": [
+        "Ocean of Tears Seavines"
+       ],
+       "mobs": [
+        "corrupted seafury cyclops"
+       ]
+      },
+      {
+       "text": "Kill Corrupted brownie (level 51) in Lesser Faydark, loot Green Heartwood Branch.",
+       "depth": 2,
+       "items": [
+        "Green Heartwood Branch"
+       ],
+       "mobs": [
+        "corrupted brownie"
+       ]
+      },
+      {
+       "text": "Give Pained Unicorn in Lesser Faydark the Kedge Cave Crystals, Ocean of Tears Seavines and Green Heartwood Branch to receive Gleaming Unicorn Horn.",
+       "depth": 2,
+       "items": [
+        "Kedge Cave Crystals",
+        "Ocean of Tears Seavines",
+        "Green Heartwood Branch",
+        "Gleaming Unicorn Horn"
+       ],
+       "mobs": [
+        "Pained Unicorn"
+       ]
+      },
+      {
+       "text": "Give Silox Azrix in Ak'Anon the Gleaming Unicorn Horn to receieve the Cleansed Spirit of Faydwer.",
+       "depth": 2,
+       "items": [
+        "Cleansed Spirit of Faydwer"
+       ],
+       "mobs": [
+        "Silox Azrix"
+       ]
+      },
+      {
+       "text": "Cleanse the Spirits of Kunark",
+       "depth": 1,
+       "items": [],
+       "mobs": []
+      },
+      {
+       "text": "Kill Ulump Pujluk (level 55) in Swamp of No Hope, loot Froglok Essence.",
+       "depth": 2,
+       "items": [
+        "Froglok Essence"
+       ],
+       "mobs": [
+        "Ulump Pujluk"
+       ]
+      },
+      {
+       "text": "Kill Corrupted Gorilla (level 47) in Emerald Jungle, loot Green Tree Bark.",
+       "depth": 2,
+       "items": [
+        "Green Tree Bark"
+       ],
+       "mobs": [
+        "corrupted gorilla"
+       ]
+      },
+      {
+       "text": "Kill the Corrupted barracuda (level 46) in Lake of Ill Omen and loot the Pure Lakewater.",
+       "depth": 2,
+       "items": [
+        "Pure Lakewater"
+       ],
+       "mobs": [
+        "corrupted barracuda"
+       ]
+      },
+      {
+       "text": "Give Dolgin Codslayer in Timorous Deep the Froglok Essence (he will hand it back and despawn - 14h respawn) to spawn Faydedar.",
+       "depth": 2,
+       "items": [],
+       "mobs": [
+        "Dolgin Codslayer",
+        "Faydedar"
+       ]
+      },
+      {
+       "text": "Kill Faydedar in Timorous Deep, loot Pod of Seawater.",
+       "depth": 2,
+       "items": [
+        "Pod of Seawater"
+       ],
+       "mobs": [
+        "Faydedar"
+       ]
+      },
+      {
+       "text": "Give Nekexin Virulence in The Overthere the Froglok Essence, Pod of Seawater, Green Tree Bark and Pure Lakewater to receive Cleansed Spirit of Kunark.",
+       "depth": 2,
+       "items": [
+        "Froglok Essence",
+        "Pod of Seawater",
+        "Green Tree Bark",
+        "Pure Lakewater",
+        "Cleansed Spirit of Kunark"
+       ],
+       "mobs": [
+        "Nekexin Virulence"
+       ]
+      },
+      {
+       "text": "Acquire a Nature Walkers Scimitar!",
+       "depth": 0,
+       "items": [
+        "Nature Walkers Scimitar"
+       ],
+       "mobs": []
+      },
+      {
+       "text": "Give Xanuusus in North Karana the Elaborate Scimitar and three cleansed spirits to receive the Nature Walkers Scimitar.",
+       "depth": 1,
+       "items": [
+        "Nature Walkers Scimitar"
+       ],
+       "mobs": [
+        "Xanuusus"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "className": "Enchanter",
+   "page": "Enchanter Epic Quest",
+   "giver": "Stofo Olan",
+   "startZone": "Erudin",
+   "rewards": [
+    "Chalice of Kings",
+    "Staff of the Serpent"
+   ],
+   "rewardIcons": {
+    "Chalice of Kings": 1248,
+    "Staff of the Serpent": 2865
+   },
+   "sections": [
+    {
+     "title": "Jeb's Seal",
+     "steps": [
+      {
+       "text": "Hail Stofo Olan in Erudin (Must be level 50)",
+       "depth": 0,
+       "items": [],
+       "mobs": [
+        "Stofo Olan"
+       ]
+      },
+      {
+       "text": "Ink of the Dark",
+       "depth": 0,
+       "items": [
+        "Ink of the Dark"
+       ],
+       "mobs": []
+      },
+      {
+       "text": "Get Empty Ink Vial from Reania Jukle in Qeynos Catacombs",
+       "depth": 1,
+       "items": [
+        "Empty Ink Vial"
+       ],
+       "mobs": [
+        "Reania Jukle"
+       ]
+      },
+      {
+       "text": "Charm the a ghoul scribe in Lower Guk. Give him the Empty Ink Vial to get the Ink of the Dark.",
+       "depth": 1,
+       "items": [
+        "Empty Ink Vial",
+        "Ink of the Dark"
+       ],
+       "mobs": [
+        "a ghoul scribe"
+       ]
+      },
+      {
+       "text": "Mechanical Pen",
+       "depth": 0,
+       "items": [
+        "Mechanical Pen"
+       ],
+       "mobs": []
+      },
+      {
+       "text": "Kill the ghoul arch magus in Lower Guk and loot the Shining Metallic Robes.",
+       "depth": 1,
+       "items": [
+        "Shining Metallic Robes"
+       ],
+       "mobs": [
+        "the ghoul arch magi"
+       ]
+      },
+      {
+       "text": "Give the Shining Metallic Robes to Rilgor Plegnog in Ak'Anon to get the Mechanical Pen.",
+       "depth": 1,
+       "items": [
+        "Shining Metallic Robes",
+        "Mechanical Pen"
+       ],
+       "mobs": [
+        "Rilgor Plegnog"
+       ]
+      },
+      {
+       "text": "White Paper",
+       "depth": 0,
+       "items": [
+        "White Paper"
+       ],
+       "mobs": []
+      },
+      {
+       "text": "Purchase a Quill and a Piece of Parchment.",
+       "depth": 1,
+       "items": [
+        "Quill",
+        "Piece of Parchment"
+       ],
+       "mobs": []
+      },
+      {
+       "text": "Give the Quill and the Piece of Parchment to Chrislin Baker in Western Karana to spawn Thrackin Griften. Kill Thrackin Griften and loot a White Paper.",
+       "depth": 1,
+       "items": [
+        "Quill",
+        "Piece of Parchment",
+        "White Paper"
+       ],
+       "mobs": [
+        "Chrislin Baker",
+        "Thrackin Griften"
+       ]
+      },
+      {
+       "text": "Give the Ink of the Dark, the Mechanical Pen, and the White Paper to Stofo Olan in Erudin to get a Copy of Notes.",
+       "depth": 0,
+       "items": [
+        "Ink of the Dark",
+        "Mechanical Pen",
+        "White Paper",
+        "Copy of Notes"
+       ],
+       "mobs": [
+        "Stofo Olan"
+       ]
+      },
+      {
+       "text": "Give the Copy of Notes to Jeb Lumsed (a sarnak imitator) in Burning Woods to get Jeb's Seal.",
+       "depth": 0,
+       "items": [
+        "Copy of Notes",
+        "Jeb's Seal"
+       ],
+       "mobs": [
+        "a sarnak imitator"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "1st Piece of Staff -- Test of Illusion",
+     "steps": [
+      {
+       "text": "Kill Vessel Drozlin in Cabilis East and loot the Xolion Rod.",
+       "depth": 0,
+       "items": [
+        "Xolion Rod"
+       ],
+       "mobs": [
+        "Vessel Drozlin"
+       ]
+      },
+      {
+       "text": "Kill Verina Tomb in Neriak and loot Innoruuk's Word.",
+       "depth": 0,
+       "items": [
+        "Innoruuk's Word"
+       ],
+       "mobs": [
+        "Verina Tomb"
+       ]
+      },
+      {
+       "text": "Obtain the Chalice of Kings.",
+       "depth": 0,
+       "items": [
+        "Chalice of Kings"
+       ],
+       "mobs": []
+      },
+      {
+       "text": "Kill Prince Selrach Di'zok in Chardok and loot the Head of a Prince.",
+       "depth": 1,
+       "items": [
+        "Head of a Prince"
+       ],
+       "mobs": [
+        "Prince Selrach Di`zok"
+       ]
+      },
+      {
+       "text": "Give the Head of a Prince to Joren Nobleheart in Felwithe to get the Chalice of Kings.",
+       "depth": 1,
+       "items": [
+        "Head of a Prince",
+        "Chalice of Kings"
+       ],
+       "mobs": [
+        "Joren Nobleheart"
+       ]
+      },
+      {
+       "text": "Obtain Snow Blossoms in Oggok.",
+       "depth": 0,
+       "items": [
+        "Snow Blossoms"
+       ],
+       "mobs": []
+      },
+      {
+       "text": "Pick up Large Muddy Sandals.",
+       "depth": 1,
+       "items": [
+        "Large Muddy Sandals"
+       ],
+       "mobs": []
+      },
+      {
+       "text": "Give Large Muddy Sandals to Bozlum Blossom to get Scribbled Parchment.",
+       "depth": 1,
+       "items": [
+        "Large Muddy Sandals",
+        "Scribbled Parchment"
+       ],
+       "mobs": [
+        "Bozlum Blossom"
+       ]
+      },
+      {
+       "text": "Give Scribbled Parchment to Brokk Boxtripper to get a Gift to Bozlum.",
+       "depth": 1,
+       "items": [
+        "Scribbled Parchment",
+        "Gift to Bozlum"
+       ],
+       "mobs": [
+        "Brokk Boxtripper"
+       ]
+      },
+      {
+       "text": "Give the gift to Bozlum Blossom to get Snow Blossoms.",
+       "depth": 1,
+       "items": [
+        "Snow Blossoms"
+       ],
+       "mobs": [
+        "Bozlum Blossom"
+       ]
+      },
+      {
+       "text": "Combine the Chalice of Kings, Xolion Rod, Snow Blossoms and Innoruuk's Word in an Enchanters Sack.",
+       "depth": 0,
+       "items": [
+        "Chalice of Kings",
+        "Xolion Rod",
+        "Snow Blossoms",
+        "Innoruuk's Word",
+        "Enchanters Sack"
+       ],
+       "mobs": []
+      },
+      {
+       "text": "Give the combined sack to Modani Qu`Loni in The Overthere to get the 1st Piece of Staff.",
+       "depth": 0,
+       "items": [
+        "1st Piece of Staff"
+       ],
+       "mobs": [
+        "Modani Qu`Loni"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "2nd Piece of Staff -- Test of Enlightenment",
+     "steps": [
+      {
+       "text": "Kill Cazel in Oasis to get a Spoon",
+       "depth": 0,
+       "items": [
+        "Spoon"
+       ],
+       "mobs": [
+        "Cazel"
+       ]
+      },
+      {
+       "text": "Pick up the The One Key in the Overthere.",
+       "depth": 0,
+       "items": [
+        "The One Key"
+       ],
+       "mobs": []
+      },
+      {
+       "text": "Pick up the Lost Scroll in Dalnir.",
+       "depth": 0,
+       "items": [
+        "Lost Scroll"
+       ],
+       "mobs": []
+      },
+      {
+       "text": "Pick up the Book of Charm and Sacrifice in Plane of Sky.",
+       "depth": 0,
+       "items": [
+        "Charm and Sacrifice"
+       ],
+       "mobs": []
+      },
+      {
+       "text": "Combine the Spoon, the One Key, the Lost Scroll and the Book of Charm and Sacrifice in an Enchanters Sack.",
+       "depth": 0,
+       "items": [
+        "Spoon",
+        "the One Key",
+        "Lost Scroll",
+        "Charm and Sacrifice",
+        "Enchanters Sack"
+       ],
+       "mobs": []
+      },
+      {
+       "text": "Give the combined sack to Mizzle Gepple (Clockwork VIIX) in Ak'Anon to get the 2nd Piece of Staff.",
+       "depth": 0,
+       "items": [
+        "2nd Piece of Staff"
+       ],
+       "mobs": [
+        "Clockwork VIIX",
+        "Clockwork VIIX"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "3rd Piece of Staff -- Test of Charm",
+     "steps": [
+      {
+       "text": "Obtain the four dull gems from Nadia Starfeast in Firiona Vie.",
+       "depth": 0,
+       "items": [],
+       "mobs": [
+        "Nadia Starfeast"
+       ]
+      },
+      {
+       "text": "Charm a Spectral librarian in Kaesora. Give him the Dull Diamond to get the Enchanted Diamond.",
+       "depth": 0,
+       "items": [
+        "Dull Diamond",
+        "Enchanted Diamond"
+       ],
+       "mobs": [
+        "spectral librarian"
+       ]
+      },
+      {
+       "text": "Upon turn in an aggro Enraged spectral librarian will spawn. It is strongly recommended not to kill this see page for details.",
+       "depth": 1,
+       "items": [],
+       "mobs": [
+        "enraged spectral librarian"
+       ]
+      },
+      {
+       "text": "Charm Felia Goldenwing in Skyfire. Give her the Dull Sapphire to get the Enchanted Sapphire.",
+       "depth": 0,
+       "items": [
+        "Dull Sapphire",
+        "Enchanted Sapphire"
+       ],
+       "mobs": [
+        "Felia Goldenwing"
+       ]
+      },
+      {
+       "text": "Charm the Wraith of Jaxion in the City of Mist. Give him the Dull Ruby to get the Enchanted Ruby.",
+       "depth": 0,
+       "items": [
+        "Dull Ruby",
+        "Enchanted Ruby"
+       ],
+       "mobs": [
+        "Wraith of Jaxion"
+       ]
+      },
+      {
+       "text": "Charm Impaler Tzilug in the Overthere. Give him the Dull Emerald to get the Enchanted Emerald.",
+       "depth": 0,
+       "items": [
+        "Dull Emerald",
+        "Enchanted Emerald"
+       ],
+       "mobs": [
+        "Impaler Tzilug"
+       ]
+      },
+      {
+       "text": "Combine the Enchanted Diamond, Enchanted Sapphire, Enchanted Ruby and Enchanted Emerald in an Enchanters Sack.",
+       "depth": 0,
+       "items": [
+        "Enchanted Diamond",
+        "Enchanted Sapphire",
+        "Enchanted Ruby",
+        "Enchanted Emerald",
+        "Enchanters Sack"
+       ],
+       "mobs": []
+      },
+      {
+       "text": "Give the combined sack to Nadia Starfeast in Firiona Vie to get the 3rd Piece of Staff.",
+       "depth": 0,
+       "items": [
+        "3rd Piece of Staff"
+       ],
+       "mobs": [
+        "Nadia Starfeast"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "4th Piece of Staff -- Test of the Phantasm",
+     "steps": [
+      {
+       "text": "Kill the Wraith of a Shissir in the Plane of Fear and loot Head of the Serpent.",
+       "depth": 0,
+       "items": [
+        "Head of the Serpent"
+       ],
+       "mobs": [
+        "Wraith of a Shissir"
+       ]
+      },
+      {
+       "text": "Kill the Ghost of Kindle in The Hole and loot the Essence of a Ghost.",
+       "depth": 0,
+       "items": [
+        "Essence of a Ghost"
+       ],
+       "mobs": [
+        "the Ghost of Kindle"
+       ]
+      },
+      {
+       "text": "Kill a forsaken revenant in the Plane of Hate and loot the Essence of a Vampire.",
+       "depth": 0,
+       "items": [
+        "Essence of a Vampire"
+       ],
+       "mobs": [
+        "a forsaken revenant"
+       ]
+      },
+      {
+       "text": "Kill The Tangrin in the Field of Bone and loot the Sands of the Mystics.",
+       "depth": 0,
+       "items": [
+        "Sands of the Mystics"
+       ],
+       "mobs": [
+        "the tangrin"
+       ]
+      },
+      {
+       "text": "Combine the Head of the Serpent, Essence of a Ghost, Essence of a Vampire and Sands of the Mystics in an Enchanters Sack.",
+       "depth": 0,
+       "items": [
+        "Head of the Serpent",
+        "Essence of a Ghost",
+        "Essence of a Vampire",
+        "Sands of the Mystics",
+        "Enchanters Sack"
+       ],
+       "mobs": []
+      },
+      {
+       "text": "Give the combined sack to Polzin Mrid in The Hole to get the 4th Piece of Staff.",
+       "depth": 0,
+       "items": [
+        "4th Piece of Staff"
+       ],
+       "mobs": [
+        "Polzin Mrid"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Staff of the Serpent",
+     "steps": [
+      {
+       "text": "Combine the four pieces of staff in an Enchanters Sack to make a Bundle of Staves.",
+       "depth": 0,
+       "items": [
+        "Enchanters Sack",
+        "Bundle of Staves"
+       ],
+       "mobs": []
+      },
+      {
+       "text": "Give the Bundle of Staves to Jeb Lumsed (a sarnak imitator) in Burning Woods to get the Staff of the Serpent!",
+       "depth": 0,
+       "items": [
+        "Bundle of Staves",
+        "Staff of the Serpent"
+       ],
+       "mobs": [
+        "a sarnak imitator"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "className": "Magician",
+   "page": "Magician Epic Quest",
+   "giver": "Rykas",
+   "startZone": "Lake Rathetear",
+   "rewards": [
+    "Orb of Mastery"
+   ],
+   "rewardIcons": {
+    "Orb of Mastery": 810
+   },
+   "sections": [
+    {
+     "title": "The Beginning (Optional)",
+     "steps": [
+      {
+       "text": "Go find Rykas in Lake Rathetear. Receive Token of Mastery.",
+       "depth": 0,
+       "items": [],
+       "mobs": [
+        "Rykas"
+       ]
+      },
+      {
+       "text": "Take the Token to Jahsohn Aksot in West Commonlands.",
+       "depth": 0,
+       "items": [],
+       "mobs": [
+        "Jahsohn Ak`sot"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Words of Magi'Kot",
+     "steps": [
+      {
+       "text": "Kill an enraged dread wolf in Kithicor Forest. Loot Torn Page of Magi`kot pg. 1.",
+       "depth": 0,
+       "items": [
+        "Torn Page of Magi`kot pg. 1"
+       ],
+       "mobs": [
+        "enraged dread wolf"
+       ]
+      },
+      {
+       "text": "Kill Tentacle Terrors in the Estate of Unrest. Loot Torn Page of Magi`kot pg. 2.",
+       "depth": 0,
+       "items": [
+        "Torn Page of Magi`kot pg. 2"
+       ],
+       "mobs": [
+        "a tentacle terror"
+       ]
+      },
+      {
+       "text": "Kill a bloodthirsty ghoul in Lower Guk. Loot Torn Page of Magi`kot pg. 3.",
+       "depth": 0,
+       "items": [
+        "Torn Page of Magi`kot pg. 3"
+       ],
+       "mobs": [
+        "a bloodthirsty ghoul"
+       ]
+      },
+      {
+       "text": "Take them to Jahsohn Aksotin West Commonlands. Receive Words of Magi`kot.",
+       "depth": 0,
+       "items": [
+        "Words of Magi`kot"
+       ],
+       "mobs": [
+        "Jahsohn Ak`sot"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Power of the Elements",
+     "steps": [
+      {
+       "text": "Kill a gypsy dancer in Mistmoore. Loot the Power of Wind.",
+       "depth": 0,
+       "items": [
+        "Power of Wind"
+       ],
+       "mobs": [
+        "a gypsy dancer"
+       ]
+      },
+      {
+       "text": "Kill Lava elemental or Blazing Elemental in Solusek's Eye. Loot the Power of Fire.",
+       "depth": 0,
+       "items": [
+        "Power of Fire"
+       ],
+       "mobs": [
+        "lava elemental",
+        "blazing elemental"
+       ]
+      },
+      {
+       "text": "Kill famished ravener/Hungered Ravener/Gorged Ravener in Kaesora. Loot the Power of Water.",
+       "depth": 0,
+       "items": [
+        "Power of Water"
+       ],
+       "mobs": [
+        "famished ravener",
+        "hungered ravener",
+        "gorged ravener"
+       ]
+      },
+      {
+       "text": "Kill A Fairy Guard/a faerie guard in Lesser Faydark. Loot Power of Earth.",
+       "depth": 0,
+       "items": [
+        "Power of Earth"
+       ],
+       "mobs": [
+        "a fairy guard",
+        "a faerie guard"
+       ]
+      },
+      {
+       "text": "Give these to Walnan in the Butcherblock Mountains. (You can MQ this step). Receive the Power of the Elements.",
+       "depth": 0,
+       "items": [
+        "Power of the Elements"
+       ],
+       "mobs": [
+        "Walnan"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Words of Mastery",
+     "steps": [
+      {
+       "text": "Kill A Magician and A Goblin Magician in Najena or an alligator in Cazic Thule until you have the:",
+       "depth": 0,
+       "items": [],
+       "mobs": [
+        "a magician",
+        "a goblin magician",
+        "an alligator"
+       ]
+      },
+      {
+       "text": "Torn Page of Mastery Earth",
+       "depth": 1,
+       "items": [
+        "Torn Page of Mastery Earth"
+       ],
+       "mobs": []
+      },
+      {
+       "text": "Torn Page of Mastery Fire",
+       "depth": 1,
+       "items": [
+        "Torn Page of Mastery Fire"
+       ],
+       "mobs": []
+      },
+      {
+       "text": "Torn Page of Mastery Water",
+       "depth": 1,
+       "items": [
+        "Torn Page of Mastery Water"
+       ],
+       "mobs": []
+      },
+      {
+       "text": "Torn Page of Mastery Wind.",
+       "depth": 1,
+       "items": [
+        "Torn Page of Mastery Wind"
+       ],
+       "mobs": []
+      },
+      {
+       "text": "Give the torn pages to Akksstaff in Najena. Receive the Words of Mastery.",
+       "depth": 0,
+       "items": [
+        "Words of Mastery"
+       ],
+       "mobs": [
+        "Akksstaff"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Power of the Orb",
+     "steps": [
+      {
+       "text": "Go back to Rykas in Lake Rathetear. Give him the Words of Magi`kot, the Power of the Elements, and the Words of Mastery. Receive the Power of the Orb.",
+       "depth": 0,
+       "items": [
+        "Words of Magi`kot",
+        "Power of the Elements",
+        "Words of Mastery",
+        "Power of the Orb"
+       ],
+       "mobs": [
+        "Rykas"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Element of Fire",
+     "steps": [
+      {
+       "text": "Kill Neh'Ashiir in the City of Mist. Loot the Torch of the Elements.",
+       "depth": 0,
+       "items": [
+        "Torch of the Elements"
+       ],
+       "mobs": [
+        "Neh`Ashiir"
+       ]
+      },
+      {
+       "text": "Kill (in order of difficulty) Gylton, Phurzikon, or Nezekezena in the Burning Woods until one drops a Burning Embers.",
+       "depth": 0,
+       "items": [
+        "Burning Embers"
+       ],
+       "mobs": [
+        "Gylton",
+        "Phurzikon",
+        "Nezekezena"
+       ]
+      },
+      {
+       "text": "Kill Undertow in Kedge Keep. Loot the Blazing Wand.",
+       "depth": 0,
+       "items": [
+        "Blazing Wand"
+       ],
+       "mobs": [
+        "Undertow"
+       ]
+      },
+      {
+       "text": "Take Power of the Orb and these items to Jennus Lyklobar in Skyfire Mountains. Receive the Element of Fire.",
+       "depth": 0,
+       "items": [
+        "Power of the Orb",
+        "Element of Fire"
+       ],
+       "mobs": [
+        "Jennus Lyklobar"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Element of Earth",
+     "steps": [
+      {
+       "text": "Kill Magi P`Tasa in the Plane of Hate. Loot the Staff of Elemental Mastery: Earth.",
+       "depth": 0,
+       "items": [
+        "Staff of Elemental Mastery: Earth"
+       ],
+       "mobs": [
+        "Magi P`Tasa"
+       ]
+      },
+      {
+       "text": "Kill Slixin Klex in the Burning Wood. Loot Dirt of Underfoot.",
+       "depth": 0,
+       "items": [
+        "Dirt of Underfoot"
+       ],
+       "mobs": [
+        "Slixin Klex"
+       ]
+      },
+      {
+       "text": "Quest for Shovel of Ponz.",
+       "depth": 0,
+       "items": [
+        "Shovel of Ponz"
+       ],
+       "mobs": []
+      },
+      {
+       "text": "Quest for Broom of Trilon.",
+       "depth": 0,
+       "items": [
+        "Broom of Trilon"
+       ],
+       "mobs": []
+      },
+      {
+       "text": "Bring these all to Tiblner Milnik in Firiona Vie. Receive Element of Earth.",
+       "depth": 0,
+       "items": [
+        "Element of Earth"
+       ],
+       "mobs": [
+        "Tiblner Milnik"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Element of Water",
+     "steps": [
+      {
+       "text": "Kill Phinigel Autropos in Kedge Keep. Loot Staff of Elemental Mastery: Water.",
+       "depth": 0,
+       "items": [
+        "Staff of Elemental Mastery: Water"
+       ],
+       "mobs": [
+        "Phinigel Autropos"
+       ]
+      },
+      {
+       "text": "Kill Captain Rottgrime in The Overthere. Loot Tears of Erollisi.",
+       "depth": 0,
+       "items": [
+        "Tears of Erollisi"
+       ],
+       "mobs": [
+        "Captain Rottgrime"
+       ]
+      },
+      {
+       "text": "Kill Tarbul Earthstrider in East Karana. Loot Rain of Karana.",
+       "depth": 0,
+       "items": [
+        "Rain of Karana"
+       ],
+       "mobs": [
+        "Tarbul Earthstrider"
+       ]
+      },
+      {
+       "text": "Takes the three items to Jinalis Andir in Dagnor's Cauldron and receive the Element of Water.",
+       "depth": 0,
+       "items": [
+        "Element of Water"
+       ],
+       "mobs": [
+        "Jinalis Andir"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Element of Wind",
+     "steps": [
+      {
+       "text": "Kill mobs on the 7th island on the Plane of Sky. Loot the Crown of Elemental Mastery.",
+       "depth": 0,
+       "items": [
+        "Crown of Elemental Mastery"
+       ],
+       "mobs": []
+      },
+      {
+       "text": "Kill mobs in the Hole. Loot the Elemental Binder.",
+       "depth": 0,
+       "items": [
+        "Elemental Binder"
+       ],
+       "mobs": []
+      },
+      {
+       "text": "Kill Quillmane in South Karana. Loot the Pegasus Feather Cloak.",
+       "depth": 0,
+       "items": [
+        "Pegasus Feather Cloak"
+       ],
+       "mobs": [
+        "Quillmane"
+       ]
+      },
+      {
+       "text": "Give these items to Kihun Solstin in the Plane of Air and receive the Element of Wind.",
+       "depth": 0,
+       "items": [
+        "Element of Wind"
+       ],
+       "mobs": [
+        "Kihun Solstin"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Spell Summon Orb",
+     "steps": [
+      {
+       "text": "Go to the Master of Elements and give him the four Elements. Receive Spell: Summon Orb.",
+       "depth": 0,
+       "items": [],
+       "mobs": [
+        "Master of Elements"
+       ]
+      },
+      {
+       "text": "(If Master of Elements isn't spawned, Hail Kihun Solstin and say \"I want to see the master.\")",
+       "depth": 1,
+       "items": [],
+       "mobs": [
+        "Kihun Solstin"
+       ]
+      },
+      {
+       "text": "Scribe your spell and summon the Orb of Mastery!",
+       "depth": 0,
+       "items": [
+        "Orb of Mastery"
+       ],
+       "mobs": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "className": "Monk",
+   "page": "Monk Epic Quest",
+   "giver": "Tomekeeper Danl",
+   "startZone": "Erudin",
+   "rewards": [
+    "Robe of the Lost Circle",
+    "Robe of the Whistling Fists",
+    "Celestial Fists"
+   ],
+   "rewardIcons": {
+    "Robe of the Lost Circle": 931,
+    "Robe of the Whistling Fists": 931,
+    "Celestial Fists": 971
+   },
+   "sections": [
+    {
+     "title": "Steps",
+     "steps": [
+      {
+       "text": "Kill Brother Zephyl or Brother Qwinn and loot Robe of the Lost Circle OR perform the following sub-quest.",
+       "depth": 0,
+       "items": [
+        "Robe of the Lost Circle"
+       ],
+       "mobs": [
+        "Brother Zephyl",
+        "Brother Qwinn"
+       ]
+      },
+      {
+       "text": "Robe of the Lost Circle sub-quest",
+       "depth": 1,
+       "items": [],
+       "mobs": []
+      },
+      {
+       "text": "Obtain Purple Headband via quests.",
+       "depth": 2,
+       "items": [
+        "Purple Headband"
+       ],
+       "mobs": []
+      },
+      {
+       "text": "Obtain Red Sash of Order via quests.",
+       "depth": 2,
+       "items": [
+        "Red Sash of Order"
+       ],
+       "mobs": []
+      },
+      {
+       "text": "Kill Targin the Rock in Nagafen's Lair King room to get Code of Zan Fi.",
+       "depth": 2,
+       "items": [
+        "Code of Zan Fi"
+       ],
+       "mobs": [
+        "Targin the Rock"
+       ]
+      },
+      {
+       "text": "Kill Raster of Guk in Lower Guk to get The Idol. It should be noted you CANNOT MQ the idol and sash to Brother Zephyl.",
+       "depth": 2,
+       "items": [
+        "The Idol"
+       ],
+       "mobs": [
+        "Raster of Guk",
+        "Brother Zephyl"
+       ]
+      },
+      {
+       "text": "Turn in Purple Headband and Code of Zan Fi to Brother Qwinn in Southern Karana to get Needle of the Void. This turn-in was successfully multiquested (MQ'd) as of 2024-09-14.",
+       "depth": 2,
+       "items": [
+        "Purple Headband",
+        "Code of Zan Fi",
+        "Needle of the Void"
+       ],
+       "mobs": [
+        "Brother Qwinn"
+       ]
+      },
+      {
+       "text": "Turn in Red Sash of Order and The Idol to Brother Zephyl in Rathe Mountains to get Rare Robe Pattern.",
+       "depth": 2,
+       "items": [
+        "Red Sash of Order",
+        "The Idol",
+        "Rare Robe Pattern"
+       ],
+       "mobs": [
+        "Brother Zephyl"
+       ]
+      },
+      {
+       "text": "Combine Shadow Wolf Pelt, Silk Swatch, and Spell: Gather Shadows in sewing kit to make Shadow Silk (Tailoring 36).",
+       "depth": 2,
+       "items": [
+        "Shadow Wolf Pelt",
+        "Silk Swatch",
+        "Shadow Silk"
+       ],
+       "mobs": []
+      },
+      {
+       "text": "Combine Shadow Silk, Needle of the Void, Rare Robe Pattern, and Song: Jonthan's Whistling Warsong in a sewing kit to make Robe of the Lost Circle (no skill check)",
+       "depth": 2,
+       "items": [
+        "Shadow Silk",
+        "Needle of the Void",
+        "Rare Robe Pattern",
+        "Robe of the Lost Circle"
+       ],
+       "mobs": []
+      },
+      {
+       "text": "Robe of the Whistling Fists sub-quest",
+       "depth": 0,
+       "items": [],
+       "mobs": []
+      },
+      {
+       "text": "Kill an iksar betrayer in Chardok and loot A Metal Pipe (Fi).",
+       "depth": 1,
+       "items": [
+        "A Metal Pipe"
+       ],
+       "mobs": [
+        "an iksar betrayer"
+       ]
+      },
+      {
+       "text": "Kill a drolvarg pawbuster in Karnor's Castle and loot A Metal Pipe (Zan).",
+       "depth": 1,
+       "items": [
+        "A Metal Pipe"
+       ],
+       "mobs": [
+        "a drolvarg pawbuster"
+       ]
+      },
+      {
+       "text": "Turn in the two pipes and Robe of the Lost Circle to Brother Balatin (must not be aggro'd. Charm and sneak both work, pacify does NOT work.) in Dreadlands to receive Robe of the Whistling Fists.",
+       "depth": 1,
+       "items": [
+        "Robe of the Lost Circle",
+        "Robe of the Whistling Fists"
+       ],
+       "mobs": [
+        "Brother Balatin"
+       ]
+      },
+      {
+       "text": "First Book",
+       "depth": 0,
+       "items": [],
+       "mobs": []
+      },
+      {
+       "text": "Get an Immortals book from any named mob in Skyfire.",
+       "depth": 1,
+       "items": [
+        "Immortals"
+       ],
+       "mobs": []
+      },
+      {
+       "text": "Turn in Immortals to Tomekeeper Danl in the Erudin library for Danl's Reference. Do not turn in while Feigned Death. Danl will eat your turn in.",
+       "depth": 1,
+       "items": [
+        "Immortals",
+        "Danl's Reference"
+       ],
+       "mobs": [
+        "Tomekeeper Danl"
+       ]
+      },
+      {
+       "text": "Save this until the final turn in so you may keep your robe longer.",
+       "depth": 1,
+       "items": [],
+       "mobs": []
+      },
+      {
+       "text": "Find Lheao in the hidden cove in Timorous Deep. Turn in Danl's Reference and Robe of the Whistling Fists to get Celestial Fists (book).",
+       "depth": 1,
+       "items": [
+        "Danl's Reference",
+        "Robe of the Whistling Fists",
+        "Celestial Fists (book)"
+       ],
+       "mobs": [
+        "Lheao"
+       ]
+      },
+      {
+       "text": "Fist of Fire",
+       "depth": 0,
+       "items": [],
+       "mobs": []
+      },
+      {
+       "text": "Find a fire sprite in Lavastorm Mountains and say \"I challenge Eejag\" to spawn Eejag. Kill Eejag and loot Charred Scale.",
+       "depth": 1,
+       "items": [
+        "Charred Scale"
+       ],
+       "mobs": [
+        "a fire sprite",
+        "Eejag"
+       ]
+      },
+      {
+       "text": "Fist of Air",
+       "depth": 0,
+       "items": [],
+       "mobs": []
+      },
+      {
+       "text": "Go to Dojorn's Island (Isle 1.5) in Plane of Sky. Hand Scale to a presence to spawn Gwan. Kill Gwan and loot Breath of Gwan.",
+       "depth": 1,
+       "items": [
+        "Breath of Gwan"
+       ],
+       "mobs": [
+        "a presence",
+        "Gwan"
+       ]
+      },
+      {
+       "text": "Fist of Earth",
+       "depth": 0,
+       "items": [],
+       "mobs": []
+      },
+      {
+       "text": "Hand Breath of Gwan in to a sleeping ogre in Mines of Nurga to spawn Trunt. Kill Trunt and loot Trunt's Head (Note: a sleeping ogre must con indifferently, use sneak from behind to turn in).",
+       "depth": 1,
+       "items": [
+        "Breath of Gwan",
+        "Trunt's Head"
+       ],
+       "mobs": [
+        "a sleeping ogre",
+        "Trunt"
+       ]
+      },
+      {
+       "text": "Fist of Water",
+       "depth": 0,
+       "items": [],
+       "mobs": []
+      },
+      {
+       "text": "OPTIONAL Find dark elf named Deep in underwater caverns of Lake Rathetear and turn in the Head. She will give it back then despawn.",
+       "depth": 1,
+       "items": [],
+       "mobs": [
+        "Deep"
+       ]
+      },
+      {
+       "text": "Go to Overthere and locate a monk named Astral Projection (Overthere). Hand him Trunt's Head and receive Eye of Kaiaren.",
+       "depth": 1,
+       "items": [
+        "Trunt's Head",
+        "Eye of Kaiaren"
+       ],
+       "mobs": [
+        "Astral Projection"
+       ]
+      },
+      {
+       "text": "In Lake of Ill Omen (It's not on the platform, but on the shore, loc neg 1900 neg 950), give an Astral Projection (LOIO) the Eye of Kaiaren to spawn Vorash and Deep. Once Vorash dies, Xenevorash will spawn. Kill Xenevorash and loot Demon Fangs.",
+       "depth": 1,
+       "items": [
+        "Eye of Kaiaren",
+        "Demon Fangs"
+       ],
+       "mobs": [
+        "Astral Projection",
+        "Vorash",
+        "Deep",
+        "Xenevorash"
+       ]
+      },
+      {
+       "text": "Book Conversion (Dealing with Kaiaren):",
+       "depth": 0,
+       "items": [],
+       "mobs": []
+      },
+      {
+       "text": "SUPER DUPER IMPORTANT: If you are doing/receiving an MQ or you do not have your Demon Fangs in hand and ready, do NOT turn in Celestial Fists (book) to Sane Kaiaran and receive Book of Celestial Fists because Sane Kaiaren will despawn within 30 minutes. If you lose Celestial Fists (book) you can no longer spawn Sane Kaiaren for the final epic turn in and will have to either 1) wait for another monk to spawn Sane Kaiaren or 2) petition for reimbursement and wait a month or more for Sirken's response.",
+       "depth": 1,
+       "items": [
+        "Celestial Fists (book)",
+        "Book of Celestial Fists"
+       ],
+       "mobs": []
+      },
+      {
+       "text": "Give Celestial Fists (book) to mad Kaiaren at the ruins near Sebilis in Trakanon's Teeth and he hands you back the book, then he punches you in the face - you can either kill him or feign off the aggro.",
+       "depth": 1,
+       "items": [
+        "Celestial Fists (book)"
+       ],
+       "mobs": [
+        "Kaiaren (Mad)"
+       ]
+      },
+      {
+       "text": "Go to sane Kaiaren, who spawns over by the lake in TT (p305, p2470 in an empty hut) after you hand in Celestial Fists (book) to mad Kaiaren.",
+       "depth": 1,
+       "items": [
+        "Celestial Fists (book)"
+       ],
+       "mobs": [
+        "Kaiaren (Mad)"
+       ]
+      },
+      {
+       "text": "Hand Celestial Fists (book) to sane Kaiaren and he hands you back a slightly different book called Book of Celestial Fists.",
+       "depth": 1,
+       "items": [
+        "Celestial Fists (book)",
+        "Book of Celestial Fists"
+       ],
+       "mobs": [
+        "Kaiaren (Mad)"
+       ]
+      },
+      {
+       "text": "Final Turn-in",
+       "depth": 0,
+       "items": [],
+       "mobs": []
+      },
+      {
+       "text": "Turn in the modified Book of Celestial Fists and Demon Fangs to sane Kaiaren to receive the monk epic, Celestial Fists.",
+       "depth": 1,
+       "items": [
+        "Book of Celestial Fists",
+        "Demon Fangs",
+        "Celestial Fists"
+       ],
+       "mobs": [
+        "Kaiaren (Mad)"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "className": "Necromancer",
+   "page": "Necromancer Epic Quest",
+   "giver": "Venenzi Oberzendi",
+   "startZone": "Nektulos Forest",
+   "rewards": [
+    "Twisted Bone Earring",
+    "Apprentice Ring",
+    "Scythe of the Shadowed Soul"
+   ],
+   "rewardIcons": {
+    "Twisted Bone Earring": 907,
+    "Apprentice Ring": 1148,
+    "Scythe of the Shadowed Soul": 2869
+   },
+   "sections": [
+    {
+     "title": "Symbol of the Apprentice",
+     "steps": [
+      {
+       "text": "(optional) Hail Venenzi Oberzendi in Nektulos Forest",
+       "depth": 0,
+       "items": [],
+       "mobs": [
+        "Venenzi Oberzendi"
+       ]
+      },
+      {
+       "text": "(optional) Hail Kazen Fecae in Lake Rathetear",
+       "depth": 0,
+       "items": [],
+       "mobs": [
+        "Kazen Fecae"
+       ]
+      },
+      {
+       "text": "Kill Sir Edwin Motte and loot his Head",
+       "depth": 0,
+       "items": [],
+       "mobs": [
+        "Sir Edwin Motte"
+       ]
+      },
+      {
+       "text": "Give the Head to Kazen Fecae for the Symbol of the Apprentice",
+       "depth": 1,
+       "items": [],
+       "mobs": []
+      }
+     ]
+    },
+    {
+     "title": "Symbol of the Serpent",
+     "steps": [
+      {
+       "text": "Give the Symbol to Venenzi Oberzendi in Nektulos Forest for the Twisted Symbol of the Apprentice",
+       "depth": 0,
+       "items": [],
+       "mobs": []
+      },
+      {
+       "text": "Kill Najena (NPC) and loot the Flowing Black Robe",
+       "depth": 0,
+       "items": [
+        "Flowing Black Robe"
+       ],
+       "mobs": [
+        "Najena"
+       ]
+      },
+      {
+       "text": "Give the Flowing Black Robe to Venenzi for Rolling Stone Moss",
+       "depth": 1,
+       "items": [
+        "Rolling Stone Moss"
+       ],
+       "mobs": []
+      },
+      {
+       "text": "Head to Lake Rathetear, Give the Rolling Stone Moss and the Twisted Symbol of the Apprentice to Emkel Kabae.",
+       "depth": 0,
+       "items": [],
+       "mobs": [
+        "Emkel Kabae"
+       ]
+      },
+      {
+       "text": "Receive Symbol of the Serpent",
+       "depth": 1,
+       "items": [],
+       "mobs": []
+      }
+     ]
+    },
+    {
+     "title": "Symbol of Testing",
+     "steps": [
+      {
+       "text": "Hail Ssessthrass in Swamp of No Hope and give him the Symbol of the Serpent for the Scaled Symbol of the Serpent",
+       "depth": 0,
+       "items": [
+        "Scaled Symbol of the Serpent"
+       ],
+       "mobs": [
+        "Ssessthrass"
+       ]
+      },
+      {
+       "text": "Kill Grand Herbalist Mak`ha/Royal Sarnak Herbalist in Chardok and loot the Manisi Herb",
+       "depth": 0,
+       "items": [
+        "Manisi Herb"
+       ],
+       "mobs": [
+        "Grand Herbalist Mak`ha",
+        "Royal Sarnak Herbalist"
+       ]
+      },
+      {
+       "text": "Give the Manisi Herb and the Scaled Symbol of the Serpent to Ssessthrass for a Refined Mainsi Herb",
+       "depth": 1,
+       "items": [],
+       "mobs": []
+      },
+      {
+       "text": "Give the Refined Mainsi Herb to Emkel Kabae for the Symbol of Testing",
+       "depth": 1,
+       "items": [],
+       "mobs": [
+        "Emkel Kabae"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Symbol of Insanity",
+     "steps": [
+      {
+       "text": "OPTIONAL: Give the Symbol of Testing to Kazen Fecae",
+       "depth": 0,
+       "items": [],
+       "mobs": [
+        "Kazen Fecae"
+       ]
+      },
+      {
+       "text": "OR Kill Kazen Fecae (see Kazen's page for more info on the fight)",
+       "depth": 1,
+       "items": [],
+       "mobs": [
+        "Kazen Fecae"
+       ]
+      },
+      {
+       "text": "Go to the small inlet east of Emkel and kill a bone golem",
+       "depth": 0,
+       "items": [],
+       "mobs": [
+        "a bone golem"
+       ]
+      },
+      {
+       "text": "Kill a failed apprentice",
+       "depth": 0,
+       "items": [],
+       "mobs": [
+        "a failed apprentice"
+       ]
+      },
+      {
+       "text": "Kill A tortured soul and loot the Symbol of Insanity",
+       "depth": 0,
+       "items": [],
+       "mobs": [
+        "a tortured soul"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Gzallk in a Box",
+     "steps": [
+      {
+       "text": "Give the Symbol of Insanity to Drendico Metalbones in Timorous Deep and receive the Journal",
+       "depth": 0,
+       "items": [],
+       "mobs": [
+        "Drendico Metalbones"
+       ]
+      },
+      {
+       "text": "Speak to Jzil GSix in Plane of Sky",
+       "depth": 0,
+       "items": [],
+       "mobs": [
+        "Jzil GSix"
+       ]
+      },
+      {
+       "text": "Kill An azarack's and other second isle monsters for the Silver Disc",
+       "depth": 0,
+       "items": [
+        "Silver Disc"
+       ],
+       "mobs": [
+        "an azarack"
+       ]
+      },
+      {
+       "text": "Kill A gorgalask and other third isle monsters for the Spiroc Feathers",
+       "depth": 0,
+       "items": [
+        "Spiroc Feathers"
+       ],
+       "mobs": [
+        "a gorgalask"
+       ]
+      },
+      {
+       "text": "Kill Keeper of Souls for the Black Silk Cape",
+       "depth": 0,
+       "items": [
+        "Black Silk Cape"
+       ],
+       "mobs": [
+        "Keeper of Souls"
+       ]
+      },
+      {
+       "text": "Give the items to Jzil GSix for the Cloak of Spiroc Feathers",
+       "depth": 1,
+       "items": [
+        "Cloak of Spiroc Feathers"
+       ],
+       "mobs": [
+        "Jzil GSix"
+       ]
+      },
+      {
+       "text": "Kill Mini-Bosses formerly Innoruuk (God) from Plane of Hate for the Eye of Innoruuk",
+       "depth": 0,
+       "items": [
+        "Eye of Innoruuk"
+       ],
+       "mobs": [
+        "Innoruuk"
+       ]
+      },
+      {
+       "text": "Kill Cazic Thule (God) or the golems from Plane of Fear for the Slime Blood of Cazic Thule",
+       "depth": 0,
+       "items": [
+        "Slime Blood of Cazic Thule"
+       ],
+       "mobs": [
+        "Cazic Thule"
+       ]
+      },
+      {
+       "text": "Give the Cloak of Spiroc Feathers, Eye of Innoruuk, Slime Blood of Cazic Thule, and Journal to Drendico Metalbones and receive the Prepared Regents Box",
+       "depth": 1,
+       "items": [
+        "Cloak of Spiroc Feathers",
+        "Eye of Innoruuk",
+        "Slime Blood of Cazic Thule"
+       ],
+       "mobs": [
+        "Drendico Metalbones"
+       ]
+      },
+      {
+       "text": "Give the Prepared Regents Box to Kazen for the Tome of Instruction",
+       "depth": 1,
+       "items": [],
+       "mobs": []
+      },
+      {
+       "text": "Give the Tome of Instruction to Gkzzallk for Gkzzallk in a Box -- See the note below. Do not do this step on someone else's (or your own Guild's) Sky slot without contacting their officers first. This will despawn the island 1 boss AND prevent them from raiding normally until respawn.",
+       "depth": 1,
+       "items": [
+        "Gkzzallk in a Box"
+       ],
+       "mobs": [
+        "Gkzzallk"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Scythe of the Shadowed Soul",
+     "steps": [
+      {
+       "text": "Give Gkzzallk in a Box to Kazen Fecae for Scythe of the Shadowed Soul",
+       "depth": 0,
+       "items": [
+        "Gkzzallk in a Box",
+        "Scythe of the Shadowed Soul"
+       ],
+       "mobs": [
+        "Kazen Fecae"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "className": "Paladin",
+   "page": "Paladin Epic Quest",
+   "giver": "Irak Altil",
+   "startZone": "Plane of Fear",
+   "rewards": [
+    "Fiery Defender"
+   ],
+   "rewardIcons": {
+    "Fiery Defender": 2864
+   },
+   "sections": [
+    {
+     "title": "Fiery Avenger",
+     "steps": [
+      {
+       "text": "Complete quest for The Fiery Avenger, which includes the quest for SoulFire and camping (or questing) Ghoulbane",
+       "depth": 0,
+       "items": [
+        "SoulFire",
+        "Ghoulbane"
+       ],
+       "mobs": []
+      }
+     ]
+    },
+    {
+     "title": "Gleaming Crested Breastplate",
+     "steps": [
+      {
+       "text": "Tainted Darksteel Breastplate - thought destroyer in Plane of Hate.",
+       "depth": 0,
+       "items": [
+        "Tainted Darksteel Breastplate"
+       ],
+       "mobs": [
+        "thought destroyer"
+       ]
+      },
+      {
+       "text": "Do the Pure Crystal Quest or in other words Find Jark in North Kaladim. Tell him \"I will get your dinner\". Nella Stonebraids will spawn in the temple area, tell her \"Do you have Jark's Dinner?\" Receive: Cold Plate of Beef and Bread",
+       "depth": 0,
+       "items": [
+        "Cold Plate of Beef and Bread"
+       ],
+       "mobs": []
+      },
+      {
+       "text": "Give Cold Plate of Beef and Bread to Jark Receive: Pure Crystal.",
+       "depth": 0,
+       "items": [
+        "Cold Plate of Beef and Bread",
+        "Pure Crystal"
+       ],
+       "mobs": []
+      },
+      {
+       "text": "Give Tainted Darksteel Breastplate and Pure Crystal to Reklon Gnallen in Quellious Temple in Erudin for Gleaming Crested Breastplate.",
+       "depth": 0,
+       "items": [
+        "Tainted Darksteel Breastplate",
+        "Pure Crystal",
+        "Gleaming Crested Breastplate"
+       ],
+       "mobs": [
+        "Reklon Gnallen"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Gleaming Crested Sword",
+     "steps": [
+      {
+       "text": "Tainted Darksteel Sword - Keeper of the Tombs, the Hole.",
+       "depth": 0,
+       "items": [
+        "Tainted Darksteel Sword"
+       ],
+       "mobs": [
+        "Keeper of the Tombs"
+       ]
+      },
+      {
+       "text": "Tell a peasant woman in West Freeport at -190, -725 \"I will take it to him.\" Receive: Bucket of Water",
+       "depth": 0,
+       "items": [
+        "Bucket of Water"
+       ],
+       "mobs": []
+      },
+      {
+       "text": "Give the Bucket of Water to Joshua in West Freeport at -245, -710 in the back of the bakery. Receive: Bucket of Pure Water",
+       "depth": 0,
+       "items": [
+        "Bucket of Water",
+        "Bucket of Pure Water"
+       ],
+       "mobs": [
+        "Joshua"
+       ]
+      },
+      {
+       "text": "Give the Tainted Darksteel Sword and Bucket of Pure Water to Reklon Gnallen in Quellious Temple in Erudin Recieve: Gleaming Crested Sword.",
+       "depth": 0,
+       "items": [
+        "Tainted Darksteel Sword",
+        "Bucket of Pure Water",
+        "Gleaming Crested Sword"
+       ],
+       "mobs": [
+        "Reklon Gnallen"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Gleaming Crested Shield",
+     "steps": [
+      {
+       "text": "Tainted Darksteel Shield - Kirak Vil (56th level), Nektulous Forest.",
+       "depth": 0,
+       "items": [
+        "Tainted Darksteel Shield"
+       ],
+       "mobs": [
+        "Kirak Vil"
+       ]
+      },
+      {
+       "text": "Give to Elia the Pure, in Felwithe, for Gleaming Crested Shield.",
+       "depth": 0,
+       "items": [
+        "Gleaming Crested Shield"
+       ],
+       "mobs": [
+        "Elia the Pure"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Mark of Atonement",
+     "steps": [
+      {
+       "text": "Turn in the three purified items (Gleaming Crested Shield, Gleaming Crested Breastplate, and Gleaming Crested Sword) to Reklon Gnallen for the Mark of Atonement.",
+       "depth": 0,
+       "items": [
+        "Mark of Atonement"
+       ],
+       "mobs": [
+        "Reklon Gnallen"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Fiery Defender",
+     "steps": [
+      {
+       "text": "Turn in Mark of Atonement and Fiery Avenger to Irak Altil, a wandering skeleton in Plane of Fear to receive your Fiery Defender.",
+       "depth": 0,
+       "items": [
+        "Fiery Defender"
+       ],
+       "mobs": [
+        "Irak Altil"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "className": "Ranger",
+   "page": "Ranger Epic Quest",
+   "giver": "Telin Darkforest",
+   "startZone": "Burning Woods",
+   "rewards": [
+    "Swiftwind",
+    "Earthcaller"
+   ],
+   "rewardIcons": {
+    "Swiftwind": 2875,
+    "Earthcaller": 2875
+   },
+   "sections": [
+    {
+     "title": "Making the Hardened Mixture",
+     "steps": [
+      {
+       "text": "Acquiring the Shiny Tin Bowl",
+       "depth": 0,
+       "items": [
+        "Shiny Tin Bowl"
+       ],
+       "mobs": []
+      },
+      {
+       "text": "Ask Telin Darkforest in Burning Wood \"what action\" and receive a Worn Note.",
+       "depth": 1,
+       "items": [
+        "Worn note"
+       ],
+       "mobs": [
+        "Telin Darkforest"
+       ]
+      },
+      {
+       "text": "Spawn Faelin Bloodbriar in Greater Faydark and give her the Worn Note, receiving Faelin`s Ring.",
+       "depth": 1,
+       "items": [
+        "Faelin`s Ring"
+       ],
+       "mobs": [
+        "Faelin Bloodbriar"
+       ]
+      },
+      {
+       "text": "Find Giz X`Tin in Kithicor Forest and give him Faelin`s Ring, receiving a Dark Metal Coin.",
+       "depth": 1,
+       "items": [
+        "Dark Metal Coin"
+       ],
+       "mobs": [
+        "Giz X`Tin"
+       ]
+      },
+      {
+       "text": "Give coin to Telin Darkforest, receive Worn Dark Metal Coin",
+       "depth": 1,
+       "items": [
+        "Worn Dark Metal Coin"
+       ],
+       "mobs": [
+        "Telin Darkforest"
+       ]
+      },
+      {
+       "text": "Find Althele in East Karana and give her the Worn Dark Metal Coin. The druid will tell you to find Sionae who will show up on track and give you a Braided Grass Amulet.",
+       "depth": 1,
+       "items": [
+        "Worn Dark Metal Coin",
+        "Braided Grass Amulet"
+       ],
+       "mobs": [
+        "Althele",
+        "Sionae"
+       ]
+      },
+      {
+       "text": "Give Sionae the Braided Grass Amulet, Frayed Braided Grass Amulet is returned.",
+       "depth": 2,
+       "items": [],
+       "mobs": [
+        "Sionae"
+       ]
+      },
+      {
+       "text": "Give Nuien the Frayed Braided Grass Amulet, Frayed Braided Grass Amulet is returned.",
+       "depth": 2,
+       "items": [],
+       "mobs": [
+        "Nuien"
+       ]
+      },
+      {
+       "text": "Give Teloa the Frayed Braided Grass Amulet, spawning a Dark Elf Corruptor and two Dark Elf Reavers and they run really fast when spawned, almost SOW fast.",
+       "depth": 2,
+       "items": [],
+       "mobs": [
+        "Teloa",
+        "Dark Elf Corruptor",
+        "Dark Elf Reaver"
+       ]
+      },
+      {
+       "text": "Kill the Dark Elf Corruptor, loot Fleshbound Tome, give to Althele, receive a Earth Stained Note.",
+       "depth": 2,
+       "items": [
+        "Fleshbound Tome",
+        "Earth Stained Note"
+       ],
+       "mobs": [
+        "Dark Elf Corruptor",
+        "Althele"
+       ]
+      },
+      {
+       "text": "Give Ella Foodcrafter in Misty Thicket the Earth Stained Note and receive a Shiny Tin Bowl.",
+       "depth": 1,
+       "items": [
+        "Earth Stained Note",
+        "Shiny Tin Bowl"
+       ],
+       "mobs": [
+        "Ella Foodcrafter"
+       ]
+      },
+      {
+       "text": "Shiny Tin Bowl + 4x Foraged Items = Hardened Mixture",
+       "depth": 0,
+       "items": [
+        "Shiny Tin Bowl",
+        "Hardened Mixture"
+       ],
+       "mobs": []
+      },
+      {
+       "text": "Forage the following four items:",
+       "depth": 1,
+       "items": [],
+       "mobs": []
+      },
+      {
+       "text": "Chilled Tundra Root from Everfrost. NOTE: If you forage a Rose of Firiona before coming here, you can stop by Surefall Glade while you're in this neck of the woods and give the rose to Merdan Fleetfoot for a later step",
+       "depth": 2,
+       "items": [
+        "Chilled Tundra Root",
+        "Rose of Firiona"
+       ],
+       "mobs": [
+        "Merdan Fleetfoot"
+       ]
+      },
+      {
+       "text": "Ripened Heartfruit from Greater Faydark.",
+       "depth": 2,
+       "items": [
+        "Ripened Heartfruit"
+       ],
+       "mobs": []
+      },
+      {
+       "text": "Speckled Molded Mushroom from Innothule Swamp.",
+       "depth": 2,
+       "items": [
+        "Speckled Molded Mushroom"
+       ],
+       "mobs": []
+      },
+      {
+       "text": "Sweetened Mudroot from Misty Thicket.",
+       "depth": 2,
+       "items": [
+        "Sweetened Mudroot"
+       ],
+       "mobs": []
+      },
+      {
+       "text": "Combine all four items in the Shiny Tin Bowl to make a Hardened Mixture. Don't destroy the Shiny Tin Bowl you'll need it later in the quest.",
+       "depth": 1,
+       "items": [
+        "Shiny Tin Bowl",
+        "Hardened Mixture"
+       ],
+       "mobs": []
+      }
+     ]
+    },
+    {
+     "title": "Making the Runecrested Bowl",
+     "steps": [
+      {
+       "text": "Ancient Pattern + Platinum Speckled Powder + Enchanted Clay = Runecrested Bowl",
+       "depth": 0,
+       "items": [
+        "Ancient Pattern",
+        "Platinum Speckled Powder",
+        "Enchanted Clay",
+        "Runecrested Bowl"
+       ],
+       "mobs": []
+      },
+      {
+       "text": "The Ancient Pattern",
+       "depth": 1,
+       "items": [
+        "Ancient Pattern"
+       ],
+       "mobs": []
+      },
+      {
+       "text": "Talk to Alrik Farsight in Timorous Deep and receive a Crushed Pot.",
+       "depth": 2,
+       "items": [
+        "Crushed Pot"
+       ],
+       "mobs": [
+        "Alrik Farsight"
+       ]
+      },
+      {
+       "text": "Give Farios Elianos in Felwithe the Crushed Pot and receive a Grocery List.",
+       "depth": 2,
+       "items": [
+        "Grocery List"
+       ],
+       "mobs": [
+        "Farios Elianos"
+       ]
+      },
+      {
+       "text": "Give Merchant Nora in Northern Felwithe the Grocery List and receive a Bag of Provisions.",
+       "depth": 2,
+       "items": [
+        "Bag of Provisions"
+       ],
+       "mobs": [
+        "Merchant Nora"
+       ]
+      },
+      {
+       "text": "Give the Bag of Provisions to Farios Elianos and receive a Receipt.",
+       "depth": 2,
+       "items": [
+        "Receipt"
+       ],
+       "mobs": []
+      },
+      {
+       "text": "Give the Receipt to Alrik Farsight and receive an Ancient Pattern.",
+       "depth": 2,
+       "items": [
+        "Ancient Pattern"
+       ],
+       "mobs": []
+      },
+      {
+       "text": "The Platinum Speckled Powder",
+       "depth": 1,
+       "items": [
+        "Platinum Speckled Powder"
+       ],
+       "mobs": []
+      },
+      {
+       "text": "Forage a Rose of Firiona from Firiona Vie.",
+       "depth": 2,
+       "items": [
+        "Rose of Firiona"
+       ],
+       "mobs": []
+      },
+      {
+       "text": "Hail Merdan Fleetfoot, ask him \"Who is Niera?\", then hand him the Rose of Firiona receiving a Wood Painting.",
+       "depth": 2,
+       "items": [
+        "Wood Painting"
+       ],
+       "mobs": [
+        "Merdan Fleetfoot"
+       ]
+      },
+      {
+       "text": "Track down a human skeleton in Frontier Mountains, give it the Wood Painting receiving a Silver Chained Locket.",
+       "depth": 2,
+       "items": [
+        "Wood Painting",
+        "Silver Chained Locket"
+       ],
+       "mobs": [
+        "a human skeleton"
+       ]
+      },
+      {
+       "text": "Give Niera Farbreeze in Surefall Glade the Silver Chained Locket receiving Platinum Speckled Powder.",
+       "depth": 2,
+       "items": [
+        "Platinum Speckled Powder"
+       ],
+       "mobs": [
+        "Niera Farbreeze"
+       ]
+      },
+      {
+       "text": "The Enchanted Clay",
+       "depth": 1,
+       "items": [
+        "Enchanted Clay"
+       ],
+       "mobs": []
+      },
+      {
+       "text": "Slay black reavers in City of Mist and loot a Jade Reaver.",
+       "depth": 2,
+       "items": [
+        "Jade Reaver"
+       ],
+       "mobs": [
+        "a black reaver"
+       ]
+      },
+      {
+       "text": "Speak to Kinlo Strongarm in North Kaladim and give him the Jade Reaver receiving Enchanted Clay.",
+       "depth": 2,
+       "items": [
+        "Enchanted Clay"
+       ],
+       "mobs": [
+        "Kinlo Strongarm"
+       ]
+      },
+      {
+       "text": "Combine the Ancient Pattern, Platinum Speckled Powder, and Enchanted Clay in a pottery wheel creating a Runecrested Bowl.",
+       "depth": 1,
+       "items": [
+        "Ancient Pattern",
+        "Platinum Speckled Powder",
+        "Enchanted Clay",
+        "Runecrested Bowl"
+       ],
+       "mobs": []
+      }
+     ]
+    },
+    {
+     "title": "Making Swiftwind",
+     "steps": [
+      {
+       "text": "Hardened Mixture + Runecrested Bowl + Venril Sathir Stone = Ancient Longsword = Swiftwind",
+       "depth": 0,
+       "items": [
+        "Hardened Mixture",
+        "Runecrested Bowl",
+        "Pulsing Green Stone",
+        "Ancient Longsword",
+        "Swiftwind"
+       ],
+       "mobs": [
+        "Venril Sathir"
+       ]
+      },
+      {
+       "text": "Give the Hardened Mixture and Runecrested Bowl to Ella Foodcrafter, receiving a Softly glowing stone.",
+       "depth": 1,
+       "items": [
+        "Hardened Mixture",
+        "Runecrested Bowl",
+        "Softly glowing stone"
+       ],
+       "mobs": []
+      },
+      {
+       "text": "Create a Summoned: Firefly Globe (level 1 Druid spell, NO RENT, only castable at night: 7p - 4a).",
+       "depth": 1,
+       "items": [
+        "Summoned: Firefly Globe"
+       ],
+       "mobs": []
+      },
+      {
+       "text": "Purchase Scroll of Resurrection (level 49 Cleric spell).",
+       "depth": 1,
+       "items": [],
+       "mobs": []
+      },
+      {
+       "text": "Give Venril Sathir Remains in Karnor's Castle the Summoned: Firefly Globe to spawn Spirit of Venril Sathir.",
+       "depth": 1,
+       "items": [],
+       "mobs": [
+        "Venril Sathir's remains",
+        "Spirit of Venril Sathir"
+       ]
+      },
+      {
+       "text": "Give Spirit of Venril Sathir in Karnor's Castle the Spell: Resurrection to spawn Venril Sathir.",
+       "depth": 1,
+       "items": [],
+       "mobs": [
+        "Spirit of Venril Sathir",
+        "Venril Sathir"
+       ]
+      },
+      {
+       "text": "Slay Venril Sathir in Karnor's Castle and loot a Pulsing Green Stone.",
+       "depth": 1,
+       "items": [
+        "Pulsing Green Stone"
+       ],
+       "mobs": [
+        "Venril Sathir"
+       ]
+      },
+      {
+       "text": "Give Foloal Stormforest in Firiona Vie the Pulsing Green Stone and Softly Glowing Stone, receiving a Warmly Glowing Stone.",
+       "depth": 1,
+       "items": [
+        "Warmly Glowing Stone"
+       ],
+       "mobs": [
+        "Foloal Stormforest"
+       ]
+      },
+      {
+       "text": "Give Telin Darkforest the Warmly Glowing Stone receiving an Ancient Longsword.",
+       "depth": 1,
+       "items": [
+        "Warmly Glowing Stone",
+        "Ancient Longsword"
+       ],
+       "mobs": [
+        "Telin Darkforest"
+       ]
+      },
+      {
+       "text": "Check Below for How to Spawn Usbak the Old",
+       "depth": 1,
+       "items": [],
+       "mobs": []
+      },
+      {
+       "text": "Hail Usbak the Old and give him the Ancient Longsword receiving a Refined Ancient Sword.",
+       "depth": 1,
+       "items": [
+        "Ancient Longsword",
+        "Refined Ancient Sword"
+       ],
+       "mobs": [
+        "Usbak the Old"
+       ]
+      },
+      {
+       "text": "Give Telin Darkforest the Refined Ancient Sword spawning Faelin Bloodbriar, then give her the Refined Ancient Sword receiving Swiftwind.",
+       "depth": 1,
+       "items": [
+        "Refined Ancient Sword",
+        "Swiftwind"
+       ],
+       "mobs": [
+        "Telin Darkforest",
+        "Faelin Bloodbriar"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Making Refined Mithril Blade",
+     "steps": [
+      {
+       "text": "Swirling Sphere of Color + Shiny Tin Bowl = Refined Mithril Blade",
+       "depth": 0,
+       "items": [
+        "Swirling Sphere of Color",
+        "Shiny Tin Bowl",
+        "Refined Mithril Blade"
+       ],
+       "mobs": []
+      },
+      {
+       "text": "Slay essence tamers in Plane of Sky and loot a Swirling Sphere of Color.",
+       "depth": 1,
+       "items": [
+        "Swirling Sphere of Color"
+       ],
+       "mobs": [
+        "an essence tamer"
+       ]
+      },
+      {
+       "text": "Spawn Jaeil the Insane by giving Jaeil the Wretched in The Hole Ella's Shiny Tin Bowl and slay him. Loot a Soulbound Hammer.",
+       "depth": 1,
+       "items": [
+        "Shiny Tin Bowl",
+        "Soulbound Hammer"
+       ],
+       "mobs": [
+        "Jaeil the Insane",
+        "Jaeil the Wretched"
+       ]
+      },
+      {
+       "text": "Speak to Mairee Silentone in Erudin Palace and give her the Soulbound Hammer, receiving a Dwarven Smiths Hammer.",
+       "depth": 1,
+       "items": [
+        "Soulbound Hammer",
+        "Dwarven Smiths Hammer"
+       ],
+       "mobs": [
+        "Mairee Silentone"
+       ]
+      },
+      {
+       "text": "Give Mairee Silentone the Dwarven Smiths Hammer and Swirling Sphere of Color, receiving Hammer of the Ancients.",
+       "depth": 1,
+       "items": [
+        "Dwarven Smiths Hammer",
+        "Swirling Sphere of Color",
+        "Hammer of the Ancients"
+       ],
+       "mobs": [
+        "Mairee Silentone"
+       ]
+      },
+      {
+       "text": "STOP! OBTAIN Ancient Longsword FROM TELIN (see Making Swiftwind above). YOU NEED TO HAND THAT IN TO USBAK, WHO WILL DESPAWN!",
+       "depth": 1,
+       "items": [
+        "Ancient Longsword"
+       ],
+       "mobs": []
+      },
+      {
+       "text": "Give Kinlo Strongarm the Hammer of the Ancients spawning Usbak the Old who gives you a Small bit of Mithril Ore.",
+       "depth": 1,
+       "items": [
+        "Hammer of the Ancients",
+        "Small bit of Mithril Ore"
+       ],
+       "mobs": [
+        "Kinlo Strongarm",
+        "Usbak the Old"
+       ]
+      },
+      {
+       "text": "Give Kinlo Strongarm the Small bit of Mithril Ore receiving a Refined Mithril Blade.",
+       "depth": 1,
+       "items": [
+        "Small bit of Mithril Ore",
+        "Refined Mithril Blade"
+       ],
+       "mobs": [
+        "Kinlo Strongarm"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Making Earthcaller",
+     "steps": [
+      {
+       "text": "Refined Mithril Blade + Shattered Emerald of Corruption = Earthcaller",
+       "depth": 0,
+       "items": [
+        "Refined Mithril Blade",
+        "Shattered Emerald of Corruption",
+        "Earthcaller"
+       ],
+       "mobs": []
+      },
+      {
+       "text": "Loot a Shattered Emerald of Corruption from the Plane of Hate \"mini bosses\" (72 hour respawn) or Innoruuk.",
+       "depth": 1,
+       "items": [
+        "Shattered Emerald of Corruption"
+       ],
+       "mobs": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "className": "Rogue",
+   "page": "Rogue Epic Quest",
+   "giver": "Malka Rale",
+   "startZone": "Qeynos Aqueducts",
+   "rewards": [
+    "Ragebringer"
+   ],
+   "rewardIcons": {
+    "Ragebringer": 1183
+   },
+   "sections": [
+    {
+     "title": "Steps",
+     "steps": [
+      {
+       "text": "Obtain Stanos' Pouch",
+       "depth": 0,
+       "items": [
+        "Stanos' Pouch"
+       ],
+       "mobs": []
+      },
+      {
+       "text": "(OPTIONAL) Acquire level 50 (will need assistance from a 50+ rogue if you are not high enough)",
+       "depth": 1,
+       "items": [],
+       "mobs": []
+      },
+      {
+       "text": "(OPTIONAL) Go to the Qeynos Aqueducts and find Malka Rale at +380, -210 (spawns at 8PM game time), tell her 'I can help' to receive Stanos' Pouch.",
+       "depth": 1,
+       "items": [
+        "Stanos' Pouch"
+       ],
+       "mobs": [
+        "Malka Rale"
+       ]
+      },
+      {
+       "text": "Pickpocketing and Travel",
+       "depth": 0,
+       "items": [],
+       "mobs": []
+      },
+      {
+       "text": "Pickpocket Stained Parchment Top from Founy Jestands in North Kaladim.",
+       "depth": 1,
+       "items": [
+        "Stained Parchment Top"
+       ],
+       "mobs": [
+        "Founy Jestands"
+       ]
+      },
+      {
+       "text": "Pickpocket Stained Parchment Bottom from Tani N`Mar in Neriak Third Gate.",
+       "depth": 1,
+       "items": [
+        "Stained Parchment Bottom"
+       ],
+       "mobs": [
+        "Tani N`Mar"
+       ]
+      },
+      {
+       "text": "Hand Stanos' Pouch to Anson Mcbale and say \"I need to see Stanos\" to spawn Stanos Herkanor and then turn both parchment pieces into Stanos in Highpass Hold to receive Combined Parchment.",
+       "depth": 1,
+       "items": [
+        "Stanos' Pouch",
+        "Combined Parchment"
+       ],
+       "mobs": [
+        "Anson McBale",
+        "Stanos Herkanor"
+       ]
+      },
+      {
+       "text": "Give Combined Parchment, 100pp, and 2 unstacked Bottle of Milk to Eldreth in Lake Rathetear. Receive Scribbled Parchment.",
+       "depth": 1,
+       "items": [
+        "Bottle of Milk",
+        "Scribbled Parchment"
+       ],
+       "mobs": [
+        "Eldreth"
+       ]
+      },
+      {
+       "text": "Take Scribbled Parchment to Yendar Starpyre in Steamfont Mountains. Receive Tattered Parchment.",
+       "depth": 1,
+       "items": [
+        "Tattered Parchment"
+       ],
+       "mobs": [
+        "Yendar Starpyre"
+       ]
+      },
+      {
+       "text": "Book of Souls",
+       "depth": 0,
+       "items": [],
+       "mobs": []
+      },
+      {
+       "text": "Wizard teleport to Plane of Hate, obtain Book of Souls (10 hr ground spawn at -60, +325, 56).",
+       "depth": 1,
+       "items": [
+        "Book of Souls"
+       ],
+       "mobs": []
+      },
+      {
+       "text": "Renux",
+       "depth": 0,
+       "items": [],
+       "mobs": []
+      },
+      {
+       "text": "Give Tattered Parchment and Book of Souls to Yendar Starpyre to spawn Renux. Kill Renux Herkanor , loot Translated Parchment and, if it drops, Jagged Diamond Dagger*.",
+       "depth": 1,
+       "items": [
+        "Tattered Parchment",
+        "Book of Souls",
+        "Translated Parchment",
+        "Jagged Diamond Dagger"
+       ],
+       "mobs": [
+        "Yendar Starpyre",
+        "Renux Herkanor"
+       ]
+      },
+      {
+       "text": "General V`Ghera",
+       "depth": 0,
+       "items": [],
+       "mobs": []
+      },
+      {
+       "text": "Return Translated Parchment to Stanos. Receive a Sealed Box from Stanos.",
+       "depth": 1,
+       "items": [
+        "Sealed Box"
+       ],
+       "mobs": []
+      },
+      {
+       "text": "Travel to Kithicor Forest, hand in a Sealed Box to any of the Dark Elves to spawn General V`ghera. IMPORTANT: Do not use hide or invisibility / IVU while turning in the box, but do use sneak. Verify that you are sneaking but not hidden and that the mob cons indifferent before turning-in or you may lose your progress!",
+       "depth": 1,
+       "items": [
+        "Sealed Box"
+       ],
+       "mobs": [
+        "General V`ghera"
+       ]
+      },
+      {
+       "text": "Kill General V`ghera. Loot General's Pouch and, if it drops, Cazic Quill*.",
+       "depth": 1,
+       "items": [
+        "General's Pouch",
+        "Cazic Quill"
+       ],
+       "mobs": [
+        "General V`ghera"
+       ]
+      },
+      {
+       "text": "*Auxiliary Questing (if they did not previously drop)",
+       "depth": 0,
+       "items": [],
+       "mobs": []
+      },
+      {
+       "text": "Cazic Quill",
+       "depth": 1,
+       "items": [
+        "Cazic Quill"
+       ],
+       "mobs": []
+      },
+      {
+       "text": "Get Robe of the Kedge from Phinigel Autropos in Kedge Keep or a rare drop from Coercer Q`ioul in Kithicor Forest.",
+       "depth": 2,
+       "items": [
+        "Robe of the Kedge"
+       ],
+       "mobs": [
+        "Phinigel Autropos",
+        "Coercer Q`ioul"
+       ]
+      },
+      {
+       "text": "Get Robe of the Ishva from The Ishva Mal in Splitpaw or a rare drop from Coercer Q`ioul in Kithicor Forest.",
+       "depth": 2,
+       "items": [
+        "Robe of the Ishva"
+       ],
+       "mobs": [
+        "The Ishva Mal",
+        "Coercer Q`ioul"
+       ]
+      },
+      {
+       "text": "Get Shining Metallic Robes from Ghoul Archmagus in Lower Guk or a much harder Yendar Starpyre in Steamfont Mountains.",
+       "depth": 2,
+       "items": [
+        "Shining Metallic Robes"
+       ],
+       "mobs": [
+        "the ghoul arch magi",
+        "Yendar Starpyre"
+       ]
+      },
+      {
+       "text": "Get Robe of the Oracle from Oracle of K`Arnon in Ocean of Tears.",
+       "depth": 2,
+       "items": [
+        "Robe of the Oracle"
+       ],
+       "mobs": [
+        "Oracle of K`Arnon"
+       ]
+      },
+      {
+       "text": "Turn in all four robes to Vilnius the Small in Western Plains of Karana to receive Cazic Quill.",
+       "depth": 2,
+       "items": [
+        "Cazic Quill"
+       ],
+       "mobs": [
+        "Vilnius the Small"
+       ]
+      },
+      {
+       "text": "Jagged Diamond Dagger",
+       "depth": 1,
+       "items": [
+        "Jagged Diamond Dagger"
+       ],
+       "mobs": []
+      },
+      {
+       "text": "Get Fleshripper from Solusek kobold king in Nagafen's Lair.",
+       "depth": 2,
+       "items": [
+        "Fleshripper"
+       ],
+       "mobs": [
+        "Solusek kobold king"
+       ]
+      },
+      {
+       "text": "Get Painbringer from Kobold champion in Nagafen's Lair.",
+       "depth": 2,
+       "items": [
+        "Painbringer"
+       ],
+       "mobs": [
+        "kobold champion"
+       ]
+      },
+      {
+       "text": "Get Mithril Two-Handed Sword from The froglok king in Lower Guk (live side).",
+       "depth": 2,
+       "items": [
+        "Mithril Two-Handed Sword"
+       ],
+       "mobs": [
+        "the froglok king"
+       ]
+      },
+      {
+       "text": "Get Gigantic Zweihander from Karg Icebear in Everfrost Peaks.",
+       "depth": 2,
+       "items": [
+        "Gigantic Zweihander"
+       ],
+       "mobs": [
+        "Karg IceBear"
+       ]
+      },
+      {
+       "text": "Turn in all four blades to Vilnius the Small in Western Plains of Karana to receive Jagged Diamond Dagger.",
+       "depth": 2,
+       "items": [
+        "Jagged Diamond Dagger"
+       ],
+       "mobs": [
+        "Vilnius the Small"
+       ]
+      },
+      {
+       "text": "Final Turn in",
+       "depth": 0,
+       "items": [],
+       "mobs": []
+      },
+      {
+       "text": "Turn in General's Pouch, Jagged Diamond Dagger, and Cazic Quill to Stanos Herkanor to receive Ragebringer!",
+       "depth": 1,
+       "items": [
+        "General's Pouch",
+        "Jagged Diamond Dagger",
+        "Cazic Quill",
+        "Ragebringer"
+       ],
+       "mobs": [
+        "Stanos Herkanor"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "className": "Shadow Knight",
+   "page": "Shadow Knight Epic Quest",
+   "giver": "Kurron Ni",
+   "startZone": "The Overthere",
+   "rewards": [
+    "Corrupted Ghoulbane",
+    "Will of Innoruuk",
+    "Head of the Valiant",
+    "Innoruuk's Curse"
+   ],
+   "rewardIcons": {
+    "Corrupted Ghoulbane": 519,
+    "Will of Innoruuk": 621,
+    "Head of the Valiant": 1042,
+    "Innoruuk's Curse": 2873
+   },
+   "sections": [
+    {
+     "title": "The Letter to Duriek",
+     "steps": [
+      {
+       "text": "Hail Kurron Ni in Overthere Outpost",
+       "depth": 0,
+       "items": [],
+       "mobs": [
+        "Kurron Ni"
+       ]
+      },
+      {
+       "text": "Give Kurron Ni Darkforge Breastplate, Darkforge Greaves, Darkforge Helm and 900 Platinum. You can get the armor through the Darkforge Armor Quests.",
+       "depth": 0,
+       "items": [
+        "Darkforge Breastplate",
+        "Darkforge Greaves",
+        "Darkforge Helm"
+       ],
+       "mobs": [
+        "Kurron Ni"
+       ]
+      },
+      {
+       "text": "Kill Kurron Ni and Loot the Letter to Duriek",
+       "depth": 0,
+       "items": [
+        "Letter to Duriek"
+       ],
+       "mobs": [
+        "Kurron Ni"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "The Dusty Tome",
+     "steps": [
+      {
+       "text": "Give the letter to Duriek Bloodpool in Paineel",
+       "depth": 0,
+       "items": [],
+       "mobs": [
+        "Duriek Bloodpool"
+       ]
+      },
+      {
+       "text": "Hail Smaka in Neriak Foreign Quarter",
+       "depth": 0,
+       "items": [],
+       "mobs": [
+        "Smaka"
+       ]
+      },
+      {
+       "text": "Give Smaka 1000 Platinum for a Cough Elixir",
+       "depth": 0,
+       "items": [
+        "Cough Elixir"
+       ],
+       "mobs": [
+        "Smaka"
+       ]
+      },
+      {
+       "text": "Give the Cough Elixir to Duriek",
+       "depth": 0,
+       "items": [
+        "Cough Elixir"
+       ],
+       "mobs": [
+        "Duriek Bloodpool"
+       ]
+      },
+      {
+       "text": "Kill a ratman guard in The Hole and loot a Dusty Tome",
+       "depth": 0,
+       "items": [
+        "Dusty Tome"
+       ],
+       "mobs": [
+        "a ratman guard"
+       ]
+      },
+      {
+       "text": "Give the Dusty Tome to Duriek",
+       "depth": 0,
+       "items": [
+        "Dusty Tome"
+       ],
+       "mobs": [
+        "Duriek Bloodpool"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "The Corrupted Ghoulbane",
+     "steps": [
+      {
+       "text": "Kill the The froglok shin lord in Ruins of Upper Guk and loot The Ghoulbane",
+       "depth": 0,
+       "items": [
+        "Ghoulbane"
+       ],
+       "mobs": [
+        "the froglok shin lord"
+       ]
+      },
+      {
+       "text": "Kill Cazic-Thule and Loot The Soul Leech, Dark Sword of Blood (NOTE: Post Fear Revamp this now drops off Fear Golems Fright, Dread, and Terror)",
+       "depth": 0,
+       "items": [
+        "Soul Leech, Dark Sword of Blood"
+       ],
+       "mobs": [
+        "Fright",
+        "Dread",
+        "Terror"
+       ]
+      },
+      {
+       "text": "Kill monsters in Plane of Sky for the Blade of Abrogation",
+       "depth": 0,
+       "items": [
+        "Blade of Abrogation"
+       ],
+       "mobs": []
+      },
+      {
+       "text": "Kill Rharzar in Rathe Mountains for a Drake Spine",
+       "depth": 0,
+       "items": [
+        "Drake Spine"
+       ],
+       "mobs": [
+        "Rharzar"
+       ]
+      },
+      {
+       "text": "Kill An ashenbone drakes in Plane of Hate for a Decrepit Hide",
+       "depth": 0,
+       "items": [
+        "Decrepit Hide"
+       ],
+       "mobs": [
+        "an ashenbone drake"
+       ]
+      },
+      {
+       "text": "Buy a Platinum Bar and find an enchanter to make an Enchanted Platinum Bar",
+       "depth": 0,
+       "items": [
+        "Platinum Bar",
+        "Enchanted Platinum Bar"
+       ],
+       "mobs": []
+      },
+      {
+       "text": "Open trade window, click Hide and make sure you con INDIFFERENT STATUS (Hiding is not needed if you have better faction). SUPER IMPORTANT! DO NOT HAND IN ITEMS W/O indifferent status or better. Teydar in the evil guild area of the Qeynos Aqueducts",
+       "depth": 0,
+       "items": [],
+       "mobs": [
+        "Teydar"
+       ]
+      },
+      {
+       "text": "Give the Drake Spine, Decrepit Hide and Enchanted Platinum Bar to Teydar for a Decrepit Sheath",
+       "depth": 0,
+       "items": [
+        "Drake Spine",
+        "Decrepit Hide",
+        "Enchanted Platinum Bar",
+        "Decrepit Sheath"
+       ],
+       "mobs": [
+        "Teydar"
+       ]
+      },
+      {
+       "text": "Go to Duriek. Open trade window, click Hide and make sure you con INDIFFERENT STATUS (Hiding is not needed if you have better faction). SUPER IMPORTANT! DO NOT HAND IN ITEMS W/O indifferent status or better. Give the Ghoulbane, the Soul Leech, Dark Sword of Blood, the Blade of Abrogation and the Decrepit Sheath to Duriek for the Corrupted Ghoulbane.",
+       "depth": 0,
+       "items": [
+        "Ghoulbane",
+        "Soul Leech, Dark Sword of Blood",
+        "Blade of Abrogation",
+        "Decrepit Sheath",
+        "Corrupted Ghoulbane"
+       ],
+       "mobs": [
+        "Duriek Bloodpool"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "The Dark Shroud",
+     "steps": [
+      {
+       "text": "(Optional) Hail Lhranc in the City of Mist",
+       "depth": 0,
+       "items": [],
+       "mobs": [
+        "Lhranc"
+       ]
+      },
+      {
+       "text": "(Optional) Hail Marl Kastane in Kerra Isle and say 'I have the will of innoruuk' and 'What prophecy?' to get a Seal of Kastane",
+       "depth": 0,
+       "items": [
+        "Seal of Kastane"
+       ],
+       "mobs": [
+        "Marl Kastane"
+       ]
+      },
+      {
+       "text": "(Optional) Hail Gerot Kastane in Paineel and give him the Seal of Kastane to get the Note to Marl",
+       "depth": 0,
+       "items": [
+        "Seal of Kastane",
+        "Note to Marl"
+       ],
+       "mobs": [
+        "Gerot Kastane"
+       ]
+      },
+      {
+       "text": "(Optional) Give the Note to Marl to Marl Kastane",
+       "depth": 0,
+       "items": [
+        "Note to Marl"
+       ],
+       "mobs": [
+        "Marl Kastane"
+       ]
+      },
+      {
+       "text": "Hail Knarthenne Skurl in Toxxulia Forest and say 'what heart of an innocent?' to get a Soulcase",
+       "depth": 0,
+       "items": [
+        "Soulcase"
+       ],
+       "mobs": [
+        "Knarthenne Skurl"
+       ]
+      },
+      {
+       "text": "Gather a Cell Key from a mimic (looks like a chest) in the city bank of the Hole",
+       "depth": 0,
+       "items": [
+        "Cell Key"
+       ],
+       "mobs": [
+        "a mimic"
+       ]
+      },
+      {
+       "text": "Give the Cell Key to Caradon (You must be indifferent for this turn-in) - Use \"Hide\" Skill.",
+       "depth": 0,
+       "items": [
+        "Cell Key"
+       ],
+       "mobs": [
+        "Caradon"
+       ]
+      },
+      {
+       "text": "Kill Kyrenna NOT Caradon (if it can be avoided) and Loot Blood of Kyrenna and Heart of Kyrenna",
+       "depth": 0,
+       "items": [
+        "Blood of Kyrenna",
+        "Heart of Kyrenna"
+       ],
+       "mobs": [
+        "Kyrenna",
+        "Caradon"
+       ]
+      },
+      {
+       "text": "Give the Blood of Kyrenna to Marl Kastane and receive the Dark Shroud DONT FEIGN DEATH FOR THIS TURN-IN You must be Indifferent for this turn in (use \"Hide\" skill). Make sure to be Hidden for this turn in.",
+       "depth": 0,
+       "items": [
+        "Blood of Kyrenna",
+        "Dark Shroud"
+       ],
+       "mobs": [
+        "Marl Kastane"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Lhranc's Coin",
+     "steps": [
+      {
+       "text": "Give the Dark Shroud to the Ghost of Glohnor in the Hole (Make sure to con indiff w/ IVU!)",
+       "depth": 0,
+       "items": [
+        "Dark Shroud"
+       ],
+       "mobs": [
+        "Ghost of Glohnor"
+       ]
+      },
+      {
+       "text": "Kill Mummy of Glohnor and loot the Head of Glohnor and the Glohnor wrappings",
+       "depth": 0,
+       "items": [
+        "Head of Glohnor",
+        "Glohnor wrappings"
+       ],
+       "mobs": [
+        "Mummy of Glohnor"
+       ]
+      },
+      {
+       "text": "Give the Head of Glohnor to Gerot Kastane and receive the Head of the Valiant (Make sure to con indifferent w/ hide!)",
+       "depth": 0,
+       "items": [
+        "Head of Glohnor",
+        "Head of the Valiant"
+       ],
+       "mobs": [
+        "Gerot Kastane"
+       ]
+      },
+      {
+       "text": "Give the Glohnor wrappings to Marl Kastane and receive the Will of Innoruuk (Make sure to con indifferent w/ hide!)",
+       "depth": 0,
+       "items": [
+        "Glohnor wrappings",
+        "Will of Innoruuk"
+       ],
+       "mobs": [
+        "Marl Kastane"
+       ]
+      },
+      {
+       "text": "Combine the Heart of Kyrenna with the Soulcase to produce the Heart of the Innocent",
+       "depth": 0,
+       "items": [
+        "Heart of Kyrenna",
+        "Soulcase",
+        "Heart of the Innocent"
+       ],
+       "mobs": []
+      },
+      {
+       "text": "Give the Corrupted Ghoulbane, the Heart of the Innocent, the Head of the Valiant and the Will of Innoruuk to Lhranc - Make sure you are indifferent to him before you do the hand in, have someone else cast IVU on you before you hit trade. He will respawn with the sword... prepare for a fight. If you wipe in fight, Lhranc won't despawn. Bring at least 2 groups.",
+       "depth": 0,
+       "items": [
+        "Corrupted Ghoulbane",
+        "Heart of the Innocent",
+        "Head of the Valiant",
+        "Will of Innoruuk"
+       ],
+       "mobs": [
+        "Lhranc"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "className": "Shaman",
+   "page": "Shaman Epic Quest",
+   "giver": "a lesser spirit",
+   "startZone": "Various",
+   "rewards": [
+    "Shield of Falsehood",
+    "Black Fur Boots",
+    "Spear of Fate"
+   ],
+   "rewardIcons": {
+    "Shield of Falsehood": 676,
+    "Black Fur Boots": 525,
+    "Spear of Fate": 1187
+   },
+   "sections": [
+    {
+     "title": "Steps",
+     "steps": [
+      {
+       "text": "Begin quest by talking to a lesser spirit after killing one of the mobs in RM, OoT, BBM, or FoB, receive Tiny Gem from a Lesser Spirit (do not kill him).",
+       "depth": 0,
+       "items": [
+        "Tiny Gem"
+       ],
+       "mobs": [
+        "a lesser spirit"
+       ]
+      },
+      {
+       "text": "Take gem to North Freeport and give the gem to Bondl Felligan who will lead you to the Jade Tiger and spawn Greater Spirits.",
+       "depth": 0,
+       "items": [],
+       "mobs": [
+        "Bondl Felligan"
+       ]
+      },
+      {
+       "text": "Talk to the proper Greater Spirit for your god until you get an Opaque Gem.",
+       "depth": 0,
+       "items": [
+        "Opaque Gem"
+       ],
+       "mobs": []
+      },
+      {
+       "text": "Test of Patience in Erud’s Crossing, receive a small gem from a Greater Spirit.",
+       "depth": 0,
+       "items": [],
+       "mobs": []
+      },
+      {
+       "text": "Turn gem into a wandering spirit in West Karana.",
+       "depth": 0,
+       "items": [],
+       "mobs": [
+        "a wandering spirit"
+       ]
+      },
+      {
+       "text": "Kill Glaron the Wicked (drops Envy & Woe) and Tabien the Goodly (drops Marr's Promise) in Rathe Mountains.",
+       "depth": 0,
+       "items": [
+        "Envy",
+        "Woe",
+        "Marr's Promise"
+       ],
+       "mobs": [
+        "Glaron the Wicked",
+        "Tabien the Goodly"
+       ]
+      },
+      {
+       "text": "Take Envy, Woe, and Marr’s Promise to the Wandering Spirit in West Karana (generally between Qeynos hills and bandit camp in the mountains,) receive Shield of Falsehood and gem in return.",
+       "depth": 0,
+       "items": [
+        "Shield of Falsehood"
+       ],
+       "mobs": []
+      },
+      {
+       "text": "Take gem to Spirit Sentinel in Emerald Jungle.",
+       "depth": 0,
+       "items": [],
+       "mobs": [
+        "Spirit Sentinel"
+       ]
+      },
+      {
+       "text": "Kill Black Dire in Mistmoore (minimum level 5 to zone into Mistmoore), loot Black Dire Pelt.",
+       "depth": 0,
+       "items": [
+        "Black Dire Pelt"
+       ],
+       "mobs": [
+        "Black Dire"
+       ]
+      },
+      {
+       "text": "Turn in pelt to Spirit Sentinel in Emerald Jungle (you need faction for this turn in) Receive Black Fur Boots! Get 6 slot booklet from the spirit.",
+       "depth": 0,
+       "items": [
+        "Black Fur Boots"
+       ],
+       "mobs": [
+        "Spirit Sentinel"
+       ]
+      },
+      {
+       "text": "Collect 6 reports from the City of Mist for booklet. (turn in is KINDLY or better)",
+       "depth": 0,
+       "items": [],
+       "mobs": []
+      },
+      {
+       "text": "Combine and turn in completed booklet to Spirit Sentinel in Emerald Jungle.",
+       "depth": 0,
+       "items": [],
+       "mobs": [
+        "Spirit Sentinel"
+       ]
+      },
+      {
+       "text": "Kill Lord Ghiosk in the City of Mist and loot the 3 books.",
+       "depth": 0,
+       "items": [],
+       "mobs": [
+        "Lord Ghiosk"
+       ]
+      },
+      {
+       "text": "Turn in books to Spirit (in lake) in Emerald Jungle.",
+       "depth": 0,
+       "items": [],
+       "mobs": []
+      },
+      {
+       "text": "Obtain Icon of the High Scale from the City of Mist (ground spawn in the temple).",
+       "depth": 0,
+       "items": [
+        "Icon of the High Scale"
+       ],
+       "mobs": []
+      },
+      {
+       "text": "Give Icon to High Scale Kirn in the Hole, kill him and loot his ring.",
+       "depth": 0,
+       "items": [],
+       "mobs": [
+        "High Scale Kirn"
+       ]
+      },
+      {
+       "text": "Give the ring to Neh`Ashiir in the City of Mist, kill her, loot her diary.",
+       "depth": 0,
+       "items": [],
+       "mobs": [
+        "Neh`Ashiir"
+       ]
+      },
+      {
+       "text": "Turn in the diary to Spirit Sentinel in Emerald Jungle.",
+       "depth": 0,
+       "items": [],
+       "mobs": [
+        "Spirit Sentinel"
+       ]
+      },
+      {
+       "text": "Go to Fear to kill the Iksar Broodling, loot Child's Tear (random spawn from killing Golems, slay either Dread, Fright, or Terror).",
+       "depth": 0,
+       "items": [
+        "Child's Tear"
+       ],
+       "mobs": [
+        "Iksar broodling",
+        "Dread",
+        "Fright",
+        "Terror"
+       ]
+      },
+      {
+       "text": "Give the tear to Lord Rak`Ashiir in City of Mist, kill him and loot his Iksar Scale. YOU NEED ALLY FACTION FOR THIS TURN IN -- JUST NOT MAXED ALLY",
+       "depth": 0,
+       "items": [
+        "Iksar Scale"
+       ],
+       "mobs": [
+        "Lord Rak`Ashiir"
+       ]
+      },
+      {
+       "text": "Take Scale to Spirit Sentinel wolf in Emerald Jungle IN THE POND to receive your epic! YOU NEED MAX ALLY, NOT JUST ALLY",
+       "depth": 0,
+       "items": [],
+       "mobs": [
+        "Spirit Sentinel"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "className": "Warrior",
+   "page": "Warrior Epic Quest",
+   "giver": "Kargek Redblade, Wenden Blackhammer",
+   "startZone": "East Freeport",
+   "rewards": [
+    "Jagged Blade of War",
+    "Blade of Tactics",
+    "Blade of Strategy"
+   ],
+   "rewardIcons": {
+    "Jagged Blade of War": 1191,
+    "Blade of Tactics": 590,
+    "Blade of Strategy": 590
+   },
+   "sections": [
+    {
+     "title": "Steps",
+     "steps": [
+      {
+       "text": "Jeweled Dragon Head Hilt",
+       "depth": 0,
+       "items": [],
+       "mobs": []
+      },
+      {
+       "text": "Hail Kargek Redblade and Wenden Blackhammer in East Freeport",
+       "depth": 1,
+       "items": [],
+       "mobs": [
+        "Kargek Redblade",
+        "Wenden Blackhammer"
+       ]
+      },
+      {
+       "text": "Retrieve Unjeweled Dragon Head Hilt from the bottom of Lake Rathetear",
+       "depth": 1,
+       "items": [
+        "Unjeweled Dragon Head Hilt"
+       ],
+       "mobs": []
+      },
+      {
+       "text": "Give the Unjeweled Dragon Head Hilt, a Diamond, a Jacinth, and a Black Sapphire to Wenden Blackhammer",
+       "depth": 1,
+       "items": [
+        "Unjeweled Dragon Head Hilt",
+        "Diamond",
+        "Jacinth",
+        "Black Sapphire"
+       ],
+       "mobs": [
+        "Wenden Blackhammer"
+       ]
+      },
+      {
+       "text": "Receive the Jeweled Dragon Head Hilt",
+       "depth": 1,
+       "items": [
+        "Jeweled Dragon Head Hilt"
+       ],
+       "mobs": []
+      },
+      {
+       "text": "Finely Crafted Dragon Head Hilt",
+       "depth": 0,
+       "items": [],
+       "mobs": []
+      },
+      {
+       "text": "Retrieve Severely Damaged Dragon Head Hilt from the chessboard in Timorous Deep",
+       "depth": 1,
+       "items": [
+        "Severely Damaged Dragon Head Hilt"
+       ],
+       "mobs": []
+      },
+      {
+       "text": "Get a Giant Sized Monocle from A mountain giant patriarch in Dreadlands",
+       "depth": 1,
+       "items": [
+        "Giant Sized Monocle"
+       ],
+       "mobs": [
+        "a mountain giant patriarch"
+       ]
+      },
+      {
+       "text": "Give the Giant Sized Monocle to Mentrax Mountainbone in Frontier Mountains and receive Rejesiam Ore.",
+       "depth": 1,
+       "items": [
+        "Giant Sized Monocle",
+        "Rejesiam Ore"
+       ],
+       "mobs": [
+        "Mentrax Mountainbone"
+       ]
+      },
+      {
+       "text": "Kill Fright, Dread, or Terror and loot Ball of Everliving Golem in Plane of Fear",
+       "depth": 1,
+       "items": [
+        "Ball of Everliving Golem"
+       ],
+       "mobs": [
+        "Fright",
+        "Dread",
+        "Terror"
+       ]
+      },
+      {
+       "text": "Give Severely Damaged Dragon Head Hilt, Rejesiam Ore, and Ball of Everliving Golem to Wenden Blackhammer (MQable)",
+       "depth": 1,
+       "items": [
+        "Severely Damaged Dragon Head Hilt",
+        "Rejesiam Ore",
+        "Ball of Everliving Golem"
+       ],
+       "mobs": [
+        "Wenden Blackhammer"
+       ]
+      },
+      {
+       "text": "Receive Finely Crafted Dragon Head Hilt",
+       "depth": 1,
+       "items": [
+        "Finely Crafted Dragon Head Hilt"
+       ],
+       "mobs": []
+      },
+      {
+       "text": "The Blades",
+       "depth": 0,
+       "items": [],
+       "mobs": []
+      },
+      {
+       "text": "Purchase A Keg of Vox Tail Ale from various merchants across Norrath.",
+       "depth": 1,
+       "items": [
+        "Keg of Vox Tail Ale"
+       ],
+       "mobs": []
+      },
+      {
+       "text": "Purchase two(2) Rebreathers from other players, or craft as a Gnome with Tinkering Skill, Trivial 175.",
+       "depth": 1,
+       "items": [
+        "Rebreather"
+       ],
+       "mobs": []
+      },
+      {
+       "text": "Kill Ice Giants and Loot Block of Permafrost in Permafrost",
+       "depth": 1,
+       "items": [
+        "Block of Permafrost"
+       ],
+       "mobs": []
+      },
+      {
+       "text": "Give Block of Permafrost, A Keg of Vox Tail Ale, and the two(2) Rebreathers to Denken Strongpick in Ocean of Tears.",
+       "depth": 1,
+       "items": [
+        "Block of Permafrost",
+        "Keg of Vox Tail Ale",
+        "Rebreather"
+       ],
+       "mobs": [
+        "Denken Strongpick"
+       ]
+      },
+      {
+       "text": "Receive Ancient Sword Blade",
+       "depth": 1,
+       "items": [
+        "Ancient Sword Blade"
+       ],
+       "mobs": []
+      },
+      {
+       "text": "Kill Queen Velazul Di`zok in Chardok and loot Ancient Blade",
+       "depth": 1,
+       "items": [
+        "Ancient Blade"
+       ],
+       "mobs": [
+        "Queen Velazul Di`zok"
+       ]
+      },
+      {
+       "text": "The Red Scabbard",
+       "depth": 0,
+       "items": [],
+       "mobs": []
+      },
+      {
+       "text": "Hail Kargek Redblade and get Wax Sealed Note by saying \"what favor\"",
+       "depth": 1,
+       "items": [
+        "Wax Sealed Note"
+       ],
+       "mobs": [
+        "Kargek Redblade"
+       ]
+      },
+      {
+       "text": "Give Wax Sealed Note to Oknoggin Stonesmacker in Feerrott and receive Tiny Lute",
+       "depth": 1,
+       "items": [
+        "Wax Sealed Note",
+        "Tiny Lute"
+       ],
+       "mobs": [
+        "Oknoggin Stonesmacker"
+       ]
+      },
+      {
+       "text": "Give Tiny Lute to Kargek Redblade and receive the book Redblade's Legacy",
+       "depth": 1,
+       "items": [
+        "Tiny Lute"
+       ],
+       "mobs": [
+        "Kargek Redblade"
+       ]
+      },
+      {
+       "text": "Give book to Tenal Redblade in East Karana and receive Totem of the Freezing War",
+       "depth": 1,
+       "items": [
+        "Totem of the Freezing War"
+       ],
+       "mobs": [
+        "Tenal Redblade"
+       ]
+      },
+      {
+       "text": "Kill goblin wizards in Permafrost, loot Heart of Frost",
+       "depth": 1,
+       "items": [
+        "Heart of Frost"
+       ],
+       "mobs": [
+        "a goblin wizard"
+       ]
+      },
+      {
+       "text": "Give Totem of the Freezing War and Heart of Frost to Tenal Redblade and receive Totem of Fiery War",
+       "depth": 1,
+       "items": [
+        "Totem of the Freezing War",
+        "Heart of Frost",
+        "Totem of Fiery War"
+       ],
+       "mobs": [
+        "Tenal Redblade"
+       ]
+      },
+      {
+       "text": "Kill Lord Nagafen or Ragefire in Nagafen's Lair, Nortlav the Scalekeeper in The Hole or Talendor in Skyfire Mountains and loot Red Dragon Scales",
+       "depth": 1,
+       "items": [
+        "Red Dragon Scales"
+       ],
+       "mobs": [
+        "Lord Nagafen",
+        "Zordakalicus Ragefire",
+        "Nortlav the Scalekeeper",
+        "Talendor"
+       ]
+      },
+      {
+       "text": "Kill Severilous in Emerald Jungle or Hoshkar in Veeshan's Peak and loot Green Dragon Scales",
+       "depth": 1,
+       "items": [
+        "Green Dragon Scales"
+       ],
+       "mobs": [
+        "Severilous",
+        "Hoshkar"
+       ]
+      },
+      {
+       "text": "Give Totem of Fiery War, Red Dragon Scales, and Green Dragon Scales to Tenal Redblade and receive Mark of the Sword",
+       "depth": 1,
+       "items": [
+        "Totem of Fiery War",
+        "Red Dragon Scales",
+        "Green Dragon Scales",
+        "Mark of the Sword"
+       ],
+       "mobs": [
+        "Tenal Redblade"
+       ]
+      },
+      {
+       "text": "Kill Maestro in Plane of Hate and loot Hand of the Maestro",
+       "depth": 1,
+       "items": [
+        "Hand of the Maestro"
+       ],
+       "mobs": [
+        "Maestro of Rancor"
+       ]
+      },
+      {
+       "text": "Give Mark of the Sword and Hand of the Maestro to Tenal Redblade and receive Tenal`s note to Kargek",
+       "depth": 1,
+       "items": [
+        "Mark of the Sword",
+        "Hand of the Maestro",
+        "Tenal`s note to Kargek"
+       ],
+       "mobs": [
+        "Tenal Redblade"
+       ]
+      },
+      {
+       "text": "Kill Spiroc Lord in Plane of Air and Loot Spiroc Wingblade",
+       "depth": 1,
+       "items": [
+        "Spiroc Wingblade"
+       ],
+       "mobs": [
+        "The Spiroc Lord"
+       ]
+      },
+      {
+       "text": "Give Tenal`s note to Kargek and Spiroc Wingblade to Kargek Redblade and receive Red Scabbard",
+       "depth": 1,
+       "items": [
+        "Tenal`s note to Kargek",
+        "Spiroc Wingblade",
+        "Red Scabbard"
+       ],
+       "mobs": [
+        "Kargek Redblade"
+       ]
+      },
+      {
+       "text": "Jagged Blade of War/Blades of Strategy and Tactics",
+       "depth": 0,
+       "items": [],
+       "mobs": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "className": "Wizard",
+   "page": "Wizard Epic Quest",
+   "giver": "Solomen",
+   "startZone": "Temple of Solusek Ro",
+   "rewards": [
+    "Staff of Gabstik",
+    "Staff of the Four"
+   ],
+   "rewardIcons": {
+    "Staff of Gabstik": 887,
+    "Staff of the Four": 2870
+   },
+   "sections": [
+    {
+     "title": "Steps",
+     "steps": [
+      {
+       "text": "Talk to Solomen in the Temple of Solusek Ro, receive a note. [OPTIONAL if using Ornate Velium Pendant",
+       "depth": 0,
+       "items": [],
+       "mobs": [
+        "Solomen"
+       ]
+      },
+      {
+       "text": "Hand the note to Camin at the Vasty Deep Inn in Erudin. Hail him, then hand him 1000pp. [OPTIONAL if using Ornate Velium Pendant][NOTE: Doing this part twice is NOT enough faction to get you to indifferent.]",
+       "depth": 1,
+       "items": [],
+       "mobs": [
+        "Camin"
+       ]
+      },
+      {
+       "text": "Buy the potion called Ro's Breath from Dargon in Halas, outside the shaman guild (900-1100pp).",
+       "depth": 0,
+       "items": [
+        "Ro's Breath"
+       ],
+       "mobs": [
+        "Dargon"
+       ]
+      },
+      {
+       "text": "Take the potion to Camin, receive potion back with the charge missing.",
+       "depth": 1,
+       "items": [],
+       "mobs": [
+        "Camin"
+       ]
+      },
+      {
+       "text": "Hand the used potion to Dargon, who turns into Arantir Karondor. Hail him and receive the ring (note more than one wizard can hail Arantir after he has been triggered and each receive a ring).",
+       "depth": 1,
+       "items": [],
+       "mobs": [
+        "Dargon",
+        "Arantir Karondor"
+       ]
+      },
+      {
+       "text": "Hand Challice the ring in the basement of the Paladin Guild in Felwithe, receive another ring back.",
+       "depth": 1,
+       "items": [],
+       "mobs": [
+        "Challice"
+       ]
+      },
+      {
+       "text": "Hand the ring to Dargon/Arantir Karondor. Talk to him of the other wizards and receive Note from Arantir. (Say 'Who is the gnome?' to skip to the end of the conversation)",
+       "depth": 1,
+       "items": [],
+       "mobs": [
+        "Dargon",
+        "Arantir Karondor"
+       ]
+      },
+      {
+       "text": "Talk to Kandin Firepot in Butcherblock. Hand him Note from Arantir, say \"what oil?\" to receive Golem Sprocket.",
+       "depth": 1,
+       "items": [
+        "Note from Arantir",
+        "Golem Sprocket"
+       ],
+       "mobs": [
+        "Kandin Firepot"
+       ]
+      },
+      {
+       "text": "Kill Phinigel Autropos in Kedge Keep. Loot the Blue Crystal Staff.",
+       "depth": 0,
+       "items": [
+        "Blue Crystal Staff"
+       ],
+       "mobs": [
+        "Phinigel Autropos"
+       ]
+      },
+      {
+       "text": "Kill Venril Sathir in Karnors's Castle, loot Gnarled Staff.",
+       "depth": 0,
+       "items": [
+        "Gnarled Staff"
+       ],
+       "mobs": [
+        "Venril Sathir"
+       ]
+      },
+      {
+       "text": "Give the Golem Sprocket to a broken golem in Fear. This spawns an enraged golem. Kill him and loot Green Oil.",
+       "depth": 0,
+       "items": [
+        "Green Oil"
+       ],
+       "mobs": [
+        "a broken golem",
+        "an enraged golem"
+       ]
+      },
+      {
+       "text": "Give the oil to Kandin Firepot. Receive the Staff of Gabstik and Note to Arantir.",
+       "depth": 0,
+       "items": [
+        "Staff of Gabstik",
+        "Note to Arantir"
+       ],
+       "mobs": [
+        "Kandin Firepot"
+       ]
+      },
+      {
+       "text": "Give Note to Arantir to Dargon to spawn Arantir Karondor, then hail him. Give him the Blue Crystal Staff, Gnarled Staff, and Staff of Gabstik. Receive a bag.",
+       "depth": 0,
+       "items": [
+        "Note to Arantir"
+       ],
+       "mobs": [
+        "Dargon",
+        "Arantir Karondor"
+       ]
+      },
+      {
+       "text": "Give the bag to Solomen, receive the Staff of the Four",
+       "depth": 0,
+       "items": [
+        "Staff of the Four"
+       ],
+       "mobs": [
+        "Solomen"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "mobs": {
+  "a black reaver": {
+   "page": "A black reaver",
+   "level": "48-52",
+   "zone": "City of Mist",
+   "location": "20% @ Various",
+   "imageUrl": "https://eqlwiki.com/images/thumb/f/f2/Npc_a_black_reaver.png/240px-Npc_a_black_reaver.png"
+  },
+  "a bloodthirsty ghoul": {
+   "page": "A bloodthirsty ghoul",
+   "level": "38-42",
+   "zone": "Lower Guk",
+   "location": "a frenzied ghoul room - (1072, -1073) and (1070, -1040)",
+   "imageUrl": "https://eqlwiki.com/images/thumb/3/30/Npc_a_bloodthirsty_ghoul.png/240px-Npc_a_bloodthirsty_ghoul.png"
+  },
+  "a bone golem": {
+   "page": "A Bone Golem",
+   "level": "55",
+   "zone": "Lake Rathetear",
+   "location": "close to Kazen"
+  },
+  "a broken golem": {
+   "page": "A broken golem",
+   "level": "20",
+   "zone": "Plane of Fear",
+   "location": "100% @ (-717, -111)",
+   "imageUrl": "https://eqlwiki.com/images/thumb/b/bd/Npc_a_broken_golem.png/240px-Npc_a_broken_golem.png"
+  },
+  "a drolvarg pawbuster": {
+   "page": "A Drolvarg Pawbuster",
+   "level": "51",
+   "zone": "Karnor's Castle",
+   "location": "100% @ (105, -590, 19)",
+   "imageUrl": "https://eqlwiki.com/images/thumb/b/be/Npc_a_drolvarg_pawbuster.png/240px-Npc_a_drolvarg_pawbuster.png"
+  },
+  "a Drolvarg warlord": {
+   "page": "A Drolvarg warlord",
+   "level": "52",
+   "zone": "Karnor's Castle",
+   "location": "25% @ (55, -573)",
+   "imageUrl": "https://eqlwiki.com/images/thumb/a/ac/Npc_a_drolvarg_warlord.png/240px-Npc_a_drolvarg_warlord.png"
+  },
+  "a faerie guard": {
+   "page": "A Faerie Guard (Lesser Faydark)",
+   "level": "24 - 26",
+   "zone": "Lesser Faydark",
+   "location": "(1150, 3610), (1080, 3530), (1070, 3665), (1040, 3620)",
+   "imageUrl": "https://eqlwiki.com/images/thumb/2/20/Npc_a_faerie_guard.png/240px-Npc_a_faerie_guard.png"
+  },
+  "a failed apprentice": {
+   "page": "A failed apprentice",
+   "level": "48",
+   "zone": "Lake Rathetear",
+   "location": "358,-1550"
+  },
+  "a fairy guard": {
+   "page": "A Fairy Guard",
+   "level": "25",
+   "zone": "Lesser Faydark",
+   "location": "100% @ (1094, 3618)"
+  },
+  "a fire sprite": {
+   "page": "A fire sprite",
+   "level": "15",
+   "zone": "Lavastorm Mountains",
+   "location": "100% @ (901, 332)"
+  },
+  "a forsaken revenant": {
+   "page": "A Forsaken Revenant",
+   "level": "51",
+   "zone": "Plane of Hate",
+   "location": "Various static and roaming spawns inside buildings",
+   "imageUrl": "https://eqlwiki.com/images/thumb/6/66/Npc_a_forsaken_revenant.png/240px-Npc_a_forsaken_revenant.png"
+  },
+  "a ghoul scribe": {
+   "page": "A ghoul scribe",
+   "level": "35",
+   "zone": "Lower Guk",
+   "location": "14% @ (538, -711)",
+   "imageUrl": "https://eqlwiki.com/images/thumb/a/aa/Npc_a_ghoul_scribe.png/240px-Npc_a_ghoul_scribe.png"
+  },
+  "a goblin magician": {
+   "page": "A Goblin Magician",
+   "level": "17-19",
+   "zone": "Najena",
+   "location": "15% @ (423, 27), 15% @ (425, 44), 15% @ (192, -75), 15% @ (441, 32)",
+   "imageUrl": "https://eqlwiki.com/images/thumb/d/d4/Npc_a_goblin_magician.png/240px-Npc_a_goblin_magician.png"
+  },
+  "a goblin wizard": {
+   "page": "A goblin wizard (Permafrost)",
+   "level": "24-25",
+   "zone": "Permafrost",
+   "location": "?%@(230,-480), (350,350), and various others",
+   "imageUrl": "https://eqlwiki.com/images/thumb/f/ff/Npc_a_goblin_wizard_p.png/240px-Npc_a_goblin_wizard_p.png"
+  },
+  "a gorgalask": {
+   "page": "A gorgalask",
+   "level": "56",
+   "zone": "Plane of Sky",
+   "location": "100% @ (838, 738)"
+  },
+  "a gypsy dancer": {
+   "page": "A gypsy dancer",
+   "level": "25",
+   "zone": "Mistmoore Castle",
+   "location": "(-160, 23)"
+  },
+  "a human skeleton": {
+   "page": "A human skeleton",
+   "level": "39-40",
+   "zone": "Trakanon's Teeth, Karnor's Castle, City of Mist, Frontier Mountains",
+   "location": "100% @ (275, -3802)",
+   "imageUrl": "https://eqlwiki.com/images/thumb/2/2d/Npc_a_human_skeleton.png/240px-Npc_a_human_skeleton.png"
+  },
+  "a lesser spirit": {
+   "page": "A lesser spirit",
+   "level": "1",
+   "zone": "Various",
+   "location": "Various"
+  },
+  "a magician": {
+   "page": "A Magician",
+   "level": "17 (Entrance), 24 (Interior), 29 (Najena's disciples)",
+   "zone": "Najena",
+   "location": "At the gate to the interior of Najena, as well as in many of the rooms beyond.",
+   "imageUrl": "https://eqlwiki.com/images/thumb/c/c2/Npc_a_magician.png/240px-Npc_a_magician.png"
+  },
+  "a mimic": {
+   "page": "A mimic",
+   "level": "43-47",
+   "zone": "The Hole",
+   "location": "-20, 265",
+   "imageUrl": "https://eqlwiki.com/images/thumb/7/70/Npc_a_mimic.png/240px-Npc_a_mimic.png"
+  },
+  "a mountain giant patriarch": {
+   "page": "A mountain giant patriarch",
+   "level": "44",
+   "zone": "Dreadlands",
+   "location": "20% @ (-506, 2001)? 20% @ (-2144, -114)",
+   "imageUrl": "https://eqlwiki.com/images/thumb/8/89/Npc_a_mountain_giant_patriarch.png/240px-Npc_a_mountain_giant_patriarch.png"
+  },
+  "a plasmatic priest": {
+   "page": "A Plasmatic Priest",
+   "level": "55",
+   "zone": "Temple of Solusek Ro",
+   "location": "(330, 40)"
+  },
+  "a presence": {
+   "page": "A presence",
+   "level": "50",
+   "zone": "Plane of Sky",
+   "location": "100% @ (286, 1043)"
+  },
+  "a ratman guard": {
+   "page": "A ratman guard",
+   "level": "55",
+   "zone": "The Hole",
+   "location": "#13 on the map; wanders near (372, -88, -213)"
+  },
+  "a sarnak imitator": {
+   "page": "A sarnak imitator",
+   "level": "55",
+   "zone": "Burning Woods",
+   "location": "100% @ (-1216, -3947); Possible 72 hour respawn time"
+  },
+  "a seeker": {
+   "page": "A Seeker",
+   "level": "34-36",
+   "zone": "Temple of Solusek Ro",
+   "location": "(326,38,29), level 2",
+   "imageUrl": "https://eqlwiki.com/images/thumb/4/4e/Npc_a_seeker.png/240px-Npc_a_seeker.png"
+  },
+  "a sleeping ogre": {
+   "page": "A Sleeping Ogre",
+   "level": "30",
+   "zone": "Mines of Nurga",
+   "location": "(-1498, -68, -188), also found at (-1380, 245)",
+   "imageUrl": "https://eqlwiki.com/images/thumb/8/80/Npc_a_sleeping_ogre.png/240px-Npc_a_sleeping_ogre.png"
+  },
+  "a spirit of flame": {
+   "page": "A Spirit of Flame",
+   "level": "40",
+   "zone": "Lake Rathetear",
+   "location": "(3614, 0)"
+  },
+  "a tentacle terror": {
+   "page": "A tentacle terror (Unrest)",
+   "level": "30",
+   "zone": "The Estate of Unrest",
+   "location": "25% @ (496, 119)"
+  },
+  "a tortured soul": {
+   "page": "A tortured soul",
+   "level": "55",
+   "zone": "Lake Rathetear"
+  },
+  "a wandering spirit": {
+   "page": "A wandering spirit",
+   "level": "25",
+   "zone": "Western Plains of Karana",
+   "location": "100% @ (-500, -5300)",
+   "imageUrl": "https://eqlwiki.com/images/thumb/2/27/Npc_a_wandering_spirit.png/240px-Npc_a_wandering_spirit.png"
+  },
+  "Akksstaff": {
+   "page": "Akksstaff",
+   "level": "30 ~ 32",
+   "zone": "Najena",
+   "location": "(372, -73)",
+   "imageUrl": "https://eqlwiki.com/images/thumb/a/a3/Npc_akksstaff.png/240px-Npc_akksstaff.png"
+  },
+  "Alrik Farsight": {
+   "page": "Alrik Farsight",
+   "level": "50",
+   "zone": "Timorous Deep",
+   "location": "50% @ (-6361, 2831)",
+   "imageUrl": "https://eqlwiki.com/images/thumb/3/3a/Npc_alrik_farsight.png/240px-Npc_alrik_farsight.png"
+  },
+  "Althele": {
+   "page": "Althele",
+   "level": "60",
+   "zone": "Eastern Plains of Karana",
+   "location": "100% @ (-3658, -1593)",
+   "imageUrl": "https://eqlwiki.com/images/6/66/Npc_althele.png"
+  },
+  "Amygdalan warrior": {
+   "page": "Amygdalan Warrior",
+   "level": "52",
+   "zone": "Plane of Fear",
+   "imageUrl": "https://eqlwiki.com/images/thumb/7/7e/Npc_amygdalan_warrior.png/240px-Npc_amygdalan_warrior.png"
+  },
+  "an alligator": {
+   "page": "An alligator",
+   "level": "20-33",
+   "zone": "Cazic Thule",
+   "location": "Various",
+   "imageUrl": "https://eqlwiki.com/images/thumb/a/a2/Npc_an_alligator.png/240px-Npc_an_alligator.png"
+  },
+  "an ashenbone drake": {
+   "page": "An Ashenbone Drake",
+   "level": "51",
+   "zone": "Plane of Hate",
+   "location": "34% @ (-1, -263), (40, -55), (-374, 117)",
+   "imageUrl": "https://eqlwiki.com/images/thumb/3/37/Npc_an_ashenbone_drake.png/240px-Npc_an_ashenbone_drake.png"
+  },
+  "an azarack": {
+   "page": "An azarack",
+   "level": "53",
+   "zone": "Plane of Sky",
+   "location": "Various",
+   "imageUrl": "https://eqlwiki.com/images/thumb/0/0f/Npc_an_azarack.png/240px-Npc_an_azarack.png"
+  },
+  "an enraged golem": {
+   "page": "An enraged golem",
+   "level": "65",
+   "zone": "Plane of Fear",
+   "imageUrl": "https://eqlwiki.com/images/thumb/5/5e/Npc_an_enraged_golem.png/240px-Npc_an_enraged_golem.png"
+  },
+  "an essence tamer": {
+   "page": "An Essence Tamer",
+   "level": "56",
+   "zone": "Plane of Sky",
+   "imageUrl": "https://eqlwiki.com/images/thumb/8/85/Npc_an_essence_tamer.png/240px-Npc_an_essence_tamer.png"
+  },
+  "an iksar betrayer": {
+   "page": "An iksar betrayer",
+   "level": "52-53",
+   "zone": "Chardok",
+   "location": "approximately (-325, -25, -75)",
+   "imageUrl": "https://eqlwiki.com/images/thumb/8/84/Npc_an_iksar_betrayer.png/240px-Npc_an_iksar_betrayer.png"
+  },
+  "An Undead Bard": {
+   "page": "An Undead Bard",
+   "level": "57",
+   "zone": "Old Sebilis",
+   "location": "(-2080, -700)"
+  },
+  "Andad Filla": {
+   "page": "Andad Filla",
+   "level": "51",
+   "zone": "Southern Desert of Ro",
+   "location": "50% @ (-3045, 1211)",
+   "imageUrl": "https://eqlwiki.com/images/thumb/5/5e/Npc_andad_filla.png/240px-Npc_andad_filla.png"
+  },
+  "Anson McBale": {
+   "page": "Anson McBale",
+   "level": "61",
+   "zone": "Highpass Hold",
+   "location": "(5, 325)"
+  },
+  "Arantir Karondor": {
+   "page": "Arantir Karondor",
+   "level": "60",
+   "zone": "Halas",
+   "location": "@ (354, 356)"
+  },
+  "Astral Projection": {
+   "page": "Astral Projection (LOIO)",
+   "level": "50",
+   "zone": "Lake of Ill Omen",
+   "location": "100% @ (-806, -542)",
+   "imageUrl": "https://eqlwiki.com/images/thumb/6/65/Npc_astral_projection_loio.png/240px-Npc_astral_projection_loio.png"
+  },
+  "Avatar of Water": {
+   "page": "Avatar of Water",
+   "level": "60",
+   "zone": "Timorous Deep",
+   "location": "(-11770, -2115)",
+   "imageUrl": "https://eqlwiki.com/images/thumb/8/8d/AoWater.jpg/240px-AoWater.jpg"
+  },
+  "Baenar Swiftsong": {
+   "page": "Baenar Swiftsong",
+   "level": "50",
+   "zone": "South Karana",
+   "location": "100% @ (-13, 94)"
+  },
+  "Baldric Slezaf": {
+   "page": "Baldric Slezaf",
+   "level": "55",
+   "zone": "Dreadlands",
+   "location": "100% @ (779, 9657)",
+   "imageUrl": "https://eqlwiki.com/images/thumb/3/36/Npc_baldric_slezaf.jpg/240px-Npc_baldric_slezaf.jpg"
+  },
+  "Black Dire": {
+   "page": "Black Dire",
+   "level": "45",
+   "zone": "Mistmoore Castle",
+   "location": "(+90, -166, -222)"
+  },
+  "Blackwing": {
+   "page": "Blackwing",
+   "level": "35",
+   "zone": "Rathe Mountains",
+   "location": "(1412, 1993, 1)",
+   "imageUrl": "https://eqlwiki.com/images/thumb/c/ce/Blackwing.png/240px-Blackwing.png"
+  },
+  "blazing elemental": {
+   "page": "Blazing Elemental",
+   "level": "25",
+   "zone": "Solusek's Eye",
+   "location": "25% @ (-48, -754), 25% @ (-31, -756), 25% @ (-51, -762)",
+   "imageUrl": "https://eqlwiki.com/images/thumb/a/ac/Npc_blazing_elemental.png/240px-Npc_blazing_elemental.png"
+  },
+  "Bondl Felligan": {
+   "page": "Bondl Felligan",
+   "level": "45",
+   "zone": "North Freeport",
+   "location": "(475, 580)"
+  },
+  "Bozlum Blossom": {
+   "page": "Bozlum Blossom",
+   "level": "60",
+   "zone": "Oggok",
+   "location": "(540, 1166)"
+  },
+  "Brokk Boxtripper": {
+   "page": "Brokk Boxtripper",
+   "level": "40",
+   "zone": "Oggok",
+   "location": "(220, 378)"
+  },
+  "Brother Balatin": {
+   "page": "Brother Balatin",
+   "level": "28",
+   "zone": "Dreadlands",
+   "location": "10% @ (973, 9055)"
+  },
+  "Brother Qwinn": {
+   "page": "Brother Qwinn",
+   "level": "61",
+   "zone": "Southern Karana",
+   "location": "-4833, 3176",
+   "imageUrl": "https://eqlwiki.com/images/thumb/4/46/Npc_brother_qwinn.png/240px-Npc_brother_qwinn.png"
+  },
+  "Brother Zephyl": {
+   "page": "Brother Zephyl",
+   "level": "61",
+   "zone": "Rathe Mountains",
+   "location": "Numerous points all over hill giant hill and the ruins at it's base.",
+   "imageUrl": "https://eqlwiki.com/images/thumb/f/f9/Npc_brother_zephyl.jpg/240px-Npc_brother_zephyl.jpg"
+  },
+  "Camin": {
+   "page": "Camin",
+   "level": "50",
+   "zone": "Erudin",
+   "location": "100% @ (-1166, -13)"
+  },
+  "Captain Rottgrime": {
+   "page": "Captain Rottgrime",
+   "level": "50",
+   "zone": "Karnor's Castle",
+   "location": "(164, -43, 34)",
+   "imageUrl": "https://eqlwiki.com/images/thumb/b/b5/Npc_captain_rottgrime.png/240px-Npc_captain_rottgrime.png"
+  },
+  "Caradon": {
+   "page": "Caradon",
+   "level": "55",
+   "zone": "The Hole",
+   "location": "3 Days @ (420, -190)"
+  },
+  "Cazel": {
+   "page": "Cazel",
+   "level": "51",
+   "zone": "Oasis of Marr",
+   "location": "50% @ (1553, 782), 50% @ (-236, -667)"
+  },
+  "Cazic Thule": {
+   "page": "Cazic-Thule (God)",
+   "level": "70",
+   "zone": "Plane of Fear",
+   "location": "Top of the Temple",
+   "imageUrl": "https://eqlwiki.com/images/thumb/f/f7/Npc_cazic_thule.png/240px-Npc_cazic_thule.png"
+  },
+  "Challice": {
+   "page": "Challice",
+   "level": "30",
+   "zone": "Northern Felwithe",
+   "location": "100% @ (-14, -262)"
+  },
+  "Chrislin Baker": {
+   "page": "Chrislin Baker",
+   "level": "45",
+   "zone": "Western Plains of Karana",
+   "location": "(1048, -1989)",
+   "imageUrl": "https://eqlwiki.com/images/thumb/c/ce/Npc_chrislin_baker.png/240px-Npc_chrislin_baker.png"
+  },
+  "Clockwork VIIX": {
+   "page": "Clockwork VIIX",
+   "level": "55",
+   "zone": "Ak'Anon",
+   "location": "100% @ (2027, -517)",
+   "imageUrl": "https://eqlwiki.com/images/thumb/3/3a/Npc_clockwork_viix.png/240px-Npc_clockwork_viix.png"
+  },
+  "Coercer Q`ioul": {
+   "page": "Coercer Q`ioul",
+   "level": "58",
+   "zone": "Kithicor Forest",
+   "location": "100% @ (830, 2306), (793, 2290)"
+  },
+  "corrupted barracuda": {
+   "page": "Corrupted barracuda",
+   "level": "43-46",
+   "zone": "Lake of Ill Omen",
+   "location": "(-824, 143), (-900, -830), (-1351, -761)"
+  },
+  "corrupted brownie": {
+   "page": "Corrupted brownie",
+   "level": "51",
+   "zone": "Lesser Faydark",
+   "location": "(1220 , 600), (1650, 450), (0, 0)"
+  },
+  "corrupted gorilla": {
+   "page": "Corrupted gorilla",
+   "level": "47",
+   "zone": "Emerald Jungle",
+   "location": "Northern Plateau"
+  },
+  "corrupted hill giant": {
+   "page": "Corrupted hill giant",
+   "level": "40",
+   "zone": "Rathe Mountains",
+   "imageUrl": "https://eqlwiki.com/images/thumb/7/74/Npc_corrupted_hill_giant.png/240px-Npc_corrupted_hill_giant.png"
+  },
+  "corrupted seafury cyclops": {
+   "page": "Corrupted seafury cyclops",
+   "level": "52",
+   "zone": "Ocean of Tears",
+   "location": "(1183, -5978)"
+  },
+  "corrupted seahorse": {
+   "page": "Corrupted Seahorse",
+   "level": "53",
+   "zone": "Kedge Keep"
+  },
+  "corrupted shaman": {
+   "page": "Corrupted shaman",
+   "level": "40",
+   "zone": "Lake Rathetear",
+   "location": "+2800, +160",
+   "imageUrl": "https://eqlwiki.com/images/thumb/7/7a/Npc_corrupted_shaman.png/240px-Npc_corrupted_shaman.png"
+  },
+  "corrupted wooly mammoth": {
+   "page": "Corrupted wooly mammoth",
+   "level": "30",
+   "zone": "Everfrost Peaks",
+   "location": "Special"
+  },
+  "Dargon": {
+   "page": "Dargon",
+   "level": "50",
+   "zone": "Halas",
+   "location": "@ (354, 356)",
+   "imageUrl": "https://eqlwiki.com/images/thumb/1/1c/Npc_dargon.png/240px-Npc_dargon.png"
+  },
+  "Dark Elf Corruptor": {
+   "page": "Dark Elf Corruptor",
+   "level": "45",
+   "zone": "East Karana",
+   "location": "(-775, -1400)"
+  },
+  "Dark Elf Reaver": {
+   "page": "Dark Elf Reaver",
+   "level": "45",
+   "zone": "Eastern Karana",
+   "location": "-775,-1400"
+  },
+  "Deep": {
+   "page": "Deep",
+   "level": "57 ~ 58",
+   "zone": "Lake Rathetear, Lake of Ill Omen",
+   "location": "(-807, -542)",
+   "imageUrl": "https://eqlwiki.com/images/thumb/7/79/Npc_deep.png/240px-Npc_deep.png"
+  },
+  "Denken Strongpick": {
+   "page": "Denken Strongpick",
+   "level": "55",
+   "zone": "Ocean of Tears",
+   "location": "100% @ (1589, 4035)",
+   "imageUrl": "https://eqlwiki.com/images/thumb/8/83/Npc_denken_strongpick.png/240px-Npc_denken_strongpick.png"
+  },
+  "Dolgin Codslayer": {
+   "page": "Dolgin Codslayer",
+   "level": "30",
+   "zone": "Timorous Deep",
+   "location": "(-11840, -1855)"
+  },
+  "Dread": {
+   "page": "Dread",
+   "level": "55",
+   "zone": "Plane of Fear",
+   "location": "(-635, -1201)",
+   "imageUrl": "https://eqlwiki.com/images/4/4d/Npc_dread.png"
+  },
+  "Drendico Metalbones": {
+   "page": "Drendico Metalbones",
+   "level": "56",
+   "zone": "Timorous Deep",
+   "location": "100% @ (6476, 3838)",
+   "imageUrl": "https://eqlwiki.com/images/thumb/0/0a/Npc_drendico_metalbones.PNG/240px-Npc_drendico_metalbones.PNG"
+  },
+  "Duriek Bloodpool": {
+   "page": "Duriek Bloodpool",
+   "level": "55",
+   "zone": "Paineel",
+   "location": "50% @ (905, -100)"
+  },
+  "Eejag": {
+   "page": "Eejag",
+   "level": "55",
+   "zone": "Lavastorm Mountains",
+   "location": "1073, 273.9, -132.8",
+   "imageUrl": "https://eqlwiki.com/images/thumb/3/3b/Npc_eejag.png/240px-Npc_eejag.png"
+  },
+  "Eldreth": {
+   "page": "Eldreth",
+   "level": "49",
+   "zone": "Lake Rathetear",
+   "location": "50% @ (2623, -551)",
+   "imageUrl": "https://eqlwiki.com/images/thumb/9/91/Npc_eldreth.png/240px-Npc_eldreth.png"
+  },
+  "Eldrig the Old": {
+   "page": "Eldrig the Old",
+   "level": "51",
+   "zone": "Skyfire Mountains",
+   "location": "See Discussion",
+   "imageUrl": "https://eqlwiki.com/images/thumb/d/d3/Npc_eldrig_the_old.png/240px-Npc_eldrig_the_old.png"
+  },
+  "Elia the Pure": {
+   "page": "Elia the Pure",
+   "level": "55",
+   "zone": "Northern Felwithe",
+   "location": "(247, -713)",
+   "imageUrl": "https://eqlwiki.com/images/thumb/f/ff/Npc_elia_the_pure.png/240px-Npc_elia_the_pure.png"
+  },
+  "Ella Foodcrafter": {
+   "page": "Ella Foodcrafter",
+   "level": "50",
+   "zone": "Misty Thicket",
+   "location": "(-886, -1912)",
+   "imageUrl": "https://eqlwiki.com/images/thumb/d/dc/Npc_ella_foodcrafter.png/240px-Npc_ella_foodcrafter.png"
+  },
+  "Emkel Kabae": {
+   "page": "Emkel Kabae",
+   "level": "55",
+   "zone": "Lake Rathetear",
+   "location": "~(250, -1500)"
+  },
+  "enraged dread wolf": {
+   "page": "Enraged dread wolf",
+   "level": "40",
+   "zone": "Kithicor Forest",
+   "location": "Everywhere",
+   "imageUrl": "https://eqlwiki.com/images/thumb/1/1d/Npc_enraged_dread_wolf.png/240px-Npc_enraged_dread_wolf.png"
+  },
+  "enraged spectral librarian": {
+   "page": "Enraged spectral librarian",
+   "level": "35",
+   "zone": "Kaesora",
+   "location": "Spawns during Enchanter Epic"
+  },
+  "Faelin Bloodbriar": {
+   "page": "Faelin Bloodbriar",
+   "level": "55",
+   "zone": "Greater Faydark",
+   "location": "(1515, 555)"
+  },
+  "Fajio Knejo": {
+   "page": "Fajio Knejo",
+   "level": "55",
+   "zone": "Misty Thicket",
+   "location": "100% @ (-130, -54)",
+   "imageUrl": "https://eqlwiki.com/images/thumb/0/03/Npc_fajio_knejo.png/240px-Npc_fajio_knejo.png"
+  },
+  "famished ravener": {
+   "page": "Famished ravener",
+   "level": "36",
+   "zone": "Kaesora",
+   "location": "100% @ (-224, 281)"
+  },
+  "Farios Elianos": {
+   "page": "Farios Elianos",
+   "level": "50",
+   "zone": "South Felwithe",
+   "location": "100% @ (375, -846)",
+   "imageUrl": "https://eqlwiki.com/images/thumb/d/d3/Npc_farios_elianos.png/240px-Npc_farios_elianos.png"
+  },
+  "Faydedar": {
+   "page": "Faydedar",
+   "level": "55",
+   "zone": "Lake of Ill Omen",
+   "location": "(-329, 185, -157)",
+   "imageUrl": "https://eqlwiki.com/images/thumb/1/18/Npc_faydedar.jpg/240px-Npc_faydedar.jpg"
+  },
+  "Felia Goldenwing": {
+   "page": "Felia Goldenwing",
+   "level": "45",
+   "zone": "Skyfire Mountains",
+   "location": "3% @ (-3604, 957), (-2380, 145)"
+  },
+  "Foloal Stormforest": {
+   "page": "Foloal Stormforest",
+   "level": "50",
+   "zone": "Tomar's Terrorfields",
+   "location": "(277, 5768)",
+   "imageUrl": "https://eqlwiki.com/images/thumb/c/ce/Npc_foloal_stormforest.png/240px-Npc_foloal_stormforest.png"
+  },
+  "Forpar Fizfla": {
+   "page": "Forpar Fizfla",
+   "level": "51",
+   "zone": "Steamfont Mountains",
+   "location": "(133, -606)",
+   "imageUrl": "https://eqlwiki.com/images/thumb/d/d8/Npc_forpar_fizfla.png/240px-Npc_forpar_fizfla.png"
+  },
+  "Founy Jestands": {
+   "page": "Founy Jestands",
+   "level": "45",
+   "zone": "North Kaladim",
+   "location": "(532, 317)"
+  },
+  "Fright": {
+   "page": "Fright",
+   "level": "55",
+   "zone": "Plane of Fear",
+   "location": "(-636, -358)",
+   "imageUrl": "https://eqlwiki.com/images/thumb/d/dd/Npc_fright.png/240px-Npc_fright.png"
+  },
+  "General V`ghera": {
+   "page": "General V`ghera",
+   "level": "65",
+   "zone": "Kithicor Forest",
+   "location": "(700, 2250)"
+  },
+  "Gerot Kastane": {
+   "page": "Gerot Kastane",
+   "level": "50",
+   "zone": "Paineel",
+   "location": "50% @ (798, 670)"
+  },
+  "Ghost of Glohnor": {
+   "page": "Ghost of Glohnor",
+   "level": "49-50",
+   "zone": "The Hole",
+   "location": "Various"
+  },
+  "Giz X`Tin": {
+   "page": "Giz X`Tin",
+   "level": "50",
+   "zone": "Kithicor Forest",
+   "location": "(1199, 1340)"
+  },
+  "Gkzzallk": {
+   "page": "Gkzzallk",
+   "level": "55",
+   "zone": "Plane of Sky",
+   "location": "Island 3 building (spawned)"
+  },
+  "Glaron the Wicked": {
+   "page": "Glaron the Wicked",
+   "level": "32",
+   "zone": "Rathe Mountains",
+   "location": "100% @ (2870, -1905)"
+  },
+  "Gorenaire": {
+   "page": "Gorenaire",
+   "level": "60",
+   "zone": "Skyfire Mountains",
+   "location": "Raid (Voidling at Veeshan's Peak entrance)",
+   "imageUrl": "https://eqlwiki.com/images/thumb/5/5b/Npc_gorenaire.png/240px-Npc_gorenaire.png"
+  },
+  "gorged ravener": {
+   "page": "Gorged ravener",
+   "level": "32",
+   "zone": "Kaesora",
+   "location": "25% @ (181, -647)"
+  },
+  "Grand Herbalist Mak`ha": {
+   "page": "Grand Herbalist Mak`ha",
+   "level": "60",
+   "zone": "Chardok",
+   "location": "20% @ (161, 31)"
+  },
+  "Gwan": {
+   "page": "Gwan",
+   "level": "57",
+   "zone": "Plane of Sky",
+   "location": "Island 1.5"
+  },
+  "Gylton": {
+   "page": "Gylton",
+   "level": "41",
+   "zone": "Burning Woods",
+   "location": "(3475, -2852)",
+   "imageUrl": "https://eqlwiki.com/images/thumb/3/3d/Npc_gylton.png/240px-Npc_gylton.png"
+  },
+  "High Scale Kirn": {
+   "page": "High Scale Kirn",
+   "level": "53",
+   "zone": "The Hole",
+   "location": "(-16, +266, -246)",
+   "imageUrl": "https://eqlwiki.com/images/thumb/3/37/Npc_high_scale_kirn.png/240px-Npc_high_scale_kirn.png"
+  },
+  "Hoshkar": {
+   "page": "Hoshkar",
+   "level": "65",
+   "zone": "Veeshan's Peak",
+   "location": "(1432, -196, 444)"
+  },
+  "hungered ravener": {
+   "page": "Hungered Ravener",
+   "level": "35",
+   "zone": "Kaesora",
+   "location": "25% @ (181, -647)",
+   "imageUrl": "https://eqlwiki.com/images/thumb/a/a1/Npc_hungered_ravener.png/240px-Npc_hungered_ravener.png"
+  },
+  "Iksar broodling": {
+   "page": "Iksar Broodling",
+   "level": "1",
+   "zone": "Plane of Fear",
+   "location": "See description",
+   "imageUrl": "https://eqlwiki.com/images/thumb/b/b5/Npc_iksar_broodling.png/240px-Npc_iksar_broodling.png"
+  },
+  "Impaler Tzilug": {
+   "page": "Impaler Tzilug",
+   "level": "50",
+   "zone": "The Overthere",
+   "location": "50% @ (-27, 1359)",
+   "imageUrl": "https://eqlwiki.com/images/thumb/f/f7/Npc_impaler_tzilug.png/240px-Npc_impaler_tzilug.png"
+  },
+  "Innoruuk": {
+   "page": "Innoruuk (God)",
+   "level": "60",
+   "zone": "Plane of Hate",
+   "location": "230, 10, 150",
+   "imageUrl": "https://eqlwiki.com/images/thumb/1/10/Npc_innoruuk.png/240px-Npc_innoruuk.png"
+  },
+  "Irak Altil": {
+   "page": "Irak Altil",
+   "level": "51",
+   "zone": "Plane of Fear",
+   "location": "Wanders between the hourglass (366,-188) and the fallen bell (423, -746)",
+   "imageUrl": "https://eqlwiki.com/images/thumb/b/bc/Npc_irak_altil.png/240px-Npc_irak_altil.png"
+  },
+  "Ixiblat Fer": {
+   "page": "Ixiblat Fer",
+   "level": "62",
+   "zone": "Burning Woods",
+   "location": "(-1800, 1940)",
+   "imageUrl": "https://eqlwiki.com/images/thumb/d/dc/Npc_ixiblat_fer_2.png/240px-Npc_ixiblat_fer_2.png"
+  },
+  "Jaeil the Insane": {
+   "page": "Jaeil the Insane",
+   "level": "55",
+   "zone": "The Hole",
+   "location": "(238, 873)",
+   "imageUrl": "https://eqlwiki.com/images/thumb/c/ce/Jaeil_the_insane.png/240px-Jaeil_the_insane.png"
+  },
+  "Jaeil the Wretched": {
+   "page": "Jaeil the Wretched",
+   "level": "55",
+   "zone": "The Hole",
+   "location": "50% @ (238, 873)",
+   "imageUrl": "https://eqlwiki.com/images/thumb/5/58/Npc_jaeil_the_wretched.png/240px-Npc_jaeil_the_wretched.png"
+  },
+  "Jahsohn Ak`sot": {
+   "page": "Jahsohn Ak`sot",
+   "level": "29",
+   "zone": "West Commonlands",
+   "location": "100% @ (1067, 3216) and wanders in front of Kithicor Forest Zone line",
+   "imageUrl": "https://eqlwiki.com/images/thumb/0/02/Npc_jahsohn_aksot.png/240px-Npc_jahsohn_aksot.png"
+  },
+  "Jennus Lyklobar": {
+   "page": "Jennus Lyklobar",
+   "level": "61",
+   "zone": "Skyfire Mountains",
+   "location": "Roamer (see below)",
+   "imageUrl": "https://eqlwiki.com/images/thumb/b/bb/Npc_jennus_lyklobar.png/240px-Npc_jennus_lyklobar.png"
+  },
+  "Jhassad Oceanson": {
+   "page": "Jhassad Oceanson",
+   "level": "50",
+   "zone": "Timorous Deep",
+   "location": "(-11903, -1768)"
+  },
+  "Jinalis Andir": {
+   "page": "Jinalis Andir",
+   "level": "61",
+   "zone": "Dagnor's Cauldron",
+   "location": "50% @ (-444, -1999)",
+   "imageUrl": "https://eqlwiki.com/images/thumb/5/5d/Npc_jinalis_andir.png/240px-Npc_jinalis_andir.png"
+  },
+  "Joren Nobleheart": {
+   "page": "Joren Nobleheart",
+   "level": "60",
+   "zone": "Southern Felwithe",
+   "location": "(736, -658)"
+  },
+  "Joshua": {
+   "page": "Joshua",
+   "level": "5",
+   "zone": "West Freeport",
+   "location": "50% @ (-246, -706)"
+  },
+  "Jzil GSix": {
+   "page": "Jzil GSix",
+   "level": "55",
+   "zone": "Plane of Sky"
+  },
+  "Kaiaren (Mad)": {
+   "page": "Kaiaren",
+   "level": "52",
+   "zone": "Trakanon's Teeth",
+   "location": "100% @ (305, 2470)(-1632, -2832)",
+   "imageUrl": "https://eqlwiki.com/images/thumb/4/4d/Npc_kaiaren.png/240px-Npc_kaiaren.png"
+  },
+  "Kandin Firepot": {
+   "page": "Kandin Firepot",
+   "level": "54",
+   "zone": "Butcherblock Mountains",
+   "location": "100% @ (-1496, 2840)"
+  },
+  "Karg IceBear": {
+   "page": "Karg IceBear",
+   "level": "35",
+   "zone": "Everfrost Peaks",
+   "location": "He spawns on a hill just west of the gates to Permafrost (approximate /loc 1615, -5744). His pathing has him roaming in 3 distinct loops before returning to his spawn location outside Permafrost. See the Polar Bear Cloak Quest walkthrough for a description of his route."
+  },
+  "Kargek Redblade": {
+   "page": "Kargek Redblade",
+   "level": "50",
+   "zone": "East Freeport",
+   "location": "100% @ (-239, -567)",
+   "imageUrl": "https://eqlwiki.com/images/thumb/8/8b/Npc_kargek_redblade.png/240px-Npc_kargek_redblade.png"
+  },
+  "Kazen Fecae": {
+   "page": "Kazen Fecae",
+   "level": "59",
+   "zone": "Lake Rathetear",
+   "location": "100% @ (342, -1589)"
+  },
+  "Keeper of Souls": {
+   "page": "Keeper of Souls",
+   "level": "60",
+   "zone": "Plane of Sky",
+   "location": "4th Island",
+   "imageUrl": "https://eqlwiki.com/images/thumb/e/e9/Keeper_of_souls.png/240px-Keeper_of_souls.png"
+  },
+  "Keeper of the Tombs": {
+   "page": "Keeper of the Tombs",
+   "level": "55",
+   "zone": "The Hole",
+   "location": "100% @ (807, 569)",
+   "imageUrl": "https://eqlwiki.com/images/thumb/9/98/Npc_keeper_of_the_tombs.png/240px-Npc_keeper_of_the_tombs.png"
+  },
+  "Kelkim Menkia": {
+   "page": "Kelkim Menkia",
+   "level": "51",
+   "zone": "Southern Karana",
+   "location": "100% @ (-246, -3671)",
+   "imageUrl": "https://eqlwiki.com/images/thumb/b/b4/Npc_kelkim_menkia.png/240px-Npc_kelkim_menkia.png"
+  },
+  "Kihun Solstin": {
+   "page": "Kihun Solstin",
+   "level": "61",
+   "zone": "Plane of Sky",
+   "location": "Entrance of quest room",
+   "imageUrl": "https://eqlwiki.com/images/thumb/8/87/Npc_kihun_solstin.png/240px-Npc_kihun_solstin.png"
+  },
+  "Kinlo Strongarm": {
+   "page": "Kinlo Strongarm",
+   "level": "50",
+   "zone": "North Kaladim",
+   "location": "(347, -178)",
+   "imageUrl": "https://eqlwiki.com/images/thumb/f/f1/Npc_kinlo_strongarm.png/240px-Npc_kinlo_strongarm.png"
+  },
+  "Kirak Vil": {
+   "page": "Kirak Vil",
+   "level": "56",
+   "zone": "Nektulos Forest",
+   "location": "(2045, -791), (1658, -724)",
+   "imageUrl": "https://eqlwiki.com/images/thumb/2/20/Npc_kirak_vil.png/240px-Npc_kirak_vil.png"
+  },
+  "Knarthenne Skurl": {
+   "page": "Knarthenne Skurl",
+   "level": "50",
+   "zone": "Toxxulia Forest",
+   "location": "50% @ (-5, 1148)"
+  },
+  "kobold champion": {
+   "page": "Kobold champion",
+   "level": "39",
+   "zone": "Nagafen's Lair",
+   "location": "25% @ (-652, -345)",
+   "imageUrl": "https://eqlwiki.com/images/thumb/e/e6/NPC_Kobold_Champ.jpg/240px-NPC_Kobold_Champ.jpg"
+  },
+  "Konia Swiftfoot": {
+   "page": "Konia Swiftfoot",
+   "level": "40",
+   "zone": "Western Plains of Karana",
+   "location": "100% @ (-526, -2439)",
+   "imageUrl": "https://eqlwiki.com/images/thumb/6/64/Npc_konia_swiftfoot.png/240px-Npc_konia_swiftfoot.png"
+  },
+  "Kurron Ni": {
+   "page": "Kurron Ni",
+   "level": "54",
+   "zone": "The Overthere",
+   "location": "(3248, 2207)"
+  },
+  "Kyrenna": {
+   "page": "Kyrenna",
+   "level": "55",
+   "zone": "The Hole",
+   "location": "420, -190 (triggered spawn next to Caradon)"
+  },
+  "Lady Vox": {
+   "page": "Lady Vox",
+   "level": "55",
+   "zone": "Permafrost",
+   "location": "(857, -262)",
+   "imageUrl": "https://eqlwiki.com/images/thumb/b/b3/Npc_lady_vox.png/240px-Npc_lady_vox.png"
+  },
+  "lava elemental": {
+   "page": "Lava elemental",
+   "level": "35",
+   "zone": "Solusek's Eye",
+   "location": "(-136, -968)",
+   "imageUrl": "https://eqlwiki.com/images/thumb/8/8b/Npc_lava_elemental.png/240px-Npc_lava_elemental.png"
+  },
+  "Lheao": {
+   "page": "Lheao",
+   "level": "50",
+   "zone": "Timorous Deep",
+   "location": "100% @ (-11630, -2210)",
+   "imageUrl": "https://eqlwiki.com/images/thumb/d/d0/Npc_lheao.png/240px-Npc_lheao.png"
+  },
+  "Lhranc": {
+   "page": "Lhranc",
+   "level": "70 *triggered form/60",
+   "zone": "City of Mist",
+   "location": "100% @ (0, 85)"
+  },
+  "Lord Bergurgle": {
+   "page": "Lord Bergurgle",
+   "level": "40",
+   "zone": "Lake Rathetear",
+   "location": "20% @ (2777, 159)"
+  },
+  "Lord Ghiosk": {
+   "page": "Lord Ghiosk",
+   "level": "53",
+   "zone": "City of Mist"
+  },
+  "Lord Gimblox": {
+   "page": "Lord Gimblox",
+   "level": "30",
+   "zone": "Solusek's Eye",
+   "location": "(-796, -367)",
+   "imageUrl": "https://eqlwiki.com/images/thumb/2/2a/Npc_lord_gimblox.png/240px-Npc_lord_gimblox.png"
+  },
+  "Lord Nagafen": {
+   "page": "Lord Nagafen",
+   "level": "55",
+   "zone": "Nagafen's Lair",
+   "location": "(-1395, -871)",
+   "imageUrl": "https://eqlwiki.com/images/thumb/e/ee/Npc_lord_nagafen.png/240px-Npc_lord_nagafen.png"
+  },
+  "Lord Rak`Ashiir": {
+   "page": "Lord Rak`Ashiir",
+   "level": "54",
+   "zone": "City of Mist"
+  },
+  "Maestro of Rancor": {
+   "page": "Maestro of Rancor",
+   "level": "52 - 53",
+   "zone": "Plane of Hate",
+   "location": "100% @ (-82, 295)",
+   "imageUrl": "https://eqlwiki.com/images/thumb/0/04/Maestro_of_Rancor.png/240px-Maestro_of_Rancor.png"
+  },
+  "Magi P`Tasa": {
+   "page": "Magi P`Tasa",
+   "level": "56",
+   "zone": "Plane of Hate",
+   "location": "(-371, -164) Upstairs",
+   "imageUrl": "https://eqlwiki.com/images/thumb/c/c4/Npc_magi_p%60tasa2.png/240px-Npc_magi_p%60tasa2.png"
+  },
+  "Mairee Silentone": {
+   "page": "Mairee Silentone",
+   "level": "60",
+   "zone": "Erudin Palace",
+   "location": "Basement 100% @ (761, 556)",
+   "imageUrl": "https://eqlwiki.com/images/thumb/5/5e/Npc_mairee_silentone.png/240px-Npc_mairee_silentone.png"
+  },
+  "Maligar": {
+   "page": "Maligar",
+   "level": "45",
+   "zone": "Western Plains of Karana",
+   "location": "(1191, -10891)",
+   "imageUrl": "https://eqlwiki.com/images/thumb/0/0e/Npc_maligar.jpg/240px-Npc_maligar.jpg"
+  },
+  "Maligar's Enraged Doppleganger": {
+   "page": "Maligar's Enraged Doppleganger",
+   "level": "45",
+   "zone": "Western Plains of Karana",
+   "location": "(1249, -10905)"
+  },
+  "Malka Rale": {
+   "page": "Malka Rale",
+   "level": "48",
+   "zone": "Qeynos Aqueducts",
+   "location": "(+365, -204)",
+   "imageUrl": "https://eqlwiki.com/images/thumb/8/8b/Npc_malka_rale.png/240px-Npc_malka_rale.png"
+  },
+  "Marfen Binkdirple": {
+   "page": "Marfen Binkdirple",
+   "level": "31",
+   "zone": "Solusek's Eye",
+   "location": "(-306, -1072)",
+   "imageUrl": "https://eqlwiki.com/images/thumb/9/9d/Npc_marfen_binkdirple.png/240px-Npc_marfen_binkdirple.png"
+  },
+  "Marl Kastane": {
+   "page": "Marl Kastane",
+   "level": "60",
+   "zone": "Kerra Island",
+   "location": "50% @ (565, 63)"
+  },
+  "Master of Elements": {
+   "page": "Master of Elements",
+   "level": "60",
+   "zone": "Plane of Sky",
+   "location": "Quest Room above the fire in the center of the room",
+   "imageUrl": "https://eqlwiki.com/images/thumb/2/26/Npc_master_of_elements.png/240px-Npc_master_of_elements.png"
+  },
+  "Mentrax Mountainbone": {
+   "page": "Mentrax Mountainbone",
+   "level": "50",
+   "zone": "Frontier Mountains",
+   "location": "100% @ (389, 459)",
+   "imageUrl": "https://eqlwiki.com/images/thumb/1/14/Npc_mentrax_mountainbone.png/240px-Npc_mentrax_mountainbone.png"
+  },
+  "Merchant Nora": {
+   "page": "Merchant Nora",
+   "level": "35",
+   "zone": "Northern Felwithe",
+   "location": "(144, -414)",
+   "imageUrl": "https://eqlwiki.com/images/thumb/f/f9/Npc_merchant_nora.png/240px-Npc_merchant_nora.png"
+  },
+  "Merdan Fleetfoot": {
+   "page": "Merdan Fleetfoot",
+   "level": "38",
+   "zone": "Surefall Glade",
+   "location": "100% @ (243, -70)",
+   "imageUrl": "https://eqlwiki.com/images/thumb/a/a0/Npc_merdan_fleetfoot.png/240px-Npc_merdan_fleetfoot.png"
+  },
+  "Misty Tekcihta": {
+   "page": "Misty Tekcihta",
+   "level": "51",
+   "zone": "Lake Rathetear",
+   "location": "100% @ (2430, 2580) Arena entrance #13 on the map",
+   "imageUrl": "https://eqlwiki.com/images/thumb/7/73/File-Npc_misty_tekchita.png/240px-File-Npc_misty_tekchita.png"
+  },
+  "Modani Qu`Loni": {
+   "page": "Modani Qu`Loni",
+   "level": "55",
+   "zone": "The Overthere",
+   "location": "15%@ (536, -902)",
+   "imageUrl": "https://eqlwiki.com/images/thumb/f/f9/Npc_modani_qu%60loni.png/240px-Npc_modani_qu%60loni.png"
+  },
+  "Mummy of Glohnor": {
+   "page": "Mummy of Glohnor",
+   "level": "56",
+   "zone": "The Hole",
+   "location": "820,465,-680"
+  },
+  "Nadia Starfeast": {
+   "page": "Nadia Starfeast",
+   "level": "55",
+   "zone": "Firiona Vie",
+   "location": "50% @ (-3912, 2815)",
+   "imageUrl": "https://eqlwiki.com/images/thumb/7/76/Npc_nadia_starfeast.png/240px-Npc_nadia_starfeast.png"
+  },
+  "Najena": {
+   "page": "Najena (NPC)",
+   "level": "35",
+   "zone": "Najena",
+   "location": "(353, 105)",
+   "imageUrl": "https://eqlwiki.com/images/thumb/b/b0/Najena_classic.png/240px-Najena_classic.png"
+  },
+  "Natasha Whitewater": {
+   "page": "Natasha Whitewater",
+   "level": "40",
+   "zone": "Lake Rathetear, Timorous Deep",
+   "location": "(-11600, -2190, +70) in Timorous Deep",
+   "imageUrl": "https://eqlwiki.com/images/thumb/2/2c/Npc_natasha_whitewater.png/240px-Npc_natasha_whitewater.png"
+  },
+  "Naxot Deepwater": {
+   "page": "Naxot Deepwater",
+   "level": "20",
+   "zone": "Burning Woods",
+   "location": "(3400, -2150)"
+  },
+  "Neh`Ashiir": {
+   "page": "Neh`Ashiir",
+   "level": "54",
+   "zone": "City of Mist",
+   "location": "End of floating pathway (144, 197, 293)",
+   "imageUrl": "https://eqlwiki.com/images/thumb/0/03/Npc_neh%60ashiir.png/240px-Npc_neh%60ashiir.png"
+  },
+  "Nekexin Virulence": {
+   "page": "Nekexin Virulence",
+   "level": "60",
+   "zone": "The Overthere",
+   "location": "100% @ (3670, -795)"
+  },
+  "Nezekezena": {
+   "page": "Nezekezena",
+   "level": "51",
+   "zone": "Burning Woods",
+   "location": "(-454.0, -2554.0)",
+   "imageUrl": "https://eqlwiki.com/images/thumb/e/e9/Npc_nezekezena.png/240px-Npc_nezekezena.png"
+  },
+  "Niera Farbreeze": {
+   "page": "Niera Farbreeze",
+   "level": "40",
+   "zone": "Surefall Glade",
+   "location": "111.34, -188.16, 1.90",
+   "imageUrl": "https://eqlwiki.com/images/thumb/d/da/Npc_niera_farbreeze.png/240px-Npc_niera_farbreeze.png"
+  },
+  "Nortlav the Scalekeeper": {
+   "page": "Nortlav the Scalekeeper",
+   "level": "52",
+   "zone": "The Hole",
+   "location": "Bottom of the Hole, next to Master Yael"
+  },
+  "Nuien": {
+   "page": "Nuien",
+   "level": "51",
+   "zone": "Eastern Plains of Karana",
+   "location": "-3650, 300"
+  },
+  "Oknoggin Stonesmacker": {
+   "page": "Oknoggin Stonesmacker",
+   "level": "55",
+   "zone": "The Feerrott",
+   "location": "100% @ (804, 1153)",
+   "imageUrl": "https://eqlwiki.com/images/thumb/c/c7/Npc_oknoggin_stonesmacker.png/240px-Npc_oknoggin_stonesmacker.png"
+  },
+  "Omat Vastsea": {
+   "page": "Omat Vastsea",
+   "level": "60",
+   "zone": "Timorous Deep",
+   "location": "(-11567, -2227)"
+  },
+  "Oracle of K`Arnon": {
+   "page": "Oracle of K`Arnon",
+   "level": "35",
+   "zone": "Ocean of Tears",
+   "location": "100% @ (-529, -8843)",
+   "imageUrl": "https://eqlwiki.com/images/thumb/2/20/Npc_oracle_of_k%60arnon.png/240px-Npc_oracle_of_k%60arnon.png"
+  },
+  "Overking Bathezid": {
+   "page": "Overking Bathezid",
+   "level": "65",
+   "zone": "Chardok",
+   "location": "(-839, 960)",
+   "imageUrl": "https://eqlwiki.com/images/thumb/0/0b/Npc_overking_bathezid.png/240px-Npc_overking_bathezid.png"
+  },
+  "Pained Unicorn": {
+   "page": "Pained Unicorn",
+   "level": "60",
+   "zone": "Lesser Faydark",
+   "location": "(1307, -1218)",
+   "imageUrl": "https://eqlwiki.com/images/thumb/6/61/Npc_pained_unicorn.png/240px-Npc_pained_unicorn.png"
+  },
+  "Phinigel Autropos": {
+   "page": "Phinigel Autropos",
+   "level": "53",
+   "zone": "Kedge Keep",
+   "location": "100% @ (37, 111)",
+   "imageUrl": "https://eqlwiki.com/images/thumb/1/11/Npc_phinigel_autropos.png/240px-Npc_phinigel_autropos.png"
+  },
+  "Phurzikon": {
+   "page": "Phurzikon",
+   "level": "47",
+   "zone": "Burning Woods",
+   "location": "(-1089, -3781)",
+   "imageUrl": "https://eqlwiki.com/images/thumb/a/a4/Npc_phurzikon.png/240px-Npc_phurzikon.png"
+  },
+  "Polzin Mrid": {
+   "page": "Polzin Mrid",
+   "level": "55",
+   "zone": "The Hole",
+   "location": "50% @ (216, -63)"
+  },
+  "Prince Selrach Di`zok": {
+   "page": "Prince Selrach Di'zok",
+   "level": "61",
+   "zone": "Chardok",
+   "location": "(-560, 1360)"
+  },
+  "Quag Maelstrom": {
+   "page": "Quag Maelstrom",
+   "level": "45",
+   "zone": "Ocean of Tears",
+   "location": "50% @ (1183, -5978)"
+  },
+  "Queen Velazul Di`zok": {
+   "page": "Queen Velazul Di`zok",
+   "level": "62",
+   "zone": "Chardok",
+   "location": "(-1081, 990)"
+  },
+  "Quillmane": {
+   "page": "Quillmane",
+   "level": "30",
+   "zone": "Southern Karana",
+   "location": "Wanders",
+   "imageUrl": "https://eqlwiki.com/images/thumb/b/bb/Quillmane_sk.png/240px-Quillmane_sk.png"
+  },
+  "Raster of Guk": {
+   "page": "Raster of Guk",
+   "level": "35",
+   "zone": "Lower Guk",
+   "location": "100% @ (944, -387)",
+   "imageUrl": "https://eqlwiki.com/images/thumb/f/fb/Npc_raster_of_guk.png/240px-Npc_raster_of_guk.png"
+  },
+  "Reania Jukle": {
+   "page": "Reania Jukle",
+   "level": "70",
+   "zone": "Qeynos Aqueducts",
+   "location": "(393, -389)"
+  },
+  "Reklon Gnallen": {
+   "page": "Reklon Gnallen",
+   "level": "61",
+   "zone": "Erudin",
+   "location": "(-724, -89)",
+   "imageUrl": "https://eqlwiki.com/images/thumb/1/17/Npc_reklon_gnallen.png/240px-Npc_reklon_gnallen.png"
+  },
+  "Renux Herkanor": {
+   "page": "Renux Herkanor",
+   "level": "43, Triggered lvl 51",
+   "zone": "North Qeynos, Steamfont Mountains"
+  },
+  "Rharzar": {
+   "page": "Rharzar",
+   "level": "55",
+   "zone": "Rathe Mountains",
+   "location": "(-1700, -15)"
+  },
+  "Rilgor Plegnog": {
+   "page": "Rilgor Plegnog",
+   "level": "61",
+   "zone": "Ak'Anon",
+   "location": "(2024, -579)",
+   "imageUrl": "https://eqlwiki.com/images/thumb/4/4a/Npc_rilgor_plegnog.png/240px-Npc_rilgor_plegnog.png"
+  },
+  "Royal Sarnak Herbalist": {
+   "page": "Royal Sarnak Herbalist",
+   "level": "51-52",
+   "zone": "Chardok",
+   "location": "Sarnak Royals (150, 18, -286)"
+  },
+  "Rykas": {
+   "page": "Rykas",
+   "level": "37",
+   "zone": "Lake Rathetear",
+   "location": "100% @ (958, -652)",
+   "imageUrl": "https://eqlwiki.com/images/thumb/c/c2/Npc_rykas.png/240px-Npc_rykas.png"
+  },
+  "Serra": {
+   "page": "Serra",
+   "level": "4",
+   "zone": "The Estate of Unrest",
+   "location": "50% @ (688, -282)",
+   "imageUrl": "https://eqlwiki.com/images/thumb/3/37/Npc_Serra.png/240px-Npc_Serra.png"
+  },
+  "Severilous": {
+   "page": "Severilous",
+   "level": "60",
+   "zone": "Skyfire Mountains",
+   "location": "Raid (Voidling at Veeshan's Peak entrance)",
+   "imageUrl": "https://eqlwiki.com/images/thumb/9/98/Npc_severilous.png/240px-Npc_severilous.png"
+  },
+  "Shmendrik Lavawalker": {
+   "page": "Shmendrik Lavawalker",
+   "level": "30",
+   "zone": "Lake Rathetear",
+   "location": "100% @ (3614, 0)",
+   "imageUrl": "https://eqlwiki.com/images/thumb/c/c5/Npc_shmendrik_lavawalker.png/240px-Npc_shmendrik_lavawalker.png"
+  },
+  "Silox Azrix": {
+   "page": "Silox Azrix",
+   "level": "60",
+   "zone": "Ak'Anon",
+   "location": "50% @ (2009, -262)"
+  },
+  "Sionae": {
+   "page": "Sionae",
+   "level": "51",
+   "zone": "Eastern Plains of Karana",
+   "location": "(-2590, -1600) ?"
+  },
+  "Sir Edwin Motte": {
+   "page": "Sir Edwin Motte",
+   "level": "33",
+   "zone": "various (Qeynos Hills, East Freeport, Rathe Mountains)",
+   "location": "(1432, -2239), (-209.17, -886.15), (3941.51, -1366.49)",
+   "imageUrl": "https://eqlwiki.com/images/thumb/f/f7/Npc_sir_edwin_motte.png/240px-Npc_sir_edwin_motte.png"
+  },
+  "Slixin Klex": {
+   "page": "Slixin Klex",
+   "level": "50",
+   "zone": "Burning Woods",
+   "location": "100% @ (-678, -1129)",
+   "imageUrl": "https://eqlwiki.com/images/thumb/3/34/Npc_slixin_klex.png/240px-Npc_slixin_klex.png"
+  },
+  "Smaka": {
+   "page": "Smaka",
+   "level": "40",
+   "zone": "Neriak Foreign Quarter",
+   "location": "(-335, -107)"
+  },
+  "Solomen": {
+   "page": "Solomen",
+   "level": "35",
+   "zone": "Temple of Solusek Ro",
+   "location": "100% @ (426, 80, 32)"
+  },
+  "Solusek kobold king": {
+   "page": "A kobold king",
+   "level": "42",
+   "zone": "Nagafen's Lair",
+   "location": "50% @ (-549, -362)",
+   "imageUrl": "https://eqlwiki.com/images/thumb/f/f6/Npc_solusek_kobold_king.png/240px-Npc_solusek_kobold_king.png"
+  },
+  "spectral librarian": {
+   "page": "Spectral librarian",
+   "level": "33-35",
+   "zone": "Kaesora",
+   "location": "20% @ (116, -415)",
+   "imageUrl": "https://eqlwiki.com/images/thumb/e/e3/Npc_spectral_librarian.png/240px-Npc_spectral_librarian.png"
+  },
+  "Spirit of Venril Sathir": {
+   "page": "Spirit of Venril Sathir",
+   "level": "55",
+   "zone": "Karnor's Castle"
+  },
+  "Spirit Sentinel": {
+   "page": "Spirit Sentinel",
+   "level": "65",
+   "zone": "Emerald Jungle",
+   "location": "(1250, 300) and (3685, -640)",
+   "imageUrl": "https://eqlwiki.com/images/thumb/0/07/Npc_spirit_sentinel.png/240px-Npc_spirit_sentinel.png"
+  },
+  "Ssessthrass": {
+   "page": "Ssessthrass",
+   "level": "55",
+   "zone": "Swamp of No Hope",
+   "location": "100% @ (3796, 1596)",
+   "imageUrl": "https://eqlwiki.com/images/thumb/2/29/Npc_ssessthrass.png/240px-Npc_ssessthrass.png"
+  },
+  "Stanos Herkanor": {
+   "page": "Stanos Herkanor",
+   "level": "65",
+   "zone": "Highpass Hold",
+   "location": "(35,327)"
+  },
+  "Stofo Olan": {
+   "page": "Stofo Olan",
+   "level": "50",
+   "zone": "Erudin",
+   "location": "50% @ (-1109, -70) Stofo Olan is located in the Vasty Deep INN in Erudin 2nd floor last room on the right"
+  },
+  "Tabien the Goodly": {
+   "page": "Tabien the Goodly",
+   "level": "32",
+   "zone": "Rathe Mountains",
+   "location": "3% @ (6325, 1570)",
+   "imageUrl": "https://eqlwiki.com/images/thumb/4/49/Tabien_the_Goodly.png/240px-Tabien_the_Goodly.png"
+  },
+  "Talendor": {
+   "page": "Talendor",
+   "level": "60",
+   "zone": "Skyfire Mountains",
+   "location": "Raid (Voidling at Veeshan's Peak entrance)",
+   "imageUrl": "https://eqlwiki.com/images/thumb/3/37/Npc_talendor.png/240px-Npc_talendor.png"
+  },
+  "Tani N`Mar": {
+   "page": "Tani N`Mar",
+   "level": "45",
+   "zone": "Neriak Third Gate",
+   "location": "(666, -1312)",
+   "imageUrl": "https://eqlwiki.com/images/thumb/0/0c/Npc_tani_n%60mar.png/240px-Npc_tani_n%60mar.png"
+  },
+  "Tarbul Earthstrider": {
+   "page": "Tarbul Earthstrider",
+   "level": "48",
+   "zone": "Eastern Plains of Karana",
+   "location": "(728, -2347), (-2300,-790)",
+   "imageUrl": "https://eqlwiki.com/images/thumb/b/b8/Npc_tarbul_earthstrider.jpg/240px-Npc_tarbul_earthstrider.jpg"
+  },
+  "Targin the Rock": {
+   "page": "Targin the Rock",
+   "level": "35-39",
+   "zone": "Nagafen's Lair",
+   "location": "100% @ (-533, -345)",
+   "imageUrl": "https://eqlwiki.com/images/thumb/1/11/Npc_targin_the_rock.png/240px-Npc_targin_the_rock.png"
+  },
+  "Telin Darkforest": {
+   "page": "Telin Darkforest",
+   "level": "55",
+   "zone": "Burning Woods",
+   "location": "(3239, 2861)",
+   "imageUrl": "https://eqlwiki.com/images/thumb/2/2c/Npc_telin_darkforest.png/240px-Npc_telin_darkforest.png"
+  },
+  "Teloa": {
+   "page": "Teloa",
+   "level": "51",
+   "zone": "Eastern Plains of Karana",
+   "location": "-3800, -2860"
+  },
+  "Tenal Redblade": {
+   "page": "Tenal Redblade",
+   "level": "50",
+   "zone": "Eastern Plains of Karana",
+   "location": "100% @ (-3249, -7480, 3)"
+  },
+  "Terror": {
+   "page": "Terror",
+   "level": "55",
+   "zone": "Plane of Fear",
+   "location": "(200, -365)",
+   "imageUrl": "https://eqlwiki.com/images/thumb/4/4d/Npc_terror.png/240px-Npc_terror.png"
+  },
+  "Teydar": {
+   "page": "Teydar",
+   "level": "60",
+   "zone": "Qeynos Aqueducts",
+   "location": "50% @ (338, -409)"
+  },
+  "the froglok king": {
+   "page": "The froglok king",
+   "level": "47",
+   "zone": "Lower Guk",
+   "location": "20% @ (-105, 22)",
+   "imageUrl": "https://eqlwiki.com/images/thumb/b/b6/Npc_the_froglok_king.png/240px-Npc_the_froglok_king.png"
+  },
+  "the froglok shin lord": {
+   "page": "The froglok shin lord",
+   "level": "30",
+   "zone": "Upper Guk",
+   "location": "(-5, 288)",
+   "imageUrl": "https://eqlwiki.com/images/thumb/5/5b/Npc_the_froglok_shin_lord.png/240px-Npc_the_froglok_shin_lord.png"
+  },
+  "the Ghost of Kindle": {
+   "page": "The Ghost of Kindle",
+   "level": "52",
+   "zone": "The Hole",
+   "location": "-81, 175, -304 in EQL (NOT in the undead tower)",
+   "imageUrl": "https://eqlwiki.com/images/thumb/1/19/Npc_the_ghost_of_kindle.png/240px-Npc_the_ghost_of_kindle.png"
+  },
+  "the ghoul arch magi": {
+   "page": "The ghoul arch magi",
+   "level": "45",
+   "zone": "Lower Guk",
+   "location": "25% @ (1184, -832)",
+   "imageUrl": "https://eqlwiki.com/images/thumb/3/35/Magi.png/240px-Magi.png"
+  },
+  "The Ishva Mal": {
+   "page": "The Ishva Mal",
+   "level": "40",
+   "zone": "South Karana & Splitpaw Lair",
+   "location": "Seems likely to spawn at Splitpaw and then runs to the east",
+   "imageUrl": "https://eqlwiki.com/images/thumb/1/11/Npc_the_ishva_mal.png/240px-Npc_the_ishva_mal.png"
+  },
+  "The Spiroc Lord": {
+   "page": "The Spiroc Lord",
+   "level": "63",
+   "zone": "Plane of Sky",
+   "location": "5th Island",
+   "imageUrl": "https://eqlwiki.com/images/thumb/1/11/Pos_tsl1.png/240px-Pos_tsl1.png"
+  },
+  "the tangrin": {
+   "page": "The Tangrin",
+   "level": "54",
+   "zone": "Field of Bone",
+   "location": "20% @ (3454, 2920)",
+   "imageUrl": "https://eqlwiki.com/images/thumb/5/51/Npc_the_tangrin.png/240px-Npc_the_tangrin.png"
+  },
+  "thought destroyer": {
+   "page": "Thought destroyer",
+   "level": "55",
+   "zone": "Plane of Hate",
+   "location": "11% @ (-615, -214) ? - in game time at night."
+  },
+  "Thrackin Griften": {
+   "page": "Thrackin Griften",
+   "level": "55",
+   "zone": "Western Plains of Karana",
+   "location": "(800, -11570)"
+  },
+  "Tiblner Milnik": {
+   "page": "Tiblner Milnik",
+   "level": "61",
+   "zone": "The Overthere",
+   "location": "(885, -135, -206)",
+   "imageUrl": "https://eqlwiki.com/images/thumb/d/dc/Npc_tiblner_milnik.png/240px-Npc_tiblner_milnik.png"
+  },
+  "Tomekeeper Danl": {
+   "page": "Tomekeeper Danl",
+   "level": "35",
+   "zone": "Erudin",
+   "location": "(-1093, -243)"
+  },
+  "Trakanon": {
+   "page": "Trakanon (triggered)",
+   "level": "65",
+   "zone": "Old Sebilis",
+   "location": "(-2133, -679)",
+   "imageUrl": "https://eqlwiki.com/images/thumb/d/de/Npc_trakanon.jpg/240px-Npc_trakanon.jpg"
+  },
+  "Trunt": {
+   "page": "Trunt",
+   "level": "59",
+   "zone": "Mines of Nurga",
+   "location": "-1380, 250"
+  },
+  "Ulump Pujluk": {
+   "page": "Ulump Pujluk",
+   "level": "55",
+   "zone": "Swamp of No Hope",
+   "location": "100% @ (-111, -1760)",
+   "imageUrl": "https://eqlwiki.com/images/thumb/7/7c/Npc_ulump_pujluk.png/240px-Npc_ulump_pujluk.png"
+  },
+  "Undertow": {
+   "page": "Undertow",
+   "level": "49",
+   "zone": "Kedge Keep",
+   "location": "50% @ (259, -288)",
+   "imageUrl": "https://eqlwiki.com/images/thumb/4/43/Npc_undertow.png/240px-Npc_undertow.png"
+  },
+  "Usbak the Old": {
+   "page": "Usbak the Old",
+   "level": "55",
+   "zone": "North Kaladim",
+   "location": "Everhot Forge",
+   "imageUrl": "https://eqlwiki.com/images/thumb/d/d3/Usbak.JPG/240px-Usbak.JPG"
+  },
+  "Vedico Windwhisper": {
+   "page": "Vedico Windwhisper",
+   "level": "45",
+   "zone": "Butcherblock Mountains",
+   "location": "(1010,3010)",
+   "imageUrl": "https://eqlwiki.com/images/thumb/e/e3/Npc_vedico_windwhisper.png/240px-Npc_vedico_windwhisper.png"
+  },
+  "Venenzi Oberzendi": {
+   "page": "Venenzi Oberzendi",
+   "level": "??",
+   "zone": "Nektulos Forest",
+   "location": "100% @ (-1073.54, -685.43)"
+  },
+  "Venril Sathir": {
+   "page": "Venril Sathir",
+   "level": "65",
+   "zone": "Veeshan's Peak",
+   "location": "(320, -682, 470)",
+   "imageUrl": "https://eqlwiki.com/images/thumb/4/45/Npc_venril_sathir.png/240px-Npc_venril_sathir.png"
+  },
+  "Venril Sathir's remains": {
+   "page": "Venril Sathirs remains",
+   "level": "50-51",
+   "zone": "Karnor's Castle",
+   "location": "100% @ (-77, -553)"
+  },
+  "Verina Tomb": {
+   "page": "Verina Tomb",
+   "level": "60",
+   "zone": "Neriak Third Gate",
+   "location": "100% @ **"
+  },
+  "Vessel Drozlin": {
+   "page": "Vessel Drozlin",
+   "level": "60",
+   "zone": "East Cabilis",
+   "location": "100% @ (591, -826)"
+  },
+  "Vilnius the Small": {
+   "page": "Vilnius the Small",
+   "level": "46",
+   "zone": "Western Plains of Karana",
+   "location": "(167, -6696)"
+  },
+  "Vorash": {
+   "page": "Vorash",
+   "level": "59",
+   "zone": "Lake of Ill Omen",
+   "location": "(-807, -542)"
+  },
+  "Walnan": {
+   "page": "Walnan",
+   "level": "47",
+   "zone": "Butcherblock Mountains",
+   "location": "Paths between Kaladim/Butcherblock Docks - Spawns (2518, -252) May be a static spawn at/near (3103, 2415)",
+   "imageUrl": "https://eqlwiki.com/images/thumb/c/cf/Npc_walnan.png/240px-Npc_walnan.png"
+  },
+  "Wenden Blackhammer": {
+   "page": "Wenden Blackhammer",
+   "level": "50",
+   "zone": "East Freeport",
+   "location": "100% @ (-211, -564)",
+   "imageUrl": "https://eqlwiki.com/images/thumb/5/5f/Npc_wenden_blackhammer.png/240px-Npc_wenden_blackhammer.png"
+  },
+  "withered treant": {
+   "page": "Withered treant",
+   "level": "60",
+   "zone": "Northern Karana",
+   "location": "100% @ (1209, -1070)",
+   "imageUrl": "https://eqlwiki.com/images/thumb/7/76/Npc_withered_treant.png/240px-Npc_withered_treant.png"
+  },
+  "Wraith of a Shissir": {
+   "page": "Wraith of a Shissir",
+   "level": "55",
+   "zone": "Plane of Fear",
+   "location": "(804, 413)"
+  },
+  "Wraith of Jaxion": {
+   "page": "Wraith of Jaxion",
+   "level": "45",
+   "zone": "City of Mist",
+   "location": "5% @ (160, 226)",
+   "imageUrl": "https://eqlwiki.com/images/4/45/Npc_wraith_of_jaxion.png"
+  },
+  "Xanuusus": {
+   "page": "Xanuusus",
+   "level": "50",
+   "zone": "Northern Karana",
+   "location": "50% @ (1354, 499)",
+   "imageUrl": "https://eqlwiki.com/images/thumb/7/7f/Npc_xanuusus.png/240px-Npc_xanuusus.png"
+  },
+  "Xenevorash": {
+   "page": "Xenevorash",
+   "level": "65",
+   "zone": "Lake of Ill Omen",
+   "location": "(-807, -542)"
+  },
+  "Yeka Ias": {
+   "page": "Yeka Ias",
+   "level": "60",
+   "zone": "Southern Karana",
+   "location": "100% @ (2335, -2350)"
+  },
+  "Yendar Starpyre": {
+   "page": "Yendar Starpyre",
+   "level": "65",
+   "zone": "Steamfont Mountains",
+   "location": "100% @ (-1469, 1719)",
+   "imageUrl": "https://eqlwiki.com/images/thumb/0/0c/Npc_yendar_starpyre.png/240px-Npc_yendar_starpyre.png"
+  },
+  "Zordak Ragefire": {
+   "page": "Zordak Ragefire",
+   "level": "60",
+   "zone": "Nagafen's Lair",
+   "location": "(-1434, -825)"
+  },
+  "Zordakalicus Ragefire": {
+   "page": "Zordakalicus Ragefire",
+   "level": "54",
+   "zone": "Nagafen's Lair",
+   "location": "Lair",
+   "imageUrl": "https://eqlwiki.com/images/thumb/e/e0/Npc_zordakalicus_ragefire.png/240px-Npc_zordakalicus_ragefire.png"
+  }
+ }
+}

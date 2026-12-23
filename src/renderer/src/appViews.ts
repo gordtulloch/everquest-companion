@@ -11,6 +11,8 @@ export type View =
   | 'maps'
   | 'bosses'
   | 'posky'
+  // Each played class's epic quest (features/epics).
+  | 'epics'
   | 'alerts'
   | 'leveling'
   | 'loot'
@@ -75,6 +77,7 @@ export const VIEW_LABELS: Record<View, string> = {
   maps: 'Maps',
   bosses: 'Raid Targets',
   posky: 'Plane of Sky',
+  epics: 'Epics',
   alerts: 'Alerts',
   leveling: 'Leveling',
   loot: 'Loot',
@@ -108,6 +111,7 @@ const KNOWN_VIEWS: View[] = [
   'maps',
   'bosses',
   'posky',
+  'epics',
   'alerts',
   'leveling',
   'loot',

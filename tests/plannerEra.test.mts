@@ -176,13 +176,12 @@ test('the verdict is a comparison against CURRENT_ERA, not a hardcoded era list'
   const guk = ['Lower Guk'] // classic
   const sleeper = ["Sleeper's Tomb"] // Velious
 
-  // TODAY the server is classic, so Kunark loot is out of reach...
-  assert.equal(CURRENT_ERA, 'classic', 'EQL ships classic today (R6); flip this line WITH era.ts')
-  assert.equal(eraVerdict(chardok), 'out-of-era')
+  // TODAY the server is on Kunark, so Velious loot is still out of reach...
+  assert.equal(CURRENT_ERA, 'kunark', 'EQL ships Kunark; flip this line WITH era.ts')
+  assert.equal(eraVerdict(chardok), 'in-era')
+  assert.equal(eraVerdict(sleeper), 'out-of-era')
 
-  // ...and the day Kunark launches, flipping CURRENT_ERA is the whole change: classic AND kunark
-  // become in-era together, Velious stays out. Asserted through eraVerdictAt so this test does
-  // not have to be rewritten on that day.
+  // ...and the whole ladder, asserted through eraVerdictAt so the next launch leaves it alone.
   const expected: Record<Era, [string, string, string]> = {
     classic: ['in-era', 'out-of-era', 'out-of-era'],
     kunark: ['in-era', 'in-era', 'out-of-era'],
@@ -361,8 +360,8 @@ test('THE RAGEBRINGER PIN: an epic weapon nobody drops must read out-of-era on a
   // tests/plannerEffectIndex.test.mts) is therefore the entire evidence, and it says Kunark.
   assert.equal(eraFromTag('Epics'), 'kunark')
   assert.equal(eraFromTag('EpicQuests'), 'kunark')
-  assert.equal(layeredVerdict([], 'Epics'), 'out-of-era')
-  assert.equal(layeredVerdict([], 'EpicQuests'), 'out-of-era')
+  assert.equal(layeredVerdictAt([], 'Epics', 'classic'), 'out-of-era')
+  assert.equal(layeredVerdictAt([], 'EpicQuests', 'classic'), 'out-of-era')
 
   // AND THE RULING NOW REACHES THE WHOLE CHAIN, not only its dropperless end (JOS-298). Layer 1
   // silently re-broke this the same week it was made: a chain piece a CLASSIC zone drops answered
@@ -370,9 +369,9 @@ test('THE RAGEBRINGER PIN: an epic weapon nobody drops must read out-of-era on a
   // Torn Pages of Mastery (Najena, Cazic Thule) read as farmable again. They are not: what makes
   // an epic 1.0 piece worth carrying is a KUNARK turn-in, and the wiki badges every one of them
   // Out of Era. The zone-wins doctrine inverts here, which is exactly rule 0 in `layeredVerdictAt`.
-  assert.equal(layeredVerdict(['Najena'], 'Epics'), 'out-of-era')
-  assert.equal(layeredVerdict(['Kithicor Forest'], 'EpicQuests'), 'out-of-era')
-  assert.equal(layeredVerdict(["Sleeper's Tomb"], 'Epics'), 'out-of-era')
+  assert.equal(layeredVerdictAt(['Najena'], 'Epics', 'classic'), 'out-of-era')
+  assert.equal(layeredVerdictAt(['Kithicor Forest'], 'EpicQuests', 'classic'), 'out-of-era')
+  assert.equal(layeredVerdictAt(["Sleeper's Tomb"], 'Epics', 'classic'), 'out-of-era')
 
   // …and it is still the ordinary rank comparison, not a special case: the day Kunark ships, the
   // whole chain becomes farmable by flipping CURRENT_ERA — the badge stops overruling the zone
@@ -393,28 +392,28 @@ test('layeredVerdict: an OUT badge beats the zone, an IN badge never does, silen
   //    red `Out of Era` box, and a zone cannot refute that, because a revamp replaces a classic
   //    zone's CONTENTS without adding a zone. Blazing Gauntlets of Fennin Ro (tagged Kunark,
   //    dropping in Nagafen's Lair) is the shape this line used to defend; it is out of era.
-  assert.equal(layeredVerdict(guk, 'Velious'), 'out-of-era')
-  assert.equal(layeredVerdict(guk, 'Kunark'), 'out-of-era')
+  assert.equal(layeredVerdictAt(guk, 'Velious', 'classic'), 'out-of-era')
+  assert.equal(layeredVerdictAt(guk, 'Kunark', 'classic'), 'out-of-era')
   //    An IN badge over an in-era zone is of course still in-era — the two witnesses agree.
-  assert.equal(layeredVerdict(guk, 'Classic'), 'in-era')
-  assert.equal(layeredVerdict(['Plane of Hate'], 'Hate'), 'in-era')
+  assert.equal(layeredVerdictAt(guk, 'Classic', 'classic'), 'in-era')
+  assert.equal(layeredVerdictAt(['Plane of Hate'], 'Hate', 'classic'), 'in-era')
 
   // 2. Zone OUT beats tag IN. Stonebrunt Mountains is a Jan-2001 patch zone the owner observed as
   //    unreachable, and its pages are bannered `{{Classic Era}}`; where you have to go wins.
-  assert.equal(layeredVerdict(sleeper, 'Classic'), 'out-of-era')
-  assert.equal(layeredVerdict(['Stonebrunt Mountains'], 'Classic'), 'out-of-era')
+  assert.equal(layeredVerdictAt(sleeper, 'Classic', 'classic'), 'out-of-era')
+  assert.equal(layeredVerdictAt(['Stonebrunt Mountains'], 'Classic', 'classic'), 'out-of-era')
 
   // 3. Into silence, the tag decides — BOTH directions.
-  assert.equal(layeredVerdict([], 'Classic'), 'in-era')
-  assert.equal(layeredVerdict([], 'Velious'), 'out-of-era')
-  assert.equal(layeredVerdict(junk, 'Sky'), 'in-era')
-  assert.equal(layeredVerdict(junk, 'Luclin'), 'out-of-era')
+  assert.equal(layeredVerdictAt([], 'Classic', 'classic'), 'in-era')
+  assert.equal(layeredVerdictAt([], 'Velious', 'classic'), 'out-of-era')
+  assert.equal(layeredVerdictAt(junk, 'Sky', 'classic'), 'in-era')
+  assert.equal(layeredVerdictAt(junk, 'Luclin', 'classic'), 'out-of-era')
 
   // 4. NO TAG leaves silence as silence (law 1) — an absent banner is not a claim.
   for (const tag of [undefined, '']) {
-    assert.equal(layeredVerdict([], tag), 'unknown', String(tag))
-    assert.equal(layeredVerdict(junk, tag), 'unknown', String(tag))
-    assert.equal(layeredVerdict(guk, tag), 'in-era', String(tag))
+    assert.equal(layeredVerdictAt([], tag, 'classic'), 'unknown', String(tag))
+    assert.equal(layeredVerdictAt(junk, tag, 'classic'), 'unknown', String(tag))
+    assert.equal(layeredVerdictAt(guk, tag, 'classic'), 'in-era', String(tag))
   }
 
   // 5. A TAG THE REGISTER DOES NOT NAME reads `out`, because that is what the live page renders:
@@ -424,9 +423,9 @@ test('layeredVerdict: an OUT badge beats the zone, an IN badge never does, silen
   //    question genuinely has no answer); the register is the one that speaks here.
   for (const tag of ['Unknown', 'Planes of Power']) {
     assert.equal(eraFromTag(tag), null, tag)
-    assert.equal(layeredVerdict([], tag), 'out-of-era', tag)
-    assert.equal(layeredVerdict(junk, tag), 'out-of-era', tag)
-    assert.equal(layeredVerdict(guk, tag), 'out-of-era', tag)
+    assert.equal(layeredVerdictAt([], tag, 'classic'), 'out-of-era', tag)
+    assert.equal(layeredVerdictAt(junk, tag, 'classic'), 'out-of-era', tag)
+    assert.equal(layeredVerdictAt(guk, tag, 'classic'), 'out-of-era', tag)
   }
 
   // 6. With no tag at all, layeredVerdict IS eraVerdict — the layer adds, never alters.
